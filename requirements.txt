@@ -9,6 +9,11 @@ yt-dlp>=2026.10
 faster-whisper>=1.2
 numpy>=2.0
 
+# Montaje de curiosidades (curiosidades/montaje): remuestreo, WAV y números hablados para anclar cifras.
+scipy>=1.13
+soundfile>=0.12
+num2words>=0.5.13
+
 # YuNet queda para el QA opcional de caras (qa.caras, apagado) y la portada de TikTok.
 # Sin techo: la llamada a YuNet no depende de un cambio de CLI como FFmpeg.
 opencv-python-headless>=4.10
