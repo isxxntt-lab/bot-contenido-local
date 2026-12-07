@@ -69,7 +69,7 @@ def test_reglas_metraje():
     with pytest.raises(reglas.MetrajeInvalido):
         reglas.aplicar(fallos, "fallar")
     reglas.aplicar(fallos, "avisar")
-    ok = [dict(clip="a.mp4"), dict(clip="b.jpg", sin_video="no hay vídeo"), dict(clip="d.mp4")]
+    ok = [dict(clip="a.mp4", origen="camara_real"), dict(clip="b.jpg", sin_video="no hay vídeo"), dict(clip="d.mp4", origen="camara_real")]
     assert reglas.comprobar(ok, [(0, 60), (60, 110), (110, 210)], pal, 30) == []
 
 
@@ -133,3 +133,87 @@ def test_unica_foto_entre_dos_videos():
     assert any("justo antes y otro justo después" in f["regla"] for f in reglas.comprobar(al_final, [(0, 150), (150, 210)], pal, 30))
     fuera = [dict(clip="a.mp4", palabra_inicio=0), dict(clip="b.jpg", sin_video="x", palabra_inicio=4), dict(clip="c.mp4", palabra_inicio=6)]
     assert any("foto_permitida" in f["regla"] for f in reglas.comprobar(fuera, [(0, 60), (60, 100), (100, 210)], pal, 30, frases_con_foto=[2]))
+
+
+def test_origen_camara_real_obligatorio():
+    pal = _palabras()
+    b = [(0, 100), (100, 210)]
+    sin = reglas.comprobar([dict(clip="a.mp4"), dict(clip="b.mp4", origen="camara_real")], b, pal, 30)
+    assert [f["plano"] for f in sin] == [0] and "falta 'origen'" in sin[0]["regla"]
+    for o in ("presentador", "ilustracion", "render_3d", "animacion"):
+        f = reglas.comprobar([dict(clip="a.mp4", origen=o), dict(clip="b.mp4", origen="camara_real")], b, pal, 30)
+        assert f and "no permitido" in f[0]["regla"]
+
+
+# --- comprobación de movimiento real (movimiento.py) con vídeos sintéticos ---
+
+def _textura(h=360, w=640, semilla=1):
+    import numpy as np
+    cv2 = pytest.importorskip("cv2")
+    r = np.random.default_rng(semilla)
+    img = cv2.GaussianBlur(r.uniform(0, 255, (h, w)).astype(np.float32), (0, 0), 3)
+    for _ in range(60):   # formas con bordes nítidos, como una foto
+        x, y = int(r.integers(0, w)), int(r.integers(0, h))
+        cv2.circle(img, (x, y), int(r.integers(5, 30)), float(r.uniform(0, 255)), -1)
+    img = (img - img.min()) / (img.max() - img.min()) * 230 + 10
+    return img.astype(np.float32)
+
+
+def _ken_burns(img, n=20, zoom=0.004, dx=1.5):
+    import numpy as np
+    cv2 = pytest.importorskip("cv2")
+    h, w = img.shape
+    out = []
+    for i in range(n):
+        z = 1 + zoom * i
+        M = np.float32([[z, 0, (1 - z) * w / 2 + dx * i], [0, z, (1 - z) * h / 2 + 0.27 * dx * i]])
+        f = cv2.warpAffine(img, M, (w, h), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT)
+        out.append(cv2.resize(f, (320, 180), interpolation=cv2.INTER_AREA))
+    return np.clip(np.array(out), 0, 255).astype(np.uint8)
+
+
+def test_movimiento_rechaza_paneo_zoom_de_foto():
+    from curiosidades.montaje import movimiento
+    r = movimiento.medir_fotogramas(_ken_burns(_textura()))
+    assert r["veredicto"] == "ken_burns", r
+    assert movimiento.fallos([dict(r, plano=3, clip="foto_con_zoom.mp4", dur=2.0)])
+
+
+def test_movimiento_rechaza_imagen_fija():
+    from curiosidades.montaje import movimiento
+    r = movimiento.medir_fotogramas(_ken_burns(_textura(), zoom=0.0, dx=0.0))
+    assert r["veredicto"] == "fija", r
+
+
+def test_movimiento_acepta_objetos_que_se_mueven_solos():
+    import numpy as np
+    cv2 = pytest.importorskip("cv2")
+    from curiosidades.montaje import movimiento
+    fondo = _ken_burns(_textura(), zoom=0.002, dx=1.0).astype(np.float32)   # la cámara también panea
+    pieza = _textura(60, 60, semilla=7)
+    vid = []
+    for i, f in enumerate(fondo):
+        f = f.copy()
+        for j, (x, y) in enumerate([(20 + 6 * i, 30), (200 - 5 * i, 90), (120, 10 + 4 * i), (60 + 3 * i, 110 - 3 * i)]):
+            p = cv2.resize(pieza, (40, 40))
+            f[y:y + 40, x:x + 40] = p[: f[y:y + 40, x:x + 40].shape[0], : f[y:y + 40, x:x + 40].shape[1]]
+        vid.append(f)
+    r = movimiento.medir_fotogramas(np.clip(np.array(vid), 0, 255).astype(np.uint8))
+    assert r["veredicto"] == "real", r
+
+
+def test_movimiento_no_confunde_parpadeo_con_movimiento():
+    import numpy as np
+    from curiosidades.montaje import movimiento
+    kb = _ken_burns(_textura()).astype(np.float32)
+    ganancia = 1 + 0.06 * np.sin(np.arange(len(kb)) * 2.1)   # parpadeo de película escaneada
+    r = movimiento.medir_fotogramas(np.clip(kb * ganancia[:, None, None] + 3, 0, 255).astype(np.uint8))
+    assert r["veredicto"] == "ken_burns", r
+
+
+def test_estilo_de_titulos_por_defecto_es_grueso_con_sombra():
+    from curiosidades.montaje import config as C
+    import json
+    assert C.ESTILO_TITULOS["contorno"] >= 10 and C.ESTILO_TITULOS["sombra_k"] >= 0.9
+    s10 = json.loads((PROY / "s10_aguas" / "proyecto.json").read_text(encoding="utf-8"))
+    assert s10["estilo_titulos"] == {k: v for k, v in C.ESTILO_TITULOS_V22.items()}

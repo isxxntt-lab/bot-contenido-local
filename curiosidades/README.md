@@ -24,7 +24,8 @@ curiosidades/
     palabras.py      tiempos por palabra: Whisper medium float32 frase a frase y anclaje al borde de la toma
     render.py        imagen 1080x1920 30 fps (Anton blanco y contorno negro, pop 0->125->100 %), destello
     mezcla.py        voz + música continua (19 LU bajo la voz) + efectos (~14 LU) -> -19 LUFS
-    reglas.py        reglas de metraje: vídeo en cada frase, fotos solo justificadas y como mucho 2 s
+    reglas.py        reglas de metraje: vídeo en cada frase, "origen": "camara_real", fotos solo justificadas y como mucho 2 s
+    movimiento.py    comprobación de movimiento real: rechaza fotos con paneo/zoom (Ken Burns) aunque vengan como vídeo
     metraje.py       buscador que prioriza vídeo (NASA; Pexels y Pixabay si hay clave en el entorno)
     licencias.py     licencias.md generado desde planos.json
     herramientas/importar_shots_v22.py   convierte el SHOTS del v2.2 a planos.json (solo para el Short 10)
@@ -65,6 +66,9 @@ El proceso termina con el código 3 si falla una comprobación final:
 - el cierre entra en esa palabra (±1 fotograma);
 - no hay efectos prohibidos;
 - el volumen está a -19 LUFS ±0,5.
+
+Antes de codificar, el render se para (excepción `MetrajeInvalido`) si un plano incumple las reglas de metraje o la
+comprobación de movimiento. `--movimiento avisar|no` (o `"movimiento"` en proyecto.json) solo para material antiguo.
 
 Con Whisper medium hacen falta unos 7 GB de RAM: hay que lanzar los proyectos de uno en uno.
 
@@ -107,6 +111,9 @@ Lista de planos indexados por palabra (`ancla` o `palabra_inicio`). No se escrib
  "licencia": {"fuente": "NASA", "descripcion": "...", "autor": "NASA/GSFC", "licencia": "NASA (dominio público)", "url": "https://images.nasa.gov/details/..."}}
 ```
 
+- Cada plano de vídeo lleva `"origen": "camara_real"`: quien monta declara que ha mirado el clip y que es vídeo
+  de cámara real. Presentadores, ilustraciones, renders 3D, recreaciones y animaciones no valen aunque se muevan
+  (`presentador`, `ilustracion`, `render`, `render_3d`, `animacion`, `cgi`, `recreacion` se rechazan; sin `origen`, también).
 - Una foto solo se acepta con `"sin_video": "<por qué no hay vídeo>"`.
 - `licencias.md` se genera desde el campo `licencia` de cada plano.
 - Licencias aceptadas: las de `config.LICENCIAS_LIBRES` (Pexels, Pixabay, CC0, CC BY, dominio público, NASA/NOAA, propio, código).
@@ -117,8 +124,11 @@ Lista de planos indexados por palabra (`ancla` o `palabra_inicio`). No se escrib
   - De 4 semillas, se queda la toma con más confianza de Whisper.
   - Nunca pitch-shift ni time-stretch.
 - **Pausa:** 0,30 s fija entre frases. Solo se recorta silencio.
-- **Títulos y cifras:** Anton, blanco con contorno negro, pop 0->125 % en 0,12 s y vuelta a 100 % en 0,10 s,
+- **Títulos y cifras:** Anton, blanco con **contorno negro grueso y sombra** (legibles sobre fondos blancos), pop 0->125 % en 0,12 s y vuelta a 100 % en 0,10 s,
   con `click_cifra`. Sin barras ni contadores. En pantalla solo aparece lo que la voz nombra en ese momento.
+  - Por defecto `config.ESTILO_TITULOS` = contorno 13 px (a 220 px de letra; se escala), sombra desenfoque 7, desplazada 11 px, opaca.
+    Se dibujan primero todos los contornos y luego los rellenos, para que el contorno de una letra no tape la de al lado.
+  - `"estilo_titulos"` en proyecto.json lo cambia; el Short 10 usa `ESTILO_TITULOS_V22` (contorno 3, sombra suave) para salir igual que el v2.2.
 - **Cambio de tema:** destello blanco con desenfoque (~0,26 s) y swoosh con el pico en el corte.
   - Cero tictac.
   - Para dinero, `moneda_metalica.wav`, nunca `caja_registradora.wav`.
@@ -130,3 +140,39 @@ Lista de planos indexados por palabra (`ancla` o `palabra_inicio`). No se escrib
     Dura 2 s como mucho, lleva un vídeo justo antes y otro justo después, y cae en una frase con `foto_permitida`.
   - Ningún tramo de más de 2 s con imagen fija.
   - Si no hay vídeo de un dato, se cambia el plano; no se rellena.
+  - Cada plano de vídeo tiene que pasar la **comprobación de movimiento** (abajo).
+
+## Comprobación de movimiento (`movimiento.py`)
+
+Un paneo, zoom, giro o traslación de una imagen fija es, fotograma a fotograma, una homografía exacta: si se compensa,
+no queda nada. En un vídeo de cámara real queda algo: cosas que se mueven por su cuenta, paralaje, luz que cambia.
+
+Por plano, solo en el tramo que se usa (`in` + duración del plano):
+
+1. Fotogramas a 10 fps, en gris, a 320 px de ancho; pares separados 0,2 s.
+2. Movimiento global: flujo óptico de Farneback en los puntos con textura -> homografía (RANSAC) -> refinada con ECC.
+3. Se deforma el fotograma anterior sobre el siguiente, se quita ganancia/brillo (parpadeo, exposición) y se mide:
+   - `cambio_local`: fracción de la imagen donde la diferencia **con signo**, promediada en 15x15 px, supera 2/255.
+     El grano, la compresión y el remuestreo de un zoom digital sobre una foto nítida son de media cero y se cancelan;
+     un cambio real deja una mancha coherente.
+   - `celdas_movimiento`: segundo Farneback entre el fotograma compensado y el siguiente, con ida y vuelta (< 0,5 px);
+     fracción de celdas de 24 px donde más de la mitad de los puntos se mueve > 0,5 px por su cuenta.
+4. Mediana de los pares. **Real** si `celdas_movimiento >= 0,012` o `cambio_local >= 0,035`.
+   Si no: `fija` (movimiento global < 0,1 px) o `ken_burns`. Por defecto el render **falla**.
+
+Calibración (7-12-2026), con los planos del 09 v1 que Grok marcó como fotos con paneo/zoom y con cámara real del 10 v2.2 y de la NASA:
+
+| Grupo | Resultado |
+|---|---|
+| 09 v1, fotos con paneo/zoom (gancho, Luna, Earthrise, Marte, final: planos 0, 7, 8, 10, 12, 15, 17, 18, 20, 27-30) | las 13 fallan (`cambio_local` <= 0,03, `celdas` <= 0,009) |
+| 09 v1, animaciones/CGI (Earthrise recreado, rover, Voyager: 9, 11, 13, 14, 16, 19, 21-25) | se mueven de verdad y pasan: las rechaza la regla de `origen` |
+| Cámara real con movimiento propio (Soyuz y Expedición 1 en 2000, 10 de los 12 planos de Pexels medidos del 10 v2.2) | pasan |
+| Fotos de la Tierra de Artemis II con zoom en los vídeos resumen de la NASA | fallan (`cambio_local` 0) |
+
+Límites conocidos (por eso el Short 10 v2.2 se re-renderiza con `"movimiento": "avisar"`):
+
+- Una cámara real sobre una escena lejana o casi plana y quieta es geométricamente igual que un paneo sobre una foto y no pasa.
+  Ejemplos: el dron alto sobre el salar (px_35094838), las ondas finas del agua (px_7127952), la Tierra desde la ISS
+  sin nubes que cambien, la ISS acoplada sin moverse o la cámara de Orion girando con la Tierra tras la Luna.
+  Hay que elegir otro tramo u otro clip.
+- No distingue animaciones, renders 3D o presentadores: eso lo cubre `origen` y la revisión de un fotograma por plano.
