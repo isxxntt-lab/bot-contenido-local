@@ -1,0 +1,606 @@
+{
+ "planos": [
+  {
+   "palabra_inicio": 0,
+   "desfase": 0.0,
+   "clip": "commons/grand_prismatic_spring_and_boardwalk.jpg",
+   "in": 0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "z0": 1.0,
+   "z1": 1.1,
+   "licencia": {
+    "fuente": "Wikimedia Commons",
+    "descripcion": "Grand Prismatic Spring and boardwalk.jpg",
+    "autor": "Yellowstone National Park",
+    "licencia": "Dominio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Grand_Prismatic_Spring_and_boardwalk.jpg"
+   }
+  },
+  {
+   "palabra_inicio": 6,
+   "desfase": -0.08,
+   "clip": "commons/people_viewing_grand_prismatic_spring_from_the_boa.jpg",
+   "in": 0,
+   "cx": 0.42,
+   "cy": 0.55,
+   "z0": 1.0,
+   "z1": 1.12,
+   "licencia": {
+    "fuente": "Wikimedia Commons",
+    "descripcion": "People viewing Grand Prismatic Spring from the boardwalks and overlook (48678894622).jpg",
+    "autor": "Yellowstone National Park",
+    "licencia": "Dominio público",
+    "url": "https://commons.wikimedia.org/wiki/File:People_viewing_Grand_Prismatic_Spring_from_the_boardwalks_and_overlook_(48678894622).jpg"
+   }
+  },
+  {
+   "palabra_inicio": 13,
+   "desfase": -0.02,
+   "clip": "commons/grand_prismatic_spring_boardwalks_42526599904.jpg",
+   "in": 0,
+   "cx": 0.55,
+   "cy": 0.5,
+   "z0": 1.15,
+   "z1": 1.0,
+   "licencia": {
+    "fuente": "Wikimedia Commons",
+    "descripcion": "Grand Prismatic Spring Boardwalks (42526599904).jpg",
+    "autor": "Yellowstone National Park",
+    "licencia": "Dominio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Grand_Prismatic_Spring_Boardwalks_(42526599904).jpg"
+   }
+  },
+  {
+   "palabra_inicio": 18,
+   "desfase": -0.02,
+   "clip": "commons/grand_prismatic_spring_aerial_9951906d_3887_48a1_a.jpg",
+   "in": 0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "z0": 1.0,
+   "z1": 1.1,
+   "licencia": {
+    "fuente": "Wikimedia Commons",
+    "descripcion": "Grand Prismatic Spring (aerial) (9951906d-3887-48a1-a230-096a47152b23).jpg",
+    "autor": "NPS Photo",
+    "licencia": "Dominio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Grand_Prismatic_Spring_(aerial)_(9951906d-3887-48a1-a230-096a47152b23).jpg"
+   }
+  },
+  {
+   "palabra_inicio": 25,
+   "desfase": -0.02,
+   "clip": "commons/aerial_view_of_grand_prismatic_23428929375.jpg",
+   "in": 0,
+   "cx": 0.5,
+   "cy": 0.55,
+   "z0": 1.0,
+   "z1": 1.08,
+   "licencia": {
+    "fuente": "Wikimedia Commons",
+    "descripcion": "Aerial view of Grand Prismatic (23428929375).jpg",
+    "autor": "Yellowstone National Park from Yellowstone NP, USA",
+    "licencia": "Dominio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Grand_Prismatic_(23428929375).jpg"
+   }
+  },
+  {
+   "palabra_inicio": 28,
+   "desfase": -0.02,
+   "clip": "commons/bacterial_mat_at_grand_prismatic_52872718131.jpg",
+   "in": 0,
+   "cx": 0.25,
+   "cy": 0.5,
+   "z0": 1.0,
+   "z1": 1.45,
+   "tipo": "punch",
+   "licencia": {
+    "fuente": "Wikimedia Commons",
+    "descripcion": "Bacterial mat at Grand Prismatic (52872718131).jpg",
+    "autor": "YellowstoneNPS",
+    "licencia": "Dominio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Bacterial_mat_at_Grand_Prismatic_(52872718131).jpg"
+   }
+  },
+  {
+   "palabra_inicio": 32,
+   "desfase": -0.02,
+   "clip": "commons/bacterial_mat_at_grand_prismatic_52872718131.jpg",
+   "in": 0,
+   "cx": 0.75,
+   "cy": 0.45,
+   "z0": 1.9,
+   "z1": 1.6,
+   "licencia": {
+    "fuente": "Wikimedia Commons",
+    "descripcion": "Bacterial mat at Grand Prismatic (52872718131).jpg",
+    "autor": "YellowstoneNPS",
+    "licencia": "Dominio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Bacterial_mat_at_Grand_Prismatic_(52872718131).jpg"
+   }
+  },
+  {
+   "palabra_inicio": 34,
+   "desfase": -0.02,
+   "clip": "commons/grand_prismatic_spring.jpg",
+   "in": 0,
+   "cx": 0.45,
+   "cy": 0.45,
+   "z0": 1.35,
+   "z1": 1.5,
+   "licencia": {
+    "fuente": "Wikimedia Commons",
+    "descripcion": "Grand prismatic spring.jpg",
+    "autor": "Jim Peaco, National Park Service",
+    "licencia": "Dominio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Grand_prismatic_spring.jpg"
+   }
+  },
+  {
+   "palabra_inicio": 42,
+   "desfase": -0.02,
+   "clip": "clips/px_14240947.mp4",
+   "in": 12.3,
+   "cx": 0.5,
+   "cy": 0.55,
+   "z0": 1.0,
+   "z1": 1.1,
+   "licencia": {
+    "fuente": "Pexels",
+    "descripcion": "Gran Prismática vertical desde el aire",
+    "autor": "Vasilis Karkalas",
+    "licencia": "Licencia Pexels",
+    "url": "https://www.pexels.com/video/grand-prismatic-spring-in-yellowstone-14240947/"
+   }
+  },
+  {
+   "palabra_inicio": 47,
+   "desfase": -0.02,
+   "clip": "commons/scott_and_amy_floating_in_the_dead_sea_3378989129.jpg",
+   "in": 0,
+   "cx": 0.5,
+   "cy": 0.55,
+   "z0": 1.0,
+   "z1": 1.1,
+   "destello": true,
+   "licencia": {
+    "fuente": "Wikimedia Commons",
+    "descripcion": "Scott and Amy floating in the Dead Sea (3378989129).jpg",
+    "autor": "Chadica from Jerusalem, Israel",
+    "licencia": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Scott_and_Amy_floating_in_the_Dead_Sea_(3378989129).jpg"
+   }
+  },
+  {
+   "palabra_inicio": 54,
+   "desfase": -0.02,
+   "clip": "commons/salt_crust_on_the_dead_sea_shore_jordan_2023.jpg",
+   "in": 0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "z0": 1.0,
+   "z1": 1.1,
+   "licencia": {
+    "fuente": "Wikimedia Commons",
+    "descripcion": "Salt crust on the Dead Sea shore, Jordan, 2023.jpg",
+    "autor": "MENA Water Review",
+    "licencia": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Salt_crust_on_the_Dead_Sea_shore,_Jordan,_2023.jpg"
+   }
+  },
+  {
+   "palabra_inicio": 57,
+   "desfase": -0.02,
+   "clip": "commons/dead_sea_salt_2_10494737573.jpg",
+   "in": 0,
+   "cx": 0.5,
+   "cy": 0.55,
+   "z0": 1.0,
+   "z1": 1.15,
+   "licencia": {
+    "fuente": "Wikimedia Commons",
+    "descripcion": "Dead Sea Salt-2 (10494737573).jpg",
+    "autor": "zeevveez from Jerusalem, Israel",
+    "licencia": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Dead_Sea_Salt-2_(10494737573).jpg"
+   }
+  },
+  {
+   "palabra_inicio": 62,
+   "desfase": -0.02,
+   "clip": "commons/2010_06_17_14_43_40_israel_dead_sea_jh_52794253055.jpg",
+   "in": 0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "z0": 1.0,
+   "z1": 1.15,
+   "licencia": {
+    "fuente": "Wikimedia Commons",
+    "descripcion": "2010-06-17 14-43-40 Israel Dead Sea JH (52794253055).jpg",
+    "autor": "Jan Helebrant",
+    "licencia": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:2010-06-17_14-43-40_Israel_Dead_Sea_JH_(52794253055).jpg"
+   }
+  },
+  {
+   "palabra_inicio": 66,
+   "desfase": -0.02,
+   "clip": "commons/2010_06_17_14_42_50_israel_dead_sea_jh_52793860991.jpg",
+   "in": 0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "z0": 1.12,
+   "z1": 1.0,
+   "licencia": {
+    "fuente": "Wikimedia Commons",
+    "descripcion": "2010-06-17 14-42-50 Israel Dead Sea JH (52793860991).jpg",
+    "autor": "Jan Helebrant",
+    "licencia": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:2010-06-17_14-42-50_Israel_Dead_Sea_JH_(52793860991).jpg"
+   }
+  },
+  {
+   "palabra_inicio": 71,
+   "desfase": -0.02,
+   "clip": "commons/nikki_and_rachel_floating_in_the_dead_sea_29582984.jpg",
+   "in": 0,
+   "cx": 0.5,
+   "cy": 0.55,
+   "z0": 1.0,
+   "z1": 1.12,
+   "licencia": {
+    "fuente": "Wikimedia Commons",
+    "descripcion": "Nikki and Rachel floating in the Dead Sea (2958298436).jpg",
+    "autor": "Chadica from Jerusalem, Israel",
+    "licencia": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Nikki_and_Rachel_floating_in_the_Dead_Sea_(2958298436).jpg"
+   }
+  },
+  {
+   "palabra_inicio": 76,
+   "desfase": -0.02,
+   "clip": "commons/2010_06_18_14_35_00_israel_dead_sea_jh_52796359440.jpg",
+   "in": 0,
+   "cx": 0.38,
+   "cy": 0.6,
+   "z0": 1.0,
+   "z1": 1.55,
+   "tipo": "punch",
+   "licencia": {
+    "fuente": "Wikimedia Commons",
+    "descripcion": "2010-06-18 14-35-00 Israel Dead Sea JH (52796359440).jpg",
+    "autor": "Jan Helebrant",
+    "licencia": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:2010-06-18_14-35-00_Israel_Dead_Sea_JH_(52796359440).jpg"
+   }
+  },
+  {
+   "palabra_inicio": 83,
+   "desfase": -0.02,
+   "clip": "commons/sinkholes_near_the_dead_sea.jpg",
+   "in": 0,
+   "cx": 0.5,
+   "cy": 0.55,
+   "z0": 1.0,
+   "z1": 1.1,
+   "licencia": {
+    "fuente": "Wikimedia Commons",
+    "descripcion": "Sinkholes near the Dead Sea.jpg",
+    "autor": "Mussi Katz",
+    "licencia": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Sinkholes_near_the_Dead_Sea.jpg"
+   }
+  },
+  {
+   "palabra_inicio": 86,
+   "desfase": -0.02,
+   "clip": "clips/px_19121717.mp4",
+   "in": 4.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "z0": 1.07,
+   "z1": 1.0,
+   "destello": true,
+   "licencia": {
+    "fuente": "Pexels",
+    "descripcion": "Persona caminando por el Salar de Uyuni",
+    "autor": "Florian Delée",
+    "licencia": "Licencia Pexels",
+    "url": "https://www.pexels.com/video/a-person-standing-in-the-middle-of-a-desert-19121717/"
+   }
+  },
+  {
+   "palabra_inicio": 93,
+   "desfase": -0.02,
+   "clip": "clips/px_35094838.mp4",
+   "in": 2.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "z0": 1.0,
+   "z1": 1.06,
+   "licencia": {
+    "fuente": "Pexels",
+    "descripcion": "Salar de Uyuni desde el aire",
+    "autor": "Florian Delée",
+    "licencia": "Licencia Pexels",
+    "url": "https://www.pexels.com/video/aerial-view-of-salar-de-uyuni-salt-flats-35094838/"
+   }
+  },
+  {
+   "palabra_inicio": 97,
+   "desfase": -0.02,
+   "clip": "commons/uyuni_salt_lake_salar_de_uyuni_bolivia_12_2022.jpg",
+   "in": 0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "z0": 1.0,
+   "z1": 1.08,
+   "licencia": {
+    "fuente": "Wikimedia Commons",
+    "descripcion": "Uyuni Salt Lake (Salar de Uyuni), Bolivia, 12-2022.jpg",
+    "autor": "Abel Maestro Garcia",
+    "licencia": "Dominio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Uyuni_Salt_Lake_(Salar_de_Uyuni),_Bolivia,_12-2022.jpg"
+   }
+  },
+  {
+   "palabra_inicio": 98,
+   "desfase": -0.02,
+   "clip": "clips/px_20466815.mp4",
+   "in": 3.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "z0": 1.0,
+   "z1": 1.06,
+   "licencia": {
+    "fuente": "Pexels",
+    "descripcion": "Espejo del Salar de Uyuni al atardecer",
+    "autor": "Florian Delée",
+    "licencia": "Licencia Pexels",
+    "url": "https://www.pexels.com/video/the-sun-is-setting-over-the-salt-flats-in-the-middle-of-the-desert-20466815/"
+   }
+  },
+  {
+   "palabra_inicio": 104,
+   "desfase": -0.02,
+   "clip": "commons/salar_de_uyuni_5_53641294827.jpg",
+   "in": 0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "z0": 1.0,
+   "z1": 1.08,
+   "licencia": {
+    "fuente": "Wikimedia Commons",
+    "descripcion": "Salar de Uyuni-5 (53641294827).jpg",
+    "autor": "Otávio Nogueira from Fortaleza, BR",
+    "licencia": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Salar_de_Uyuni-5_(53641294827).jpg"
+   }
+  },
+  {
+   "palabra_inicio": 109,
+   "desfase": -0.02,
+   "clip": "clips/px_20701418.mp4",
+   "in": 8.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "z0": 1.0,
+   "z1": 1.06,
+   "licencia": {
+    "fuente": "Pexels",
+    "descripcion": "Jeep rojo y mesa reflejados en el espejo del Salar de Uyuni (otro plano; sustituye la segunda repetición de px_20466815)",
+    "autor": "Florian Delée",
+    "licencia": "Licencia Pexels",
+    "url": "https://www.pexels.com/video/a-red-jeep-is-parked-on-the-edge-of-a-salt-flat-20701418/"
+   }
+  },
+  {
+   "palabra_inicio": 111,
+   "desfase": -0.02,
+   "clip": "clips/px_19121717.mp4",
+   "in": 14.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "z0": 1.0,
+   "z1": 1.06,
+   "licencia": {
+    "fuente": "Pexels",
+    "descripcion": "Persona caminando por el Salar de Uyuni",
+    "autor": "Florian Delée",
+    "licencia": "Licencia Pexels",
+    "url": "https://www.pexels.com/video/a-person-standing-in-the-middle-of-a-desert-19121717/"
+   }
+  },
+  {
+   "palabra_inicio": 119,
+   "desfase": -0.02,
+   "clip": "commons/salar_de_uyuni_in_bolivia_from_satellites_cira_202.webm",
+   "in": 0.0,
+   "cx": 0.5,
+   "cy": 0.62,
+   "z0": 1.25,
+   "z1": 1.33,
+   "licencia": {
+    "fuente": "Wikimedia Commons",
+    "descripcion": "Salar de Uyuni in Bolivia From Satellites (CIRA 2026-05-05 - nolabels portrait).webm",
+    "autor": "JPSS imagery: CSU/CIRA & NOAA/NESDIS",
+    "licencia": "Dominio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Salar_de_Uyuni_in_Bolivia_From_Satellites_(CIRA_2026-05-05_-_nolabels_portrait).webm"
+   }
+  },
+  {
+   "palabra_inicio": 121,
+   "desfase": -0.02,
+   "clip": "clips/px_7041092.mp4",
+   "in": 2.0,
+   "cx": 0.55,
+   "cy": 0.5,
+   "z0": 1.0,
+   "z1": 1.06,
+   "destello": true,
+   "licencia": {
+    "fuente": "Pexels",
+    "descripcion": "Baikal helado con rocas (Shamanka, Olkhon)",
+    "autor": "Nadezhda Moryak",
+    "licencia": "Licencia Pexels",
+    "url": "https://www.pexels.com/video/a-drone-footage-of-a-frozen-lake-7041092/"
+   }
+  },
+  {
+   "palabra_inicio": 127,
+   "desfase": -0.02,
+   "clip": "clips/px_7119478.mp4",
+   "in": 6.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "z0": 1.0,
+   "z1": 1.08,
+   "licencia": {
+    "fuente": "Pexels",
+    "descripcion": "Grietas del hielo del Baikal, vertical desde el aire",
+    "autor": "Nadezhda Moryak",
+    "licencia": "Licencia Pexels",
+    "url": "https://www.pexels.com/video/bird-s-eye-view-of-lake-baikal-7119478/"
+   }
+  },
+  {
+   "palabra_inicio": 131,
+   "desfase": -0.02,
+   "clip": "commons/baikal_hielo_transparente.jpg",
+   "in": 0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "z0": 1.0,
+   "z1": 1.08,
+   "licencia": {
+    "fuente": "Wikimedia Commons",
+    "descripcion": "Байкальский лед . Самый прозрачный и чистый в мире.jpg",
+    "autor": "Байкалочка2009",
+    "licencia": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B0%D0%B9%D0%BA%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D0%B9_%D0%BB%D0%B5%D0%B4_._%D0%A1%D0%B0%D0%BC%D1%8B%D0%B9_%D0%BF%D1%80%D0%BE%D0%B7%D1%80%D0%B0%D1%87%D0%BD%D1%8B%D0%B9_%D0%B8_%D1%87%D0%B8%D1%81%D1%82%D1%8B%D0%B9_%D0%B2_%D0%BC%D0%B8%D1%80%D0%B5.jpg"
+   }
+  },
+  {
+   "palabra_inicio": 133,
+   "desfase": -0.02,
+   "clip": "clips/px_7128601.mp4",
+   "in": 3.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "z0": 1.07,
+   "z1": 1.0,
+   "licencia": {
+    "fuente": "Pexels",
+    "descripcion": "Hielo agrietado del Baikal",
+    "autor": "Nadezhda Moryak",
+    "licencia": "Licencia Pexels",
+    "url": "https://www.pexels.com/video/cracked-ice-of-a-frozen-lake-7128601/"
+   }
+  },
+  {
+   "palabra_inicio": 140,
+   "desfase": -0.02,
+   "clip": "clips/px_7127952.mp4",
+   "in": 2.0,
+   "cx": 0.5,
+   "cy": 0.4,
+   "z0": 1.15,
+   "z1": 1.22,
+   "licencia": {
+    "fuente": "Pexels",
+    "descripcion": "Baikal helado y montañas desde el aire",
+    "autor": "Nadezhda Moryak",
+    "licencia": "Licencia Pexels",
+    "url": "https://www.pexels.com/video/drone-footage-of-a-frozen-lake-and-a-snow-capped-mountains-7127952/"
+   }
+  },
+  {
+   "palabra_inicio": 143,
+   "desfase": -0.02,
+   "clip": "clips/px_7119478.mp4",
+   "in": 12.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "z0": 1.0,
+   "z1": 1.08,
+   "licencia": {
+    "fuente": "Pexels",
+    "descripcion": "Grietas del hielo del Baikal, vertical desde el aire",
+    "autor": "Nadezhda Moryak",
+    "licencia": "Licencia Pexels",
+    "url": "https://www.pexels.com/video/bird-s-eye-view-of-lake-baikal-7119478/"
+   }
+  },
+  {
+   "palabra_inicio": 150,
+   "desfase": -0.02,
+   "clip": "commons/baikal_seals_at_the_ushkan_islands_31410031260.jpg",
+   "in": 0,
+   "cx": 0.45,
+   "cy": 0.5,
+   "z0": 1.0,
+   "z1": 1.1,
+   "licencia": {
+    "fuente": "Wikimedia Commons",
+    "descripcion": "Baikal seals at the Ushkan Islands (31410031260).jpg",
+    "autor": "Sergio Tittarini from Shanghai, China",
+    "licencia": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Baikal_seals_at_the_Ushkan_Islands_(31410031260).jpg"
+   }
+  },
+  {
+   "palabra_inicio": 155,
+   "desfase": -0.02,
+   "clip": "commons/nerpa_pusa_sibirica_3635255975.jpg",
+   "in": 0,
+   "cx": 0.6,
+   "cy": 0.5,
+   "z0": 1.0,
+   "z1": 1.5,
+   "tipo": "punch",
+   "licencia": {
+    "fuente": "Wikimedia Commons",
+    "descripcion": "Nerpa (Pusa sibirica) (3635255975).jpg",
+    "autor": "Sergey Gabdurakhmanov from Mountain View, USA",
+    "licencia": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Nerpa_(Pusa_sibirica)_(3635255975).jpg"
+   }
+  },
+  {
+   "palabra_inicio": 163,
+   "desfase": -0.02,
+   "clip": "commons/baikal_seals_at_the_ushkan_islands_31410031260.jpg",
+   "in": 0,
+   "cx": 0.72,
+   "cy": 0.4,
+   "z0": 1.7,
+   "z1": 1.55,
+   "licencia": {
+    "fuente": "Wikimedia Commons",
+    "descripcion": "Baikal seals at the Ushkan Islands (31410031260).jpg",
+    "autor": "Sergio Tittarini from Shanghai, China",
+    "licencia": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Baikal_seals_at_the_Ushkan_Islands_(31410031260).jpg"
+   }
+  },
+  {
+   "palabra_inicio": 171,
+   "desfase": 0.02,
+   "clip": "clips/px_14240947.mp4",
+   "in": 9.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "z0": 1.0,
+   "z1": 1.06,
+   "boton": true,
+   "licencia": {
+    "fuente": "Pexels",
+    "descripcion": "Gran Prismática vertical desde el aire",
+    "autor": "Vasilis Karkalas",
+    "licencia": "Licencia Pexels",
+    "url": "https://www.pexels.com/video/grand-prismatic-spring-in-yellowstone-14240947/"
+   }
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "slug": "s10_aguas",
+ "titulo": "Las aguas más extrañas del mundo",
+ "hoja": "guiones_curiosidades_2026-11-19/v4_5/10_aguas_mas_extranas.md",
+ "medios": "/workspace/pruebas_curiosidades/s10/_work",
+ "voz": {
+  "tomas": "/workspace/pruebas_curiosidades/s10/v2.0_vozD/_work/tomas",
+  "elegidas": [
+   "D_00_s43.wav",
+   "D_01_s44.wav",
+   "D_02_s42.wav",
+   "D_03_s42.wav",
+   "D_04_s44.wav",
+   "D_05_s42.wav",
+   "D_06_s43.wav",
+   "D_07_s42.wav",
+   "D_08_s43.wav",
+   "D_09_s42.wav",
+   "D_10_s45.wav",
+   "D_11_s45.wav",
+   "D_12_s44.wav",
+   "D_13_s44.wav"
+  ],
+  "nota": "Tomas elegidas en v2.0-v2.2 (frase 5: s42 por «salado»). Se fijan para que el render sea determinista."
+ },
+ "titulos": [
+  {
+   "lineas": [
+    "LAS AGUAS",
+    "MÁS EXTRAÑAS",
+    "DEL MUNDO"
+   ],
+   "palabra": 0,
+   "dur": 2.35
+  },
+  {
+   "lineas": [
+    "GRAN",
+    "PRISMÁTICA"
+   ],
+   "palabra": 8,
+   "dur": 1.5
+  },
+  {
+   "lineas": [
+    "MAR",
+    "MUERTO"
+   ],
+   "palabra": 48,
+   "dur": 1.55
+  },
+  {
+   "lineas": [
+    "SALAR",
+    "DE UYUNI"
+   ],
+   "palabra": 87,
+   "dur": 1.6
+  },
+  {
+   "lineas": [
+    "LAGO",
+    "BAIKAL"
+   ],
+   "palabra": 122,
+   "dur": 1.5
+  }
+ ],
+ "cifras": [
+  {
+   "palabra": 13,
+   "txt": "112",
+   "lab": "M",
+   "dur": 1.76
+  },
+  {
+   "palabra": 54,
+   "txt": "430",
+   "lab": "M",
+   "sub": "BAJO EL MAR",
+   "dur": 2.1
+  },
+  {
+   "palabra": 64,
+   "txt": "10",
+   "sub": "VECES MÁS SALADO",
+   "dur": 2.1
+  },
+  {
+   "palabra": 93,
+   "txt": "10.500",
+   "lab": "KM²",
+   "dur": 2.1
+  },
+  {
+   "palabra": 127,
+   "txt": "1.640",
+   "lab": "M",
+   "sub": "DE PROFUNDIDAD",
+   "dur": 2.1
+  },
+  {
+   "palabra": 146,
+   "txt": "20",
+   "sub": "MILLONES DE AÑOS",
+   "dur": 1.33
+  }
+ ],
+ "efectos": [
+  {
+   "efecto": "clic_cifra",
+   "palabra": 13,
+   "motivo": "entra la cifra 112 M"
+  }
+ ],
+ "swoosh_gancho": true,
+ "musica": {
+  "archivo": "hip_hop_02_lily_j.mp3",
+  "offset": 16.0,
+  "swoosh_cambio": "swoosh_cambio_2"
+ },
+ "reglas_metraje": "avisar",
+ "nota_reglas": "Short 10 v2.2 es anterior a la regla de vídeo (7-12-2026); se re-renderiza igual y solo se avisa."
+}
