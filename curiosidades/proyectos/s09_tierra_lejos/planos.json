@@ -4,468 +4,494 @@
    "ancla_palabra": {
     "i": 0
    },
-   "clip": "nasa/tierra_alejandose.mp4",
-   "in": 3.0,
-   "cx": 0.5,
+   "clip": "nasa/tierra65_b.mp4",
+   "in": 8.0,
+   "cx": 0.62,
    "cy": 0.5,
    "z0": 1.0,
-   "z1": 1.08,
+   "z1": 1.05,
+   "origen": "camara_real",
    "licencia": {
     "fuente": "NASA",
-    "descripcion": "La Tierra entera alejándose (Apollo 8), del vídeo «Earthrise - A Conversation with Apollo 8 Astronaut Bill Anders» (desde 36 s del original)",
+    "descripcion": "Nubes sobre el océano desde la Estación Espacial, vídeo 4K real («Earth from Space in 4K – Expedition 65 Edition») (desde 1343.0 s del original)",
     "autor": "NASA",
     "licencia": "NASA (dominio público)",
-    "url": "https://images.nasa.gov/details/Earthrise%20-%20A%20Conversation%20with%20Apollo%208%20Astronaut%20Bill%20Anders%20%28Official%20NASA%20Video%29"
+    "url": "https://images.nasa.gov/details/jsc2022m000172_Earth_in_4K_Expedition_65_Edition"
    }
   },
   {
    "ancla_palabra": {
     "i": 6
    },
-   "clip": "nasa/iss_exterior.mp4",
-   "in": 2.0,
-   "cx": 0.34,
+   "clip": "nasa/tierra_iss_65a.mp4",
+   "in": 14.0,
+   "cx": 0.5,
    "cy": 0.5,
    "z0": 1.0,
-   "z1": 1.06,
+   "z1": 1.05,
+   "origen": "camara_real",
    "licencia": {
     "fuente": "NASA",
-    "descripcion": "Exterior de la Estación Espacial con la Tierra detrás (Axiom Mission 1 Docking) (desde 440 s del original)",
+    "descripcion": "La Tierra con la estructura de la Estación Espacial en primer plano, vídeo 4K real («Earth from Space in 4K – Expedition 65 Edition») (desde 14.0 s del original)",
     "autor": "NASA",
     "licencia": "NASA (dominio público)",
-    "url": "https://images.nasa.gov/details/jsc2022m000099_Axiom_Mission-1_Docking_220409"
+    "url": "https://images.nasa.gov/details/jsc2022m000172_Earth_in_4K_Expedition_65_Edition"
    }
   },
   {
    "ancla_palabra": {
     "i": 11
    },
-   "clip": "nasa/iss_earthviews_1800.mp4",
-   "in": 0.5,
+   "clip": "nasa/cupula.mp4",
+   "in": 12.0,
    "cx": 0.5,
    "cy": 0.5,
    "z0": 1.0,
-   "z1": 1.06,
+   "z1": 1.05,
+   "origen": "camara_real",
    "licencia": {
     "fuente": "NASA",
-    "descripcion": "La Tierra desde la Estación Espacial («Earth Views», NASA)",
+    "descripcion": "Astronauta en la cúpula de la Estación Espacial y la Tierra por la ventana («Step Inside the International Space Station», 4K, sin narrador) (desde 852.0 s del original)",
     "autor": "NASA",
     "licencia": "NASA (dominio público)",
-    "url": "https://images.nasa.gov/details/NHQ_2020_1221_Earth%20Views"
+    "url": "https://images.nasa.gov/details/Step_Inside_the_Station-4K-Clean"
    }
   },
   {
    "ancla_palabra": {
     "i": 16
    },
-   "clip": "nasa/iss_earthviews_20.mp4",
-   "in": 0.5,
+   "clip": "nasa/tierra_iss_67a.mp4",
+   "in": 3.0,
    "cx": 0.5,
    "cy": 0.5,
    "z0": 1.0,
-   "z1": 1.06,
+   "z1": 1.05,
+   "origen": "camara_real",
    "licencia": {
     "fuente": "NASA",
-    "descripcion": "La Tierra desde la Estación Espacial («Earth Views», NASA)",
+    "descripcion": "La Tierra desde la Estación Espacial, vídeo 4K real («Earth in 4K – Expedition 67-68 Edition») (desde 153.0 s del original)",
     "autor": "NASA",
     "licencia": "NASA (dominio público)",
-    "url": "https://images.nasa.gov/details/NHQ_2020_1221_Earth%20Views"
+    "url": "https://images.nasa.gov/details/jsc2023m000111_Earth_in_4K_Space_Station_Expedition_67_68_Edition"
    }
   },
   {
    "ancla_palabra": {
     "i": 23
    },
-   "clip": "nasa/iss_earthviews_2200.mp4",
-   "in": 0.5,
+   "clip": "nasa/tierra65_e.mp4",
+   "in": 2.0,
    "cx": 0.5,
    "cy": 0.5,
    "z0": 1.0,
-   "z1": 1.06,
+   "z1": 1.05,
+   "origen": "camara_real",
    "licencia": {
     "fuente": "NASA",
-    "descripcion": "La Tierra desde la Estación Espacial («Earth Views», NASA)",
+    "descripcion": "El borde de la Tierra y su atmósfera desde la Estación Espacial, vídeo 4K real («Earth from Space in 4K – Expedition 65 Edition») (desde 2047.0 s del original)",
     "autor": "NASA",
     "licencia": "NASA (dominio público)",
-    "url": "https://images.nasa.gov/details/NHQ_2020_1221_Earth%20Views"
+    "url": "https://images.nasa.gov/details/jsc2022m000172_Earth_in_4K_Expedition_65_Edition"
    }
   },
   {
    "ancla_palabra": {
     "i": 29
    },
-   "clip": "nasa/iss_amanecer.mp4",
-   "in": 4.0,
+   "clip": "nasa/amanecer_65b.mp4",
+   "in": 10.0,
    "cx": 0.5,
    "cy": 0.5,
    "z0": 1.0,
-   "z1": 1.06,
+   "z1": 1.05,
+   "origen": "camara_real",
    "licencia": {
     "fuente": "NASA",
-    "descripcion": "Amanecer orbital sobre el limbo terrestre desde la Estación Espacial («Earth Views») (desde 0 s del original)",
+    "descripcion": "Amanecer orbital real visto desde la Estación Espacial («Earth from Space in 4K – Expedition 65 Edition») (desde 2672.0 s del original)",
     "autor": "NASA",
     "licencia": "NASA (dominio público)",
-    "url": "https://images.nasa.gov/details/NHQ_2020_1221_Earth%20Views"
+    "url": "https://images.nasa.gov/details/jsc2022m000172_Earth_in_4K_Expedition_65_Edition"
    }
   },
   {
    "ancla_palabra": {
     "i": 33
    },
-   "clip": "nasa/stg_expedicion1.mp4",
-   "in": 4.0,
+   "clip": "nasa/flotando_iss.mp4",
+   "in": 2.0,
    "cx": 0.5,
    "cy": 0.5,
    "z0": 1.0,
    "z1": 1.05,
+   "origen": "camara_real",
    "licencia": {
     "fuente": "NASA",
-    "descripcion": "Tripulación de la Expedición 1 flotando en la Estación (2000), «Space to Ground 344» (desde 40 s del original)",
+    "descripcion": "Astronauta flotando dentro de la Estación Espacial («Step Inside the International Space Station», 4K) (desde 2.0 s del original)",
     "autor": "NASA",
     "licencia": "NASA (dominio público)",
-    "url": "https://images.nasa.gov/details/jsc2020m000045_Space%20to%20Ground_344_201030"
+    "url": "https://images.nasa.gov/details/Step_Inside_the_Station-4K-Clean"
    }
   },
   {
    "ancla_palabra": {
     "i": 43
    },
-   "clip": "nasa/luna_aproximacion.mp4",
-   "in": 0.5,
+   "clip": "nasa/a2w_luna_tierra.mp4",
+   "in": 4.0,
    "cx": 0.5,
    "cy": 0.5,
    "z0": 1.0,
-   "z1": 1.06,
+   "z1": 1.05,
+   "origen": "camara_real",
    "licencia": {
     "fuente": "NASA",
-    "descripcion": "La Luna en un sobrevuelo (NASA SVS, «lunarflyby») (desde 0 s del original)",
+    "descripcion": "La Luna vista desde Orion en Artemis II (abril de 2026), vídeo real («Welcome Home, Artemis II») (desde 29.0 s del original)",
     "autor": "NASA",
     "licencia": "NASA (dominio público)",
-    "url": "https://images.nasa.gov/details/lunarflyby_1min_2160p30"
+    "url": "https://images.nasa.gov/details/Welcome%20Home%2C%20Artemis%20II%20%28Official%20NASA%20Recap%29"
    }
   },
   {
    "ancla_palabra": {
     "i": 50
    },
-   "clip": "nasa/luna_aproximacion.mp4",
-   "in": 24.0,
+   "clip": "nasa/apollo8_luna_tv.mp4",
+   "in": 90.0,
    "cx": 0.5,
    "cy": 0.5,
    "z0": 1.0,
-   "z1": 1.06,
+   "z1": 1.05,
+   "origen": "camara_real",
    "licencia": {
     "fuente": "NASA",
-    "descripcion": "La Luna en un sobrevuelo (NASA SVS, «lunarflyby») (desde 0 s del original)",
+    "descripcion": "Superficie lunar en la transmisión de TV del Apolo 8 (diciembre de 1968), compilación KSC 1969 (desde 1165.0 s del original)",
     "autor": "NASA",
     "licencia": "NASA (dominio público)",
-    "url": "https://images.nasa.gov/details/lunarflyby_1min_2160p30"
+    "url": "https://images.nasa.gov/details/KSC-1969-MH-NAS01-0001-Apollo_8_Review_Apollo_12_C7_Exit_White_Room-B_520"
    }
   },
   {
    "ancla_palabra": {
     "i": 55
    },
-   "clip": "nasa/earthrise_anim.mp4",
-   "in": 0.3,
+   "clip": "nasa/apollo8_luna_tv.mp4",
+   "in": 104.0,
    "cx": 0.5,
    "cy": 0.5,
    "z0": 1.0,
-   "z1": 1.06,
+   "z1": 1.05,
+   "origen": "camara_real",
    "licencia": {
     "fuente": "NASA",
-    "descripcion": "Superficie lunar desde la órbita y salida de la Tierra (recreación de Apollo 8, NASA) (desde 156 s del original)",
+    "descripcion": "Superficie lunar en la transmisión de TV del Apolo 8 (diciembre de 1968), compilación KSC 1969 (desde 1179.0 s del original)",
     "autor": "NASA",
     "licencia": "NASA (dominio público)",
-    "url": "https://images.nasa.gov/details/Earthrise%20-%20A%20Conversation%20with%20Apollo%208%20Astronaut%20Bill%20Anders%20%28Official%20NASA%20Video%29"
+    "url": "https://images.nasa.gov/details/KSC-1969-MH-NAS01-0001-Apollo_8_Review_Apollo_12_C7_Exit_White_Room-B_520"
    }
   },
   {
    "ancla_palabra": {
     "i": 60
    },
-   "clip": "nasa/tierra_alejandose.mp4",
-   "in": 12.5,
+   "clip": "nasa/apollo8_lanzamiento.mp4",
+   "in": 12.0,
    "cx": 0.5,
    "cy": 0.5,
    "z0": 1.0,
-   "z1": 1.06,
+   "z1": 1.05,
+   "origen": "camara_real",
    "licencia": {
     "fuente": "NASA",
-    "descripcion": "La Tierra entera alejándose (Apollo 8), del vídeo «Earthrise - A Conversation with Apollo 8 Astronaut Bill Anders» (desde 36 s del original)",
+    "descripcion": "Despegue del Saturno V del Apolo 8 (21-12-1968), compilación KSC 1969 (desde 470.0 s del original)",
     "autor": "NASA",
     "licencia": "NASA (dominio público)",
-    "url": "https://images.nasa.gov/details/Earthrise%20-%20A%20Conversation%20with%20Apollo%208%20Astronaut%20Bill%20Anders%20%28Official%20NASA%20Video%29"
+    "url": "https://images.nasa.gov/details/KSC-1969-MH-NAS01-0001-Apollo_8_Review_Apollo_12_C7_Exit_White_Room-B_520"
    }
   },
   {
    "ancla_palabra": {
     "i": 66
    },
-   "clip": "nasa/earthrise_anim.mp4",
-   "in": 10.4,
-   "cx": 0.58,
-   "cy": 0.5,
-   "z0": 1.0,
-   "z1": 1.06,
+   "clip": "nasa/apollo8_tierra_tv.mp4",
+   "in": 33.0,
+   "cx": 0.72,
+   "cy": 0.3,
+   "z0": 1.3,
+   "z1": 1.36,
+   "origen": "camara_real",
    "licencia": {
     "fuente": "NASA",
-    "descripcion": "Superficie lunar desde la órbita y salida de la Tierra (recreación de Apollo 8, NASA) (desde 156 s del original)",
+    "descripcion": "La Tierra en la transmisión de TV del Apolo 8 (1968), compilación KSC 1969 (desde 818.0 s del original)",
     "autor": "NASA",
     "licencia": "NASA (dominio público)",
-    "url": "https://images.nasa.gov/details/Earthrise%20-%20A%20Conversation%20with%20Apollo%208%20Astronaut%20Bill%20Anders%20%28Official%20NASA%20Video%29"
+    "url": "https://images.nasa.gov/details/KSC-1969-MH-NAS01-0001-Apollo_8_Review_Apollo_12_C7_Exit_White_Room-B_520"
    }
   },
   {
    "ancla_palabra": {
     "i": 71
    },
-   "clip": "nasa/luna_horizonte.mp4",
-   "in": 5.5,
-   "cx": 0.45,
+   "clip": "nasa/apollo8_luna_tv.mp4",
+   "in": 125.0,
+   "cx": 0.5,
    "cy": 0.5,
    "z0": 1.0,
-   "z1": 1.06,
+   "z1": 1.05,
+   "origen": "camara_real",
    "licencia": {
     "fuente": "NASA",
-    "descripcion": "La Tierra sobre el horizonte lunar (recreación de Apollo 8, NASA) (desde 244 s del original)",
+    "descripcion": "Superficie lunar en la transmisión de TV del Apolo 8 (diciembre de 1968), compilación KSC 1969 (desde 1200.0 s del original)",
     "autor": "NASA",
     "licencia": "NASA (dominio público)",
-    "url": "https://images.nasa.gov/details/Earthrise%20-%20A%20Conversation%20with%20Apollo%208%20Astronaut%20Bill%20Anders%20%28Official%20NASA%20Video%29"
+    "url": "https://images.nasa.gov/details/KSC-1969-MH-NAS01-0001-Apollo_8_Review_Apollo_12_C7_Exit_White_Room-B_520"
    }
   },
   {
    "ancla_palabra": {
     "i": 76
    },
-   "clip": "nasa/earthrise_anim.mp4",
-   "in": 26.6,
-   "cx": 0.5,
+   "clip": "nasa/apollo8_tripulacion.mp4",
+   "in": 3.1,
+   "cx": 0.6,
    "cy": 0.5,
    "z0": 1.0,
    "z1": 1.05,
+   "origen": "camara_real",
    "licencia": {
     "fuente": "NASA",
-    "descripcion": "Superficie lunar desde la órbita y salida de la Tierra (recreación de Apollo 8, NASA) (desde 156 s del original)",
+    "descripcion": "La tripulación del Apolo 8 camino de la plataforma (1968), compilación KSC 1969 (desde 441.1 s del original)",
     "autor": "NASA",
     "licencia": "NASA (dominio público)",
-    "url": "https://images.nasa.gov/details/Earthrise%20-%20A%20Conversation%20with%20Apollo%208%20Astronaut%20Bill%20Anders%20%28Official%20NASA%20Video%29"
+    "url": "https://images.nasa.gov/details/KSC-1969-MH-NAS01-0001-Apollo_8_Review_Apollo_12_C7_Exit_White_Room-B_520"
    }
   },
   {
    "ancla_palabra": {
     "i": 81
    },
-   "clip": "nasa/earthrise_anim.mp4",
-   "in": 4.5,
+   "clip": "nasa/apollo8_luna_tv.mp4",
+   "in": 118.0,
    "cx": 0.5,
    "cy": 0.5,
    "z0": 1.0,
-   "z1": 1.06,
+   "z1": 1.05,
+   "origen": "camara_real",
    "licencia": {
     "fuente": "NASA",
-    "descripcion": "Superficie lunar desde la órbita y salida de la Tierra (recreación de Apollo 8, NASA) (desde 156 s del original)",
+    "descripcion": "Superficie lunar en la transmisión de TV del Apolo 8 (diciembre de 1968), compilación KSC 1969 (desde 1193.0 s del original)",
     "autor": "NASA",
     "licencia": "NASA (dominio público)",
-    "url": "https://images.nasa.gov/details/Earthrise%20-%20A%20Conversation%20with%20Apollo%208%20Astronaut%20Bill%20Anders%20%28Official%20NASA%20Video%29"
+    "url": "https://images.nasa.gov/details/KSC-1969-MH-NAS01-0001-Apollo_8_Review_Apollo_12_C7_Exit_White_Room-B_520"
    }
   },
   {
    "ancla_palabra": {
     "i": 87
    },
-   "clip": "nasa/marte_terreno.mp4",
-   "in": 34.0,
-   "cx": 0.62,
-   "cy": 0.5,
-   "z0": 1.0,
-   "z1": 1.06,
+   "clip": "nasa/marte_descenso.mp4",
+   "in": 60.0,
+   "cx": 0.5,
+   "cy": 0.41,
+   "z0": 1.22,
+   "z1": 1.28,
+   "origen": "camara_real",
    "licencia": {
     "fuente": "NASA",
-    "descripcion": "Paisajes de Marte del rover Curiosity («Curiosity Mars Rover Finds a Changing Landscape», JPL) (desde 0 s del original)",
+    "descripcion": "Descenso real de Perseverance sobre Marte, cámaras de a bordo (18-2-2021) (desde 93.0 s del original)",
     "autor": "NASA",
     "licencia": "NASA (dominio público)",
-    "url": "https://images.nasa.gov/details/JPL-20210816-MSLf-0001-2160"
+    "url": "https://images.nasa.gov/details/JPL-20210222-M2020f-0001-Perseverance%20Rover%E2%80%99s%20Descent%20and%20Touchdown%20on%20Mars"
    }
   },
   {
    "ancla_palabra": {
     "i": 92
    },
-   "clip": "nasa/marte_rover.mp4",
-   "in": 5.5,
-   "cx": 0.5,
-   "cy": 0.6,
+   "clip": "nasa/marte_aterrizaje.mp4",
+   "in": 2.0,
+   "cx": 0.27,
+   "cy": 0.5,
    "z0": 1.0,
-   "z1": 1.06,
+   "z1": 1.05,
+   "origen": "camara_real",
    "licencia": {
     "fuente": "NASA",
-    "descripcion": "Animación del rover Curiosity en Marte («Mars Report: Communicating with Curiosity», JPL) (desde 48 s del original)",
+    "descripcion": "Aterrizaje real de Perseverance en Marte: el robot bajando del módulo de descenso y el polvo (cámaras de a bordo) (desde 172.0 s del original)",
     "autor": "NASA",
     "licencia": "NASA (dominio público)",
-    "url": "https://images.nasa.gov/details/JPL-20240912_MSLf-0001-Mars%20Report%20Communicating%20with%20Curiosity"
+    "url": "https://images.nasa.gov/details/JPL-20210222-M2020f-0001-Perseverance%20Rover%E2%80%99s%20Descent%20and%20Touchdown%20on%20Mars"
    }
   },
   {
    "ancla_palabra": {
     "i": 97
    },
-   "clip": "nasa/marte_terreno.mp4",
-   "in": 20.0,
-   "cx": 0.4,
-   "cy": 0.55,
-   "z0": 1.0,
-   "z1": 1.06,
+   "clip": "nasa/marte_descenso.mp4",
+   "in": 118.0,
+   "cx": 0.5,
+   "cy": 0.41,
+   "z0": 1.22,
+   "z1": 1.28,
+   "origen": "camara_real",
    "licencia": {
     "fuente": "NASA",
-    "descripcion": "Paisajes de Marte del rover Curiosity («Curiosity Mars Rover Finds a Changing Landscape», JPL) (desde 0 s del original)",
+    "descripcion": "Descenso real de Perseverance sobre Marte, cámaras de a bordo (18-2-2021) (desde 151.0 s del original)",
     "autor": "NASA",
     "licencia": "NASA (dominio público)",
-    "url": "https://images.nasa.gov/details/JPL-20210816-MSLf-0001-2160"
+    "url": "https://images.nasa.gov/details/JPL-20210222-M2020f-0001-Perseverance%20Rover%E2%80%99s%20Descent%20and%20Touchdown%20on%20Mars"
    }
   },
   {
    "ancla_palabra": {
     "i": 103
    },
-   "clip": "nasa/marte_terreno.mp4",
-   "in": 60.0,
+   "clip": "nasa/marte_descenso.mp4",
+   "in": 88.0,
    "cx": 0.5,
-   "cy": 0.5,
-   "z0": 1.0,
-   "z1": 1.06,
+   "cy": 0.41,
+   "z0": 1.22,
+   "z1": 1.28,
+   "origen": "camara_real",
    "licencia": {
     "fuente": "NASA",
-    "descripcion": "Paisajes de Marte del rover Curiosity («Curiosity Mars Rover Finds a Changing Landscape», JPL) (desde 0 s del original)",
+    "descripcion": "Descenso real de Perseverance sobre Marte, cámaras de a bordo (18-2-2021) (desde 121.0 s del original)",
     "autor": "NASA",
     "licencia": "NASA (dominio público)",
-    "url": "https://images.nasa.gov/details/JPL-20210816-MSLf-0001-2160"
+    "url": "https://images.nasa.gov/details/JPL-20210222-M2020f-0001-Perseverance%20Rover%E2%80%99s%20Descent%20and%20Touchdown%20on%20Mars"
    }
   },
   {
    "ancla_palabra": {
     "i": 108
    },
-   "clip": "nasa/marte_rover.mp4",
-   "in": 10.3,
+   "clip": "nasa/marte_descenso.mp4",
+   "in": 130.0,
    "cx": 0.5,
-   "cy": 0.6,
-   "z0": 1.0,
-   "z1": 1.06,
+   "cy": 0.41,
+   "z0": 1.22,
+   "z1": 1.28,
+   "origen": "camara_real",
    "licencia": {
     "fuente": "NASA",
-    "descripcion": "Animación del rover Curiosity en Marte («Mars Report: Communicating with Curiosity», JPL) (desde 48 s del original)",
+    "descripcion": "Descenso real de Perseverance sobre Marte, cámaras de a bordo (18-2-2021) (desde 163.0 s del original)",
     "autor": "NASA",
     "licencia": "NASA (dominio público)",
-    "url": "https://images.nasa.gov/details/JPL-20240912_MSLf-0001-Mars%20Report%20Communicating%20with%20Curiosity"
+    "url": "https://images.nasa.gov/details/JPL-20210222-M2020f-0001-Perseverance%20Rover%E2%80%99s%20Descent%20and%20Touchdown%20on%20Mars"
    }
   },
   {
    "ancla_palabra": {
     "i": 113
    },
-   "clip": "nasa/marte_terreno.mp4",
-   "in": 117.0,
-   "cx": 0.5,
-   "cy": 0.5,
-   "z0": 1.0,
-   "z1": 1.06,
+   "clip": "nasa/marte_aterrizaje.mp4",
+   "in": 7.0,
+   "cx": 0.73,
+   "cy": 0.41,
+   "z0": 1.22,
+   "z1": 1.28,
+   "origen": "camara_real",
    "licencia": {
     "fuente": "NASA",
-    "descripcion": "Paisajes de Marte del rover Curiosity («Curiosity Mars Rover Finds a Changing Landscape», JPL) (desde 0 s del original)",
+    "descripcion": "Aterrizaje real de Perseverance en Marte: el robot bajando del módulo de descenso y el polvo (cámaras de a bordo) (desde 177.0 s del original)",
     "autor": "NASA",
     "licencia": "NASA (dominio público)",
-    "url": "https://images.nasa.gov/details/JPL-20210816-MSLf-0001-2160"
+    "url": "https://images.nasa.gov/details/JPL-20210222-M2020f-0001-Perseverance%20Rover%E2%80%99s%20Descent%20and%20Touchdown%20on%20Mars"
    }
   },
   {
    "ancla_palabra": {
     "i": 119
    },
-   "clip": "nasa/voyager_anim.mp4",
-   "in": 9.5,
-   "cx": 0.55,
+   "clip": "nasa/voyager_lanzamiento.mp4",
+   "in": 11.0,
+   "cx": 0.5,
    "cy": 0.5,
    "z0": 1.0,
-   "z1": 1.08,
+   "z1": 1.05,
+   "origen": "camara_real",
    "licencia": {
     "fuente": "NASA",
-    "descripcion": "Animación de la sonda Voyager 1 y su trayectoria («A Message for Voyager 1», NASA) (desde 40 s del original)",
+    "descripcion": "Lanzamiento real de la Voyager 1 en un Titan IIIE-Centaur (5-9-1977) (desde 14.0 s del original)",
     "autor": "NASA",
     "licencia": "NASA (dominio público)",
-    "url": "https://images.nasa.gov/details/jsc2026m000957_From_the_International_Space_Station_to_Interstellar_Space_A_Message_for_Voyager_1_261119"
+    "url": "https://images.nasa.gov/details/JPL-19770905-VOYAGEf-0001-AVC2002151%20Voyager%201%20Launches"
    }
   },
   {
    "ancla_palabra": {
     "i": 123
    },
-   "clip": "nasa/voyager_anim.mp4",
-   "in": 24.0,
+   "clip": "nasa/voyager_disco_sala.mp4",
+   "in": 2.0,
    "cx": 0.5,
    "cy": 0.5,
    "z0": 1.0,
-   "z1": 1.06,
+   "z1": 1.05,
+   "origen": "camara_real",
    "licencia": {
     "fuente": "NASA",
-    "descripcion": "Animación de la sonda Voyager 1 y su trayectoria («A Message for Voyager 1», NASA) (desde 40 s del original)",
+    "descripcion": "El Disco de Oro y la sonda Voyager en la sala limpia del JPL (1977), película real (desde 27.0 s del original)",
     "autor": "NASA",
     "licencia": "NASA (dominio público)",
-    "url": "https://images.nasa.gov/details/jsc2026m000957_From_the_International_Space_Station_to_Interstellar_Space_A_Message_for_Voyager_1_261119"
+    "url": "https://images.nasa.gov/details/JPL-19770905-VOYAGEf-0001-AVC2002151%20Voyager%201%20Launches"
    }
   },
   {
    "ancla_palabra": {
     "i": 127
    },
-   "clip": "nasa/voyager_anim.mp4",
-   "in": 12.5,
+   "clip": "nasa/voyager_disco_sala.mp4",
+   "in": 26.0,
    "cx": 0.5,
    "cy": 0.5,
    "z0": 1.0,
-   "z1": 1.08,
+   "z1": 1.05,
+   "origen": "camara_real",
    "licencia": {
     "fuente": "NASA",
-    "descripcion": "Animación de la sonda Voyager 1 y su trayectoria («A Message for Voyager 1», NASA) (desde 40 s del original)",
+    "descripcion": "El Disco de Oro y la sonda Voyager en la sala limpia del JPL (1977), película real (desde 51.0 s del original)",
     "autor": "NASA",
     "licencia": "NASA (dominio público)",
-    "url": "https://images.nasa.gov/details/jsc2026m000957_From_the_International_Space_Station_to_Interstellar_Space_A_Message_for_Voyager_1_261119"
+    "url": "https://images.nasa.gov/details/JPL-19770905-VOYAGEf-0001-AVC2002151%20Voyager%201%20Launches"
    }
   },
   {
    "ancla_palabra": {
     "i": 133
    },
-   "clip": "nasa/voyager_anim.mp4",
-   "in": 27.6,
+   "clip": "nasa/voyager_lanzamiento.mp4",
+   "in": 7.0,
    "cx": 0.5,
    "cy": 0.5,
    "z0": 1.0,
-   "z1": 1.06,
+   "z1": 1.05,
+   "origen": "camara_real",
    "licencia": {
     "fuente": "NASA",
-    "descripcion": "Animación de la sonda Voyager 1 y su trayectoria («A Message for Voyager 1», NASA) (desde 40 s del original)",
+    "descripcion": "Lanzamiento real de la Voyager 1 en un Titan IIIE-Centaur (5-9-1977) (desde 10.0 s del original)",
     "autor": "NASA",
     "licencia": "NASA (dominio público)",
-    "url": "https://images.nasa.gov/details/jsc2026m000957_From_the_International_Space_Station_to_Interstellar_Space_A_Message_for_Voyager_1_261119"
+    "url": "https://images.nasa.gov/details/JPL-19770905-VOYAGEf-0001-AVC2002151%20Voyager%201%20Launches"
    }
   },
   {
    "ancla_palabra": {
     "i": 140
    },
-   "clip": "nasa/voyager_anim.mp4",
-   "in": 19.4,
+   "clip": "nasa/voyager_disco_sala.mp4",
+   "in": 22.0,
    "cx": 0.5,
    "cy": 0.5,
    "z0": 1.0,
-   "z1": 1.06,
+   "z1": 1.05,
+   "origen": "camara_real",
    "licencia": {
     "fuente": "NASA",
-    "descripcion": "Animación de la sonda Voyager 1 y su trayectoria («A Message for Voyager 1», NASA) (desde 40 s del original)",
+    "descripcion": "El Disco de Oro y la sonda Voyager en la sala limpia del JPL (1977), película real (desde 47.0 s del original)",
     "autor": "NASA",
     "licencia": "NASA (dominio público)",
-    "url": "https://images.nasa.gov/details/jsc2026m000957_From_the_International_Space_Station_to_Interstellar_Space_A_Message_for_Voyager_1_261119"
+    "url": "https://images.nasa.gov/details/JPL-19770905-VOYAGEf-0001-AVC2002151%20Voyager%201%20Launches"
    }
   },
   {
@@ -478,85 +504,89 @@
    "cy": 0.5,
    "z0": 1.0,
    "z1": 1.12,
+   "sin_video": "Foto histórica de la Voyager 1 (1990): no existe vídeo de ella. Única excepción: ≤2 s, entre dos vídeos.",
    "licencia": {
     "fuente": "NASA",
     "descripcion": "«Pale Blue Dot Revisited» (2020): la Tierra como un punto azul fotografiada por la Voyager 1 el 14-2-1990",
     "autor": "NASA/JPL-Caltech",
     "licencia": "NASA (dominio público)",
     "url": "https://images.nasa.gov/details/PIA23645"
-   },
-   "sin_video": "Foto histórica de la Voyager 1 (1990): no existe vídeo de ella. Única excepción: ≤2 s, entre dos vídeos."
+   }
   },
   {
    "ancla_palabra": {
     "i": 153
    },
-   "clip": "nasa/tierra_punto_orion.mp4",
-   "in": 20.0,
-   "cx": 0.6,
+   "clip": "nasa/voyager_lanzamiento.mp4",
+   "in": 9.6,
+   "cx": 0.5,
    "cy": 0.5,
    "z0": 1.0,
    "z1": 1.05,
+   "origen": "camara_real",
    "licencia": {
     "fuente": "NASA",
-    "descripcion": "La Tierra como un punto junto a un panel solar de Orion (Artemis I) (desde 0 s del original)",
+    "descripcion": "Lanzamiento real de la Voyager 1 en un Titan IIIE-Centaur (5-9-1977) (desde 12.6 s del original)",
     "autor": "NASA",
     "licencia": "NASA (dominio público)",
-    "url": "https://images.nasa.gov/details/ART-SAW4_2022_325_1305_SHARED_art001m1203251305"
+    "url": "https://images.nasa.gov/details/JPL-19770905-VOYAGEf-0001-AVC2002151%20Voyager%201%20Launches"
    }
   },
   {
    "ancla_palabra": {
     "i": 155
    },
-   "clip": "nasa/tierra_punto_orion.mp4",
-   "in": 30.0,
-   "cx": 0.6,
+   "clip": "nasa/ciudades_noche_b.mp4",
+   "in": 9.0,
+   "cx": 0.5,
    "cy": 0.5,
    "z0": 1.0,
    "z1": 1.05,
+   "origen": "camara_real",
    "licencia": {
     "fuente": "NASA",
-    "descripcion": "La Tierra como un punto junto a un panel solar de Orion (Artemis I) (desde 0 s del original)",
+    "descripcion": "Luces de ciudades de noche desde la Estación Espacial, vídeo 4K real («Earth in 4K – Expedition 67-68 Edition») (desde 2894.0 s del original)",
     "autor": "NASA",
     "licencia": "NASA (dominio público)",
-    "url": "https://images.nasa.gov/details/ART-SAW4_2022_325_1305_SHARED_art001m1203251305"
+    "url": "https://images.nasa.gov/details/jsc2023m000111_Earth_in_4K_Space_Station_Expedition_67_68_Edition"
    }
   },
   {
    "ancla_palabra": {
     "i": 163
    },
-   "clip": "nasa/tierra_alejandose.mp4",
-   "in": 17.0,
-   "cx": 0.55,
+   "clip": "nasa/cupula.mp4",
+   "in": 18.0,
+   "cx": 0.5,
    "cy": 0.5,
    "z0": 1.0,
-   "z1": 1.1,
+   "z1": 1.05,
+   "origen": "camara_real",
    "licencia": {
     "fuente": "NASA",
-    "descripcion": "La Tierra entera alejándose (Apollo 8), del vídeo «Earthrise - A Conversation with Apollo 8 Astronaut Bill Anders» (desde 36 s del original)",
+    "descripcion": "Astronauta en la cúpula de la Estación Espacial y la Tierra por la ventana («Step Inside the International Space Station», 4K, sin narrador) (desde 858.0 s del original)",
     "autor": "NASA",
     "licencia": "NASA (dominio público)",
-    "url": "https://images.nasa.gov/details/Earthrise%20-%20A%20Conversation%20with%20Apollo%208%20Astronaut%20Bill%20Anders%20%28Official%20NASA%20Video%29"
+    "url": "https://images.nasa.gov/details/Step_Inside_the_Station-4K-Clean"
    }
   },
   {
    "ancla_palabra": {
     "i": 170
    },
-   "clip": "nasa/tierra_creciente_orion.mp4",
-   "in": 30.0,
+   "clip": "nasa/tierra21_d.mp4",
+   "in": 3.0,
    "cx": 0.5,
    "cy": 0.5,
    "z0": 1.0,
-   "z1": 1.06,
+   "z1": 1.05,
+   "origen": "camara_real",
    "licencia": {
     "fuente": "NASA",
-    "descripcion": "Tierra creciente desde la nave Orion (Artemis I, «FD 20 3») (desde 20 s del original)",
+    "descripcion": "Océano y nubes desde la Estación Espacial, vídeo 4K real («4K Earth Views Extended Cut for Earth Day 2021») (desde 2128.0 s del original)",
     "autor": "NASA",
     "licencia": "NASA (dominio público)",
-    "url": "https://images.nasa.gov/details/FD%2020%203"
+    "url": "https://images.nasa.gov/details/jsc2021m000138_4K_Earth_Views_Extended_Cut_for_Earth_Day_%202021_210422-4KMP4"
    }
   }
  ]
