@@ -35,6 +35,8 @@ def main(argv=None):
     ap.add_argument("--palabras", default=None, help="usar estos tiempos por palabra en vez de Whisper (depuración)")
     ap.add_argument("--hasta", choices=["voz", "palabras", "imagen", "todo"], default="todo")
     ap.add_argument("--conservar-intermedios", action="store_true")
+    ap.add_argument("--movimiento", choices=["fallar", "avisar", "no"], default=None,
+                    help="comprobación de movimiento real (por defecto la de proyecto.json, y si no 'fallar')")
     a = ap.parse_args(argv)
 
     p = proyecto.cargar(a.proyecto, medios=a.medios, tomas=a.tomas)
@@ -86,6 +88,18 @@ def main(argv=None):
     rep["reglas_metraje"] = dict(modo=p.extra.get("reglas_metraje", "fallar"), incumplimientos=fallos)
     json.dump(rep, open(tr / "planos_informe.json", "w"), ensure_ascii=False, indent=1)
     reglas.aplicar(fallos, rep["reglas_metraje"]["modo"])
+    # movimiento real: nada de fotos con paneo/zoom disfrazadas de vídeo
+    modo_mov = a.movimiento or p.extra.get("movimiento", "fallar")
+    if modo_mov != "no":
+        from curiosidades.montaje import movimiento
+        medidas = movimiento.comprobar_planos(p.planos, R.BOUNDS, p.medios, C.FPS)
+        f_mov = movimiento.fallos(medidas)
+        rep["movimiento"] = dict(modo=modo_mov, umbrales=dict(cambio_local=movimiento.MOV_CAMBIO_LOCAL, celdas=movimiento.MOV_CELDAS,
+                                 fija_global_px=movimiento.MOV_FIJA_GLOBAL_PX), medidas=medidas, incumplimientos=f_mov)
+        json.dump(rep, open(tr / "planos_informe.json", "w"), ensure_ascii=False, indent=1)
+        for m in medidas:
+            log("movimiento plano", m["plano"], m["clip"], m["veredicto"], "cambio", m["cambio_local"], "celdas", m["celdas_movimiento"])
+        reglas.aplicar(f_mov, modo_mov)
     R.encode(tr / "video_sin_audio.mp4")
     render.destello(tr / "video_sin_audio.mp4", tr / "video_destello.mp4", rep["cambios"])
     if not a.conservar_intermedios:

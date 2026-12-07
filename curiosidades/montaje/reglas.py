@@ -6,6 +6,9 @@
 - Nunca dos fotos seguidas.
 - Ningún tramo de más de 2 s con imagen fija.
 - Cada frase tiene al menos un plano de vídeo mientras se dice.
+- Cada plano de vídeo declara "origen": "camara_real" (y la curación lo verifica mirando el clip). Presentadores,
+  ilustraciones, renders 3D y animaciones no valen aunque se muevan: la comprobación de movimiento
+  (movimiento.py) no los distingue de un vídeo real, así que se excluyen por declaración.
 Modo "fallar" (por defecto) o "avisar" (solo para re-renderizar material antiguo, p. ej. el Short 10 v2.2).
 """
 from __future__ import annotations
@@ -14,6 +17,8 @@ from pathlib import Path
 
 EXT_FOTO = {".jpg", ".jpeg", ".png", ".webp", ".tif", ".tiff", ".bmp"}
 MAX_FIJA_S = 2.0
+ORIGEN_VALIDO = "camara_real"
+ORIGENES_PROHIBIDOS = {"presentador", "ilustracion", "render", "render_3d", "animacion", "cgi", "recreacion"}
 
 
 class MetrajeInvalido(ValueError):
@@ -49,6 +54,14 @@ def comprobar(planos: list[dict], bounds: list[tuple[int, int]], palabras: list[
             fr = palabras[w]["frase"] if isinstance(w, int) and 0 <= w < len(palabras) else None
             if fr not in frases_con_foto:
                 fallos.append(dict(plano=k, regla=f"foto en la frase {fr}, que no tiene foto_permitida en la hoja", clip=s["clip"], dur=round(d, 3)))
+    for k, s in enumerate(planos):
+        if es_foto(s["clip"]):
+            continue
+        o = s.get("origen")
+        if o != ORIGEN_VALIDO:
+            motivo = (f"origen '{o}' no permitido: solo vídeo de cámara real (nada de presentadores, ilustraciones, renders 3D ni animaciones)"
+                      if o else "falta 'origen': 'camara_real' (declara que es vídeo de cámara real, no presentador, ilustración, render ni animación)")
+            fallos.append(dict(plano=k, regla=motivo, clip=s["clip"]))
     # cada frase con al menos un plano de vídeo mientras suena
     frases = sorted({w["frase"] for w in palabras})
     for f in frases:
