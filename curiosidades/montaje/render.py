@@ -2,7 +2,7 @@
 
 - Planos desde planos.json, con el corte en la palabra (Whisper) más su desfase.
 - Fotos y vídeos con un único movimiento de cámara (z0 -> z1; «punch» = ease-out rápido).
-- Títulos grandes (Anton, blanco con contorno negro) que entran en su palabra.
+- Títulos grandes (Anton, blanco con contorno negro grueso y sombra) que entran en su palabra.
 - Cifras grandes con pop 0 -> 125 % en 0,12 s y vuelta a 100 % en 0,10 s. Sin barras ni contadores.
 - Botón SUSCRÍBETE con el mismo pop, en el primer fotograma de «Suscríbete».
 - Destello blanco + desenfoque de 0,26 s en cada cambio de tema (filtro ffmpeg, ``destello``).
@@ -76,6 +76,9 @@ class Render:
         self.BOUNDS = self.shot_bounds()
         self.CAMBIO_F = [self.BOUNDS[k][0] for k, s in enumerate(self.SHOTS) if s.get("destello")]
         self.TW = self.title_windows()
+        # estilo de los títulos: por defecto contorno negro grueso + sombra marcada (legibles sobre fondos claros);
+        # proyecto.json puede fijar "estilo_titulos" (el Short 10 v2.2 usa el estilo antiguo para reproducirse igual)
+        self.estilo = dict(C.ESTILO_TITULOS, **(p.extra.get("estilo_titulos") or {}))
 
     # ---- tiempos, todo POR PALABRA ----
     def wt0(self, i):
@@ -139,12 +142,28 @@ class Render:
             else:
                 track = (1 - ease(prog)) * min(26.0, room)
             total = sum(widths) + track * (len(ln) - 1)
-            x = W / 2 - total / 2
-            for ch, wch in zip(ln, widths):
-                d.text((x, y), ch, font=f2, fill=(255, 255, 255, 255), anchor="lm", stroke_width=3, stroke_fill=(15, 15, 15, 255))
-                x += wch + track
+            x0 = W / 2 - total / 2
+            # dos pasadas: primero todos los contornos y después todos los rellenos, para que el contorno
+            # grueso de una letra no tape a la de al lado cuando se juntan
+            cont = max(1, int(round(self.estilo["contorno"] * f2.size / 220)))
+            if self.estilo.get("una_pasada"):   # estilo v2.2 tal cual (contorno fino, letra a letra)
+                x = x0
+                for ch, wch in zip(ln, widths):
+                    d.text((x, y), ch, font=f2, fill=(255, 255, 255, 255), anchor="lm", stroke_width=self.estilo["contorno"], stroke_fill=(15, 15, 15, 255))
+                    x += wch + track
+                y += lh
+                continue
+            for pasada in ("contorno", "relleno"):
+                x = x0
+                for ch, wch in zip(ln, widths):
+                    if pasada == "contorno":
+                        d.text((x, y), ch, font=f2, fill=(10, 10, 10, 255), anchor="lm", stroke_width=cont, stroke_fill=(10, 10, 10, 255))
+                    else:
+                        d.text((x, y), ch, font=f2, fill=(255, 255, 255, 255), anchor="lm")
+                    x += wch + track
             y += lh
-        out = shadowed(lay)
+        e = self.estilo
+        out = shadowed(lay, blur=e["sombra_blur"], dy=e["sombra_dy"], k=e["sombra_k"])
         if alpha < 1:
             out.putalpha(out.getchannel("A").point(lambda v: int(v * alpha)))
         return out

@@ -120,5 +120,13 @@
   "swoosh_cambio": "swoosh_cambio_2"
  },
  "reglas_metraje": "avisar",
- "nota_reglas": "Short 10 v2.2 es anterior a la regla de vídeo (7-12-2026); se re-renderiza igual y solo se avisa."
+ "nota_reglas": "Short 10 v2.2 es anterior a las reglas de vídeo y de movimiento (7-12-2026); se re-renderiza igual (con su estilo de títulos) y solo se avisa.",
+ "estilo_titulos": {
+  "contorno": 3,
+  "sombra_blur": 16,
+  "sombra_dy": 6,
+  "sombra_k": 0.8,
+  "una_pasada": true
+ },
+ "movimiento": "avisar"
 }

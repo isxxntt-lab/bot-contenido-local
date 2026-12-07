@@ -44,3 +44,8 @@ def _ruta(var: str, defecto: str) -> Path:
 FUENTE_TITULOS = _ruta("CURIOSIDADES_FUENTE_ANTON", "/usr/share/fonts/truetype/sand-box/google/Anton/Anton-Regular.ttf")
 SFX_DIR = _ruta("CURIOSIDADES_SFX", "/workspace/referencias_curiosidades/sfx/normalizados")
 MUSICA_DIR = _ruta("CURIOSIDADES_MUSICA", "/workspace/pruebas_curiosidades/s10/_work/musica")
+
+# Títulos (7-12-2026): contorno negro grueso + sombra por defecto. "contorno" en px para letra de 220 px
+# (se escala con el tamaño); sombra = desenfoque, desplazamiento vertical y opacidad.
+ESTILO_TITULOS = dict(contorno=13, sombra_blur=7, sombra_dy=11, sombra_k=1.0)
+ESTILO_TITULOS_V22 = dict(contorno=3, sombra_blur=16, sombra_dy=6, sombra_k=0.8, una_pasada=True)   # el de v2.2, para reproducirlo
