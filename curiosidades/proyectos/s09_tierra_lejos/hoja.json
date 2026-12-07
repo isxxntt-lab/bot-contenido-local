@@ -1,0 +1,3142 @@
+{
+ "formato": "hoja_curiosidades",
+ "version": "v4_5",
+ "video": "09",
+ "slug": "s09_tierra_lejos",
+ "titulo": "La Tierra vista desde más lejos",
+ "origen": {
+  "hoja": "/workspace/guiones_curiosidades_2026-11-19/v4_5/escenas_09.md",
+  "locucion": "/workspace/guiones_curiosidades_2026-11-19/v4_5/locucion_09.txt",
+  "guion": "/workspace/guiones_curiosidades_2026-11-19/v4_5/09_lo_que_la_nasa_filmo_mas_lejos.md"
+ },
+ "locucion": "La Tierra vista desde más lejos. La estación espacial: la fotografía desde cuatrocientos kilómetros de altura. Da una vuelta al planeta cada noventa minutos, así que sus astronautas ven dieciséis amaneceres al día. Y lleva habitada sin parar desde el año dos mil. La Luna: está de media a trescientos ochenta y cuatro mil kilómetros. Desde allí, en la Nochebuena de mil novecientos sesenta y ocho, un astronauta fotografió la Tierra saliendo por el horizonte lunar. Eran los primeros humanos en dar la vuelta a la Luna. Marte: en dos mil catorce, un robot fotografió la Tierra desde su superficie, a más de ciento cincuenta millones de kilómetros. Desde allí, la Tierra es solo una estrella más del atardecer. La sonda Vóyager uno: en mil novecientos noventa giró su cámara hacia casa desde más de seis mil millones de kilómetros. En esa foto, la Tierra es un punto azul que ni siquiera llena un píxel. Todo lo que conoces, y todas las personas que han existido, caben en ese puntito. Suscríbete para más curiosidades.",
+ "palabras": [
+  {
+   "i": 0,
+   "texto": "La",
+   "norm": "la",
+   "t_est": 0.0,
+   "frase": 0
+  },
+  {
+   "i": 1,
+   "texto": "Tierra",
+   "norm": "tierra",
+   "t_est": 0.18,
+   "frase": 0
+  },
+  {
+   "i": 2,
+   "texto": "vista",
+   "norm": "vista",
+   "t_est": 0.56,
+   "frase": 0
+  },
+  {
+   "i": 3,
+   "texto": "desde",
+   "norm": "desde",
+   "t_est": 0.88,
+   "frase": 0
+  },
+  {
+   "i": 4,
+   "texto": "más",
+   "norm": "mas",
+   "t_est": 1.21,
+   "frase": 0
+  },
+  {
+   "i": 5,
+   "texto": "lejos.",
+   "norm": "lejos",
+   "t_est": 1.44,
+   "frase": 0
+  },
+  {
+   "i": 6,
+   "texto": "La",
+   "norm": "la",
+   "t_est": 2.1,
+   "frase": 1
+  },
+  {
+   "i": 7,
+   "texto": "estación",
+   "norm": "estacion",
+   "t_est": 2.29,
+   "frase": 1
+  },
+  {
+   "i": 8,
+   "texto": "espacial:",
+   "norm": "espacial",
+   "t_est": 2.75,
+   "frase": 1
+  },
+  {
+   "i": 9,
+   "texto": "la",
+   "norm": "la",
+   "t_est": 3.56,
+   "frase": 1
+  },
+  {
+   "i": 10,
+   "texto": "fotografía",
+   "norm": "fotografia",
+   "t_est": 3.75,
+   "frase": 1
+  },
+  {
+   "i": 11,
+   "texto": "desde",
+   "norm": "desde",
+   "t_est": 4.31,
+   "frase": 1
+  },
+  {
+   "i": 12,
+   "texto": "cuatrocientos",
+   "norm": "cuatrocientos",
+   "t_est": 4.63,
+   "frase": 1
+  },
+  {
+   "i": 13,
+   "texto": "kilómetros",
+   "norm": "kilometros",
+   "t_est": 5.33,
+   "frase": 1
+  },
+  {
+   "i": 14,
+   "texto": "de",
+   "norm": "de",
+   "t_est": 5.89,
+   "frase": 1
+  },
+  {
+   "i": 15,
+   "texto": "altura.",
+   "norm": "altura",
+   "t_est": 6.07,
+   "frase": 1
+  },
+  {
+   "i": 16,
+   "texto": "Da",
+   "norm": "da",
+   "t_est": 7.29,
+   "frase": 2
+  },
+  {
+   "i": 17,
+   "texto": "una",
+   "norm": "una",
+   "t_est": 7.47,
+   "frase": 2
+  },
+  {
+   "i": 18,
+   "texto": "vuelta",
+   "norm": "vuelta",
+   "t_est": 7.7,
+   "frase": 2
+  },
+  {
+   "i": 19,
+   "texto": "al",
+   "norm": "al",
+   "t_est": 8.07,
+   "frase": 2
+  },
+  {
+   "i": 20,
+   "texto": "planeta",
+   "norm": "planeta",
+   "t_est": 8.26,
+   "frase": 2
+  },
+  {
+   "i": 21,
+   "texto": "cada",
+   "norm": "cada",
+   "t_est": 8.68,
+   "frase": 2
+  },
+  {
+   "i": 22,
+   "texto": "noventa",
+   "norm": "noventa",
+   "t_est": 8.96,
+   "frase": 2
+  },
+  {
+   "i": 23,
+   "texto": "minutos,",
+   "norm": "minutos",
+   "t_est": 9.37,
+   "frase": 2
+  },
+  {
+   "i": 24,
+   "texto": "así",
+   "norm": "asi",
+   "t_est": 9.96,
+   "frase": 2
+  },
+  {
+   "i": 25,
+   "texto": "que",
+   "norm": "que",
+   "t_est": 10.19,
+   "frase": 2
+  },
+  {
+   "i": 26,
+   "texto": "sus",
+   "norm": "sus",
+   "t_est": 10.42,
+   "frase": 2
+  },
+  {
+   "i": 27,
+   "texto": "astronautas",
+   "norm": "astronautas",
+   "t_est": 10.65,
+   "frase": 2
+  },
+  {
+   "i": 28,
+   "texto": "ven",
+   "norm": "ven",
+   "t_est": 11.25,
+   "frase": 2
+  },
+  {
+   "i": 29,
+   "texto": "dieciséis",
+   "norm": "dieciseis",
+   "t_est": 11.49,
+   "frase": 2
+  },
+  {
+   "i": 30,
+   "texto": "amaneceres",
+   "norm": "amaneceres",
+   "t_est": 12.0,
+   "frase": 2
+  },
+  {
+   "i": 31,
+   "texto": "al",
+   "norm": "al",
+   "t_est": 12.56,
+   "frase": 2
+  },
+  {
+   "i": 32,
+   "texto": "día.",
+   "norm": "dia",
+   "t_est": 12.74,
+   "frase": 2
+  },
+  {
+   "i": 33,
+   "texto": "Y",
+   "norm": "y",
+   "t_est": 13.82,
+   "frase": 3
+  },
+  {
+   "i": 34,
+   "texto": "lleva",
+   "norm": "lleva",
+   "t_est": 13.95,
+   "frase": 3
+  },
+  {
+   "i": 35,
+   "texto": "habitada",
+   "norm": "habitada",
+   "t_est": 14.28,
+   "frase": 3
+  },
+  {
+   "i": 36,
+   "texto": "sin",
+   "norm": "sin",
+   "t_est": 14.74,
+   "frase": 3
+  },
+  {
+   "i": 37,
+   "texto": "parar",
+   "norm": "parar",
+   "t_est": 14.97,
+   "frase": 3
+  },
+  {
+   "i": 38,
+   "texto": "desde",
+   "norm": "desde",
+   "t_est": 15.3,
+   "frase": 3
+  },
+  {
+   "i": 39,
+   "texto": "el",
+   "norm": "el",
+   "t_est": 15.62,
+   "frase": 3
+  },
+  {
+   "i": 40,
+   "texto": "año",
+   "norm": "ano",
+   "t_est": 15.81,
+   "frase": 3
+  },
+  {
+   "i": 41,
+   "texto": "dos",
+   "norm": "dos",
+   "t_est": 16.04,
+   "frase": 3
+  },
+  {
+   "i": 42,
+   "texto": "mil.",
+   "norm": "mil",
+   "t_est": 16.27,
+   "frase": 3
+  },
+  {
+   "i": 43,
+   "texto": "La",
+   "norm": "la",
+   "t_est": 16.84,
+   "frase": 4
+  },
+  {
+   "i": 44,
+   "texto": "Luna:",
+   "norm": "luna",
+   "t_est": 17.03,
+   "frase": 4
+  },
+  {
+   "i": 45,
+   "texto": "está",
+   "norm": "esta",
+   "t_est": 17.65,
+   "frase": 4
+  },
+  {
+   "i": 46,
+   "texto": "de",
+   "norm": "de",
+   "t_est": 17.93,
+   "frase": 4
+  },
+  {
+   "i": 47,
+   "texto": "media",
+   "norm": "media",
+   "t_est": 18.11,
+   "frase": 4
+  },
+  {
+   "i": 48,
+   "texto": "a",
+   "norm": "a",
+   "t_est": 18.43,
+   "frase": 4
+  },
+  {
+   "i": 49,
+   "texto": "trescientos",
+   "norm": "trescientos",
+   "t_est": 18.57,
+   "frase": 4
+  },
+  {
+   "i": 50,
+   "texto": "ochenta",
+   "norm": "ochenta",
+   "t_est": 19.18,
+   "frase": 4
+  },
+  {
+   "i": 51,
+   "texto": "y",
+   "norm": "y",
+   "t_est": 19.6,
+   "frase": 4
+  },
+  {
+   "i": 52,
+   "texto": "cuatro",
+   "norm": "cuatro",
+   "t_est": 19.73,
+   "frase": 4
+  },
+  {
+   "i": 53,
+   "texto": "mil",
+   "norm": "mil",
+   "t_est": 20.11,
+   "frase": 4
+  },
+  {
+   "i": 54,
+   "texto": "kilómetros.",
+   "norm": "kilometros",
+   "t_est": 20.34,
+   "frase": 4
+  },
+  {
+   "i": 55,
+   "texto": "Desde",
+   "norm": "desde",
+   "t_est": 21.74,
+   "frase": 5
+  },
+  {
+   "i": 56,
+   "texto": "allí,",
+   "norm": "alli",
+   "t_est": 22.06,
+   "frase": 5
+  },
+  {
+   "i": 57,
+   "texto": "en",
+   "norm": "en",
+   "t_est": 22.5,
+   "frase": 5
+  },
+  {
+   "i": 58,
+   "texto": "la",
+   "norm": "la",
+   "t_est": 22.69,
+   "frase": 5
+  },
+  {
+   "i": 59,
+   "texto": "Nochebuena",
+   "norm": "nochebuena",
+   "t_est": 22.87,
+   "frase": 5
+  },
+  {
+   "i": 60,
+   "texto": "de",
+   "norm": "de",
+   "t_est": 23.43,
+   "frase": 5
+  },
+  {
+   "i": 61,
+   "texto": "mil",
+   "norm": "mil",
+   "t_est": 23.62,
+   "frase": 5
+  },
+  {
+   "i": 62,
+   "texto": "novecientos",
+   "norm": "novecientos",
+   "t_est": 23.85,
+   "frase": 5
+  },
+  {
+   "i": 63,
+   "texto": "sesenta",
+   "norm": "sesenta",
+   "t_est": 24.45,
+   "frase": 5
+  },
+  {
+   "i": 64,
+   "texto": "y",
+   "norm": "y",
+   "t_est": 24.87,
+   "frase": 5
+  },
+  {
+   "i": 65,
+   "texto": "ocho,",
+   "norm": "ocho",
+   "t_est": 25.01,
+   "frase": 5
+  },
+  {
+   "i": 66,
+   "texto": "un",
+   "norm": "un",
+   "t_est": 25.45,
+   "frase": 5
+  },
+  {
+   "i": 67,
+   "texto": "astronauta",
+   "norm": "astronauta",
+   "t_est": 25.63,
+   "frase": 5
+  },
+  {
+   "i": 68,
+   "texto": "fotografió",
+   "norm": "fotografio",
+   "t_est": 26.19,
+   "frase": 5
+  },
+  {
+   "i": 69,
+   "texto": "la",
+   "norm": "la",
+   "t_est": 26.75,
+   "frase": 5
+  },
+  {
+   "i": 70,
+   "texto": "Tierra",
+   "norm": "tierra",
+   "t_est": 26.94,
+   "frase": 5
+  },
+  {
+   "i": 71,
+   "texto": "saliendo",
+   "norm": "saliendo",
+   "t_est": 27.31,
+   "frase": 5
+  },
+  {
+   "i": 72,
+   "texto": "por",
+   "norm": "por",
+   "t_est": 27.77,
+   "frase": 5
+  },
+  {
+   "i": 73,
+   "texto": "el",
+   "norm": "el",
+   "t_est": 28.0,
+   "frase": 5
+  },
+  {
+   "i": 74,
+   "texto": "horizonte",
+   "norm": "horizonte",
+   "t_est": 28.19,
+   "frase": 5
+  },
+  {
+   "i": 75,
+   "texto": "lunar.",
+   "norm": "lunar",
+   "t_est": 28.7,
+   "frase": 5
+  },
+  {
+   "i": 76,
+   "texto": "Eran",
+   "norm": "eran",
+   "t_est": 29.37,
+   "frase": 6
+  },
+  {
+   "i": 77,
+   "texto": "los",
+   "norm": "los",
+   "t_est": 29.65,
+   "frase": 6
+  },
+  {
+   "i": 78,
+   "texto": "primeros",
+   "norm": "primeros",
+   "t_est": 29.88,
+   "frase": 6
+  },
+  {
+   "i": 79,
+   "texto": "humanos",
+   "norm": "humanos",
+   "t_est": 30.34,
+   "frase": 6
+  },
+  {
+   "i": 80,
+   "texto": "en",
+   "norm": "en",
+   "t_est": 30.76,
+   "frase": 6
+  },
+  {
+   "i": 81,
+   "texto": "dar",
+   "norm": "dar",
+   "t_est": 30.94,
+   "frase": 6
+  },
+  {
+   "i": 82,
+   "texto": "la",
+   "norm": "la",
+   "t_est": 31.18,
+   "frase": 6
+  },
+  {
+   "i": 83,
+   "texto": "vuelta",
+   "norm": "vuelta",
+   "t_est": 31.36,
+   "frase": 6
+  },
+  {
+   "i": 84,
+   "texto": "a",
+   "norm": "a",
+   "t_est": 31.73,
+   "frase": 6
+  },
+  {
+   "i": 85,
+   "texto": "la",
+   "norm": "la",
+   "t_est": 31.87,
+   "frase": 6
+  },
+  {
+   "i": 86,
+   "texto": "Luna.",
+   "norm": "luna",
+   "t_est": 32.05,
+   "frase": 6
+  },
+  {
+   "i": 87,
+   "texto": "Marte:",
+   "norm": "marte",
+   "t_est": 32.67,
+   "frase": 7
+  },
+  {
+   "i": 88,
+   "texto": "en",
+   "norm": "en",
+   "t_est": 33.34,
+   "frase": 7
+  },
+  {
+   "i": 89,
+   "texto": "dos",
+   "norm": "dos",
+   "t_est": 33.52,
+   "frase": 7
+  },
+  {
+   "i": 90,
+   "texto": "mil",
+   "norm": "mil",
+   "t_est": 33.76,
+   "frase": 7
+  },
+  {
+   "i": 91,
+   "texto": "catorce,",
+   "norm": "catorce",
+   "t_est": 33.99,
+   "frase": 7
+  },
+  {
+   "i": 92,
+   "texto": "un",
+   "norm": "un",
+   "t_est": 34.57,
+   "frase": 7
+  },
+  {
+   "i": 93,
+   "texto": "robot",
+   "norm": "robot",
+   "t_est": 34.75,
+   "frase": 7
+  },
+  {
+   "i": 94,
+   "texto": "fotografió",
+   "norm": "fotografio",
+   "t_est": 35.08,
+   "frase": 7
+  },
+  {
+   "i": 95,
+   "texto": "la",
+   "norm": "la",
+   "t_est": 35.64,
+   "frase": 7
+  },
+  {
+   "i": 96,
+   "texto": "Tierra",
+   "norm": "tierra",
+   "t_est": 35.82,
+   "frase": 7
+  },
+  {
+   "i": 97,
+   "texto": "desde",
+   "norm": "desde",
+   "t_est": 36.19,
+   "frase": 7
+  },
+  {
+   "i": 98,
+   "texto": "su",
+   "norm": "su",
+   "t_est": 36.52,
+   "frase": 7
+  },
+  {
+   "i": 99,
+   "texto": "superficie,",
+   "norm": "superficie",
+   "t_est": 36.7,
+   "frase": 7
+  },
+  {
+   "i": 100,
+   "texto": "a",
+   "norm": "a",
+   "t_est": 37.42,
+   "frase": 7
+  },
+  {
+   "i": 101,
+   "texto": "más",
+   "norm": "mas",
+   "t_est": 37.56,
+   "frase": 7
+  },
+  {
+   "i": 102,
+   "texto": "de",
+   "norm": "de",
+   "t_est": 37.79,
+   "frase": 7
+  },
+  {
+   "i": 103,
+   "texto": "ciento",
+   "norm": "ciento",
+   "t_est": 37.97,
+   "frase": 7
+  },
+  {
+   "i": 104,
+   "texto": "cincuenta",
+   "norm": "cincuenta",
+   "t_est": 38.35,
+   "frase": 7
+  },
+  {
+   "i": 105,
+   "texto": "millones",
+   "norm": "millones",
+   "t_est": 38.86,
+   "frase": 7
+  },
+  {
+   "i": 106,
+   "texto": "de",
+   "norm": "de",
+   "t_est": 39.32,
+   "frase": 7
+  },
+  {
+   "i": 107,
+   "texto": "kilómetros.",
+   "norm": "kilometros",
+   "t_est": 39.51,
+   "frase": 7
+  },
+  {
+   "i": 108,
+   "texto": "Desde",
+   "norm": "desde",
+   "t_est": 40.91,
+   "frase": 8
+  },
+  {
+   "i": 109,
+   "texto": "allí,",
+   "norm": "alli",
+   "t_est": 41.24,
+   "frase": 8
+  },
+  {
+   "i": 110,
+   "texto": "la",
+   "norm": "la",
+   "t_est": 41.68,
+   "frase": 8
+  },
+  {
+   "i": 111,
+   "texto": "Tierra",
+   "norm": "tierra",
+   "t_est": 41.86,
+   "frase": 8
+  },
+  {
+   "i": 112,
+   "texto": "es",
+   "norm": "es",
+   "t_est": 42.23,
+   "frase": 8
+  },
+  {
+   "i": 113,
+   "texto": "solo",
+   "norm": "solo",
+   "t_est": 42.42,
+   "frase": 8
+  },
+  {
+   "i": 114,
+   "texto": "una",
+   "norm": "una",
+   "t_est": 42.69,
+   "frase": 8
+  },
+  {
+   "i": 115,
+   "texto": "estrella",
+   "norm": "estrella",
+   "t_est": 42.92,
+   "frase": 8
+  },
+  {
+   "i": 116,
+   "texto": "más",
+   "norm": "mas",
+   "t_est": 43.39,
+   "frase": 8
+  },
+  {
+   "i": 117,
+   "texto": "del",
+   "norm": "del",
+   "t_est": 43.62,
+   "frase": 8
+  },
+  {
+   "i": 118,
+   "texto": "atardecer.",
+   "norm": "atardecer",
+   "t_est": 43.85,
+   "frase": 8
+  },
+  {
+   "i": 119,
+   "texto": "La",
+   "norm": "la",
+   "t_est": 44.71,
+   "frase": 9
+  },
+  {
+   "i": 120,
+   "texto": "sonda",
+   "norm": "sonda",
+   "t_est": 44.89,
+   "frase": 9
+  },
+  {
+   "i": 121,
+   "texto": "Vóyager",
+   "norm": "voyager",
+   "t_est": 45.22,
+   "frase": 9
+  },
+  {
+   "i": 122,
+   "texto": "uno:",
+   "norm": "uno",
+   "t_est": 45.63,
+   "frase": 9
+  },
+  {
+   "i": 123,
+   "texto": "en",
+   "norm": "en",
+   "t_est": 46.21,
+   "frase": 9
+  },
+  {
+   "i": 124,
+   "texto": "mil",
+   "norm": "mil",
+   "t_est": 46.39,
+   "frase": 9
+  },
+  {
+   "i": 125,
+   "texto": "novecientos",
+   "norm": "novecientos",
+   "t_est": 46.62,
+   "frase": 9
+  },
+  {
+   "i": 126,
+   "texto": "noventa",
+   "norm": "noventa",
+   "t_est": 47.23,
+   "frase": 9
+  },
+  {
+   "i": 127,
+   "texto": "giró",
+   "norm": "giro",
+   "t_est": 47.65,
+   "frase": 9
+  },
+  {
+   "i": 128,
+   "texto": "su",
+   "norm": "su",
+   "t_est": 47.93,
+   "frase": 9
+  },
+  {
+   "i": 129,
+   "texto": "cámara",
+   "norm": "camara",
+   "t_est": 48.11,
+   "frase": 9
+  },
+  {
+   "i": 130,
+   "texto": "hacia",
+   "norm": "hacia",
+   "t_est": 48.48,
+   "frase": 9
+  },
+  {
+   "i": 131,
+   "texto": "casa",
+   "norm": "casa",
+   "t_est": 48.81,
+   "frase": 9
+  },
+  {
+   "i": 132,
+   "texto": "desde",
+   "norm": "desde",
+   "t_est": 49.08,
+   "frase": 9
+  },
+  {
+   "i": 133,
+   "texto": "más",
+   "norm": "mas",
+   "t_est": 49.41,
+   "frase": 9
+  },
+  {
+   "i": 134,
+   "texto": "de",
+   "norm": "de",
+   "t_est": 49.64,
+   "frase": 9
+  },
+  {
+   "i": 135,
+   "texto": "seis",
+   "norm": "seis",
+   "t_est": 49.82,
+   "frase": 9
+  },
+  {
+   "i": 136,
+   "texto": "mil",
+   "norm": "mil",
+   "t_est": 50.1,
+   "frase": 9
+  },
+  {
+   "i": 137,
+   "texto": "millones",
+   "norm": "millones",
+   "t_est": 50.33,
+   "frase": 9
+  },
+  {
+   "i": 138,
+   "texto": "de",
+   "norm": "de",
+   "t_est": 50.8,
+   "frase": 9
+  },
+  {
+   "i": 139,
+   "texto": "kilómetros.",
+   "norm": "kilometros",
+   "t_est": 50.98,
+   "frase": 9
+  },
+  {
+   "i": 140,
+   "texto": "En",
+   "norm": "en",
+   "t_est": 52.39,
+   "frase": 10
+  },
+  {
+   "i": 141,
+   "texto": "esa",
+   "norm": "esa",
+   "t_est": 52.57,
+   "frase": 10
+  },
+  {
+   "i": 142,
+   "texto": "foto,",
+   "norm": "foto",
+   "t_est": 52.8,
+   "frase": 10
+  },
+  {
+   "i": 143,
+   "texto": "la",
+   "norm": "la",
+   "t_est": 53.24,
+   "frase": 10
+  },
+  {
+   "i": 144,
+   "texto": "Tierra",
+   "norm": "tierra",
+   "t_est": 53.42,
+   "frase": 10
+  },
+  {
+   "i": 145,
+   "texto": "es",
+   "norm": "es",
+   "t_est": 53.8,
+   "frase": 10
+  },
+  {
+   "i": 146,
+   "texto": "un",
+   "norm": "un",
+   "t_est": 53.98,
+   "frase": 10
+  },
+  {
+   "i": 147,
+   "texto": "punto",
+   "norm": "punto",
+   "t_est": 54.16,
+   "frase": 10
+  },
+  {
+   "i": 148,
+   "texto": "azul",
+   "norm": "azul",
+   "t_est": 54.49,
+   "frase": 10
+  },
+  {
+   "i": 149,
+   "texto": "que",
+   "norm": "que",
+   "t_est": 54.77,
+   "frase": 10
+  },
+  {
+   "i": 150,
+   "texto": "ni",
+   "norm": "ni",
+   "t_est": 55.0,
+   "frase": 10
+  },
+  {
+   "i": 151,
+   "texto": "siquiera",
+   "norm": "siquiera",
+   "t_est": 55.18,
+   "frase": 10
+  },
+  {
+   "i": 152,
+   "texto": "llena",
+   "norm": "llena",
+   "t_est": 55.65,
+   "frase": 10
+  },
+  {
+   "i": 153,
+   "texto": "un",
+   "norm": "un",
+   "t_est": 55.97,
+   "frase": 10
+  },
+  {
+   "i": 154,
+   "texto": "píxel.",
+   "norm": "pixel",
+   "t_est": 56.16,
+   "frase": 10
+  },
+  {
+   "i": 155,
+   "texto": "Todo",
+   "norm": "todo",
+   "t_est": 56.82,
+   "frase": 11
+  },
+  {
+   "i": 156,
+   "texto": "lo",
+   "norm": "lo",
+   "t_est": 57.1,
+   "frase": 11
+  },
+  {
+   "i": 157,
+   "texto": "que",
+   "norm": "que",
+   "t_est": 57.29,
+   "frase": 11
+  },
+  {
+   "i": 158,
+   "texto": "conoces,",
+   "norm": "conoces",
+   "t_est": 57.52,
+   "frase": 11
+  },
+  {
+   "i": 159,
+   "texto": "y",
+   "norm": "y",
+   "t_est": 58.1,
+   "frase": 11
+  },
+  {
+   "i": 160,
+   "texto": "todas",
+   "norm": "todas",
+   "t_est": 58.24,
+   "frase": 11
+  },
+  {
+   "i": 161,
+   "texto": "las",
+   "norm": "las",
+   "t_est": 58.56,
+   "frase": 11
+  },
+  {
+   "i": 162,
+   "texto": "personas",
+   "norm": "personas",
+   "t_est": 58.79,
+   "frase": 11
+  },
+  {
+   "i": 163,
+   "texto": "que",
+   "norm": "que",
+   "t_est": 59.26,
+   "frase": 11
+  },
+  {
+   "i": 164,
+   "texto": "han",
+   "norm": "han",
+   "t_est": 59.49,
+   "frase": 11
+  },
+  {
+   "i": 165,
+   "texto": "existido,",
+   "norm": "existido",
+   "t_est": 59.72,
+   "frase": 11
+  },
+  {
+   "i": 166,
+   "texto": "caben",
+   "norm": "caben",
+   "t_est": 60.35,
+   "frase": 11
+  },
+  {
+   "i": 167,
+   "texto": "en",
+   "norm": "en",
+   "t_est": 60.67,
+   "frase": 11
+  },
+  {
+   "i": 168,
+   "texto": "ese",
+   "norm": "ese",
+   "t_est": 60.86,
+   "frase": 11
+  },
+  {
+   "i": 169,
+   "texto": "puntito.",
+   "norm": "puntito",
+   "t_est": 61.09,
+   "frase": 11
+  },
+  {
+   "i": 170,
+   "texto": "Suscríbete",
+   "norm": "suscribete",
+   "t_est": 62.65,
+   "frase": 12
+  },
+  {
+   "i": 171,
+   "texto": "para",
+   "norm": "para",
+   "t_est": 63.21,
+   "frase": 12
+  },
+  {
+   "i": 172,
+   "texto": "más",
+   "norm": "mas",
+   "t_est": 63.48,
+   "frase": 12
+  },
+  {
+   "i": 173,
+   "texto": "curiosidades.",
+   "norm": "curiosidades",
+   "t_est": 63.72,
+   "frase": 12
+  }
+ ],
+ "frases": [
+  {
+   "id": 0,
+   "sujeto": "gancho",
+   "texto": "La Tierra vista desde más lejos.",
+   "palabra_ini": 0,
+   "palabra_fin": 5,
+   "t_est_ini": 0.0,
+   "t_est_fin": 1.76,
+   "dur_est_s": 1.76,
+   "busqueda_video": [
+    "earth from iss timelapse nasa"
+   ],
+   "busqueda_video_detalle": {
+    "consulta_en": "earth from iss timelapse nasa",
+    "consulta_es": "la Tierra desde la estación espacial timelapse NASA",
+    "consultas_en": [
+     "earth from iss timelapse nasa"
+    ],
+    "accion": "La Tierra desde la estación espacial (NASA, dominio público), título.",
+    "fuentes": [
+     "nasa",
+     "pexels",
+     "pixabay",
+     "commons"
+    ],
+    "evitar": [],
+    "subplanos": [
+     {
+      "orden": 1,
+      "ancla_palabra": {
+       "i": 0,
+       "texto": "La",
+       "norm": "la",
+       "t_est": 0.0,
+       "frase": 0,
+       "palabra": 0
+      },
+      "consulta_en": "earth from iss timelapse nasa",
+      "consulta_es": "la Tierra desde la estación espacial timelapse NASA",
+      "dur_est_s": 1.76
+     }
+    ],
+    "min_subplanos": 1
+   },
+   "tema": "gancho",
+   "foto_permitida": false,
+   "texto_pantalla": {
+    "titulo": "LA TIERRA VISTA DESDE MÁS LEJOS",
+    "titulo_tipo": "gancho",
+    "cifras": [],
+    "subtitulo": "vista desde más lejos"
+   },
+   "sfx": [
+    {
+     "archivo": "swoosh_cambio_1.wav",
+     "ancla_palabra": {
+      "i": 0,
+      "texto": "La",
+      "norm": "la",
+      "t_est": 0.0,
+      "frase": 0,
+      "palabra": 0
+     }
+    }
+   ],
+   "golpe_visual": null,
+   "transicion": {
+    "tipo": "corte",
+    "ancla_palabra": {
+     "i": 0,
+     "texto": "La",
+     "norm": "la",
+     "t_est": 0.0,
+     "frase": 0,
+     "palabra": 0
+    },
+    "motivo": "inicio del vídeo"
+   },
+   "visual_hoja": "La Tierra desde la estación espacial (NASA, dominio público), título. Título grande blanco en mayúsculas de 0,5 a 2,5 s."
+  },
+  {
+   "id": 1,
+   "sujeto": "estación espacial",
+   "texto": "La estación espacial: la fotografía desde cuatrocientos kilómetros de altura.",
+   "palabra_ini": 6,
+   "palabra_fin": 15,
+   "t_est_ini": 2.1,
+   "t_est_fin": 6.95,
+   "dur_est_s": 4.85,
+   "busqueda_video": [
+    "astronaut photographing earth cupola iss",
+    "iss passing over earth"
+   ],
+   "busqueda_video_detalle": {
+    "consulta_en": "astronaut photographing earth cupola iss",
+    "consulta_es": "astronauta fotografiando la Tierra desde la cúpula de la estación",
+    "consultas_en": [
+     "astronaut photographing earth cupola iss",
+     "iss passing over earth"
+    ],
+    "accion": "Astronauta fotografiando la Tierra desde la cúpula de la estación (buscar en NASA: cupola Earth photography, ISS window). Si no hay ese plano, la estación cruzando sobre la Tierra (NASA).",
+    "fuentes": [
+     "nasa",
+     "pexels",
+     "pixabay",
+     "commons"
+    ],
+    "evitar": [],
+    "subplanos": [
+     {
+      "orden": 1,
+      "ancla_palabra": {
+       "i": 6,
+       "texto": "La",
+       "norm": "la",
+       "t_est": 2.1,
+       "frase": 1,
+       "palabra": 0
+      },
+      "consulta_en": "astronaut photographing earth cupola iss",
+      "consulta_es": "astronauta fotografiando la Tierra desde la cúpula de la estación",
+      "alternativas": [
+       {
+        "consulta_en": "astronaut with camera iss window",
+        "consulta_es": "astronauta con cámara en la ventana de la estación"
+       }
+      ],
+      "dur_est_s": 2.21
+     },
+     {
+      "orden": 2,
+      "ancla_palabra": {
+       "i": 11,
+       "texto": "desde",
+       "norm": "desde",
+       "t_est": 4.31,
+       "frase": 1,
+       "palabra": 5
+      },
+      "consulta_en": "iss passing over earth",
+      "consulta_es": "estación espacial pasando sobre la Tierra",
+      "dur_est_s": 2.64
+     }
+    ],
+    "min_subplanos": 2
+   },
+   "tema": "estación espacial",
+   "foto_permitida": false,
+   "texto_pantalla": {
+    "titulo": "ESTACIÓN ESPACIAL",
+    "titulo_tipo": "dato",
+    "cifras": [
+     {
+      "valor_pantalla": "400",
+      "etiqueta": "KM"
+     }
+    ],
+    "subtitulo": "la fotografía desde la estación"
+   },
+   "sfx": [],
+   "golpe_visual": null,
+   "transicion": {
+    "tipo": "corte",
+    "ancla_palabra": {
+     "i": 6,
+     "texto": "La",
+     "norm": "la",
+     "t_est": 2.1,
+     "frase": 1,
+     "palabra": 0
+    },
+    "motivo": "mismo sujeto"
+   },
+   "visual_hoja": "Astronauta fotografiando la Tierra desde la cúpula de la estación (buscar en NASA: cupola Earth photography, ISS window). Si no hay ese plano, la estación cruzando sobre la Tierra (NASA). La cifra aparece en grande: número «400» arriba + etiqueta pequeña «KM», con un pop o clic. Sin tictac (no hay contador). Al aparecer la cifra, clic o pop del pack (sin cupo de efecto propio en este plano)."
+  },
+  {
+   "id": 2,
+   "sujeto": "estación espacial",
+   "texto": "Da una vuelta al planeta cada noventa minutos, así que sus astronautas ven dieciséis amaneceres al día.",
+   "palabra_ini": 16,
+   "palabra_fin": 32,
+   "t_est_ini": 7.29,
+   "t_est_fin": 13.47,
+   "dur_est_s": 6.18,
+   "busqueda_video": [
+    "iss timelapse earth orbit sunrise",
+    "sunrise from space iss timelapse",
+    "multiple sunrises from space timelapse"
+   ],
+   "busqueda_video_detalle": {
+    "consulta_en": "iss timelapse earth orbit sunrise",
+    "consulta_es": "timelapse de la estación en órbita amanecer",
+    "consultas_en": [
+     "iss timelapse earth orbit sunrise",
+     "sunrise from space iss timelapse",
+     "multiple sunrises from space timelapse"
+    ],
+    "accion": "Time-lapse de amaneceres reales desde la estación (NASA), uno detrás de otro.",
+    "fuentes": [
+     "nasa",
+     "pexels",
+     "pixabay",
+     "commons"
+    ],
+    "evitar": [],
+    "subplanos": [
+     {
+      "orden": 1,
+      "ancla_palabra": {
+       "i": 16,
+       "texto": "Da",
+       "norm": "da",
+       "t_est": 7.29,
+       "frase": 2,
+       "palabra": 0
+      },
+      "consulta_en": "iss timelapse earth orbit sunrise",
+      "consulta_es": "timelapse de la estación en órbita amanecer",
+      "alternativas": [
+       {
+        "consulta_en": "earth orbit timelapse from space",
+        "consulta_es": "timelapse de la órbita terrestre desde el espacio"
+       }
+      ],
+      "dur_est_s": 2.08
+     },
+     {
+      "orden": 2,
+      "ancla_palabra": {
+       "i": 23,
+       "texto": "minutos,",
+       "norm": "minutos",
+       "t_est": 9.37,
+       "frase": 2,
+       "palabra": 7
+      },
+      "consulta_en": "sunrise from space iss timelapse",
+      "consulta_es": "amanecer desde el espacio timelapse estación",
+      "dur_est_s": 2.12
+     },
+     {
+      "orden": 3,
+      "ancla_palabra": {
+       "i": 29,
+       "texto": "dieciséis",
+       "norm": "dieciseis",
+       "t_est": 11.49,
+       "frase": 2,
+       "palabra": 13
+      },
+      "consulta_en": "multiple sunrises from space timelapse",
+      "consulta_es": "varios amaneceres desde el espacio timelapse",
+      "dur_est_s": 1.98
+     }
+    ],
+    "min_subplanos": 3
+   },
+   "tema": "estación espacial",
+   "foto_permitida": false,
+   "texto_pantalla": {
+    "titulo": null,
+    "titulo_tipo": null,
+    "cifras": [
+     {
+      "valor_pantalla": "16",
+      "etiqueta": "AMANECERES"
+     }
+    ],
+    "subtitulo": "una vuelta cada noventa minutos"
+   },
+   "sfx": [],
+   "golpe_visual": null,
+   "transicion": {
+    "tipo": "corte",
+    "ancla_palabra": {
+     "i": 16,
+     "texto": "Da",
+     "norm": "da",
+     "t_est": 7.29,
+     "frase": 2,
+     "palabra": 0
+    },
+    "motivo": "mismo sujeto"
+   },
+   "visual_hoja": "Time-lapse de amaneceres reales desde la estación (NASA), uno detrás de otro. La cifra aparece en grande: número «16» arriba + etiqueta pequeña «AMANECERES», con un pop o clic, sobre el time-lapse. Sin tictac (no hay contador). Al aparecer la cifra, clic o pop del pack (sin cupo de efecto propio en este plano)."
+  },
+  {
+   "id": 3,
+   "sujeto": "estación espacial",
+   "texto": "Y lleva habitada sin parar desde el año dos mil.",
+   "palabra_ini": 33,
+   "palabra_fin": 42,
+   "t_est_ini": 13.82,
+   "t_est_fin": 16.5,
+   "dur_est_s": 2.68,
+   "busqueda_video": [
+    "astronauts floating inside iss"
+   ],
+   "busqueda_video_detalle": {
+    "consulta_en": "astronauts floating inside iss",
+    "consulta_es": "astronautas flotando dentro de la estación",
+    "consultas_en": [
+     "astronauts floating inside iss"
+    ],
+    "accion": "Astronautas flotando dentro de la estación (NASA).",
+    "fuentes": [
+     "nasa",
+     "pexels",
+     "pixabay",
+     "commons"
+    ],
+    "evitar": [],
+    "subplanos": [
+     {
+      "orden": 1,
+      "ancla_palabra": {
+       "i": 33,
+       "texto": "Y",
+       "norm": "y",
+       "t_est": 13.82,
+       "frase": 3,
+       "palabra": 0
+      },
+      "consulta_en": "astronauts floating inside iss",
+      "consulta_es": "astronautas flotando dentro de la estación",
+      "alternativas": [
+       {
+        "consulta_en": "astronaut face close up iss",
+        "consulta_es": "cara de astronauta primer plano en la estación"
+       }
+      ],
+      "dur_est_s": 2.68
+     }
+    ],
+    "min_subplanos": 2
+   },
+   "tema": "estación espacial",
+   "foto_permitida": false,
+   "texto_pantalla": {
+    "titulo": null,
+    "titulo_tipo": null,
+    "cifras": [],
+    "subtitulo": "habitada desde el año dos mil"
+   },
+   "sfx": [],
+   "golpe_visual": {
+    "ancla_palabra": {
+     "i": 33,
+     "texto": "Y",
+     "norm": "y",
+     "t_est": 13.82,
+     "frase": 3,
+     "palabra": 0
+    },
+    "tipo": "zoom",
+    "descripcion": "ZOOM de golpe a la cara del astronauta."
+   },
+   "transicion": {
+    "tipo": "corte",
+    "ancla_palabra": {
+     "i": 33,
+     "texto": "Y",
+     "norm": "y",
+     "t_est": 13.82,
+     "frase": 3,
+     "palabra": 0
+    },
+    "motivo": "mismo sujeto"
+   },
+   "visual_hoja": "Astronautas flotando dentro de la estación (NASA). Golpe visual a 13,82 s: ZOOM de golpe a la cara del astronauta."
+  },
+  {
+   "id": 4,
+   "sujeto": "Luna",
+   "texto": "La Luna: está de media a trescientos ochenta y cuatro mil kilómetros.",
+   "palabra_ini": 43,
+   "palabra_fin": 54,
+   "t_est_ini": 16.84,
+   "t_est_fin": 21.4,
+   "dur_est_s": 4.56,
+   "busqueda_video": [
+    "earth seen from moon orbit video",
+    "moon surface flyover nasa"
+   ],
+   "busqueda_video_detalle": {
+    "consulta_en": "earth seen from moon orbit video",
+    "consulta_es": "la Tierra vista desde la órbita lunar vídeo",
+    "consultas_en": [
+     "earth seen from moon orbit video",
+     "moon surface flyover nasa"
+    ],
+    "accion": "Foto real de la Tierra vista desde la Luna (NASA, dominio público). Sin línea entre los dos cuerpos.",
+    "fuentes": [
+     "nasa",
+     "pexels",
+     "pixabay",
+     "commons"
+    ],
+    "evitar": [
+     "línea dibujada entre los dos cuerpos",
+     "foto fija con zoom"
+    ],
+    "subplanos": [
+     {
+      "orden": 1,
+      "ancla_palabra": {
+       "i": 43,
+       "texto": "La",
+       "norm": "la",
+       "t_est": 16.84,
+       "frase": 4,
+       "palabra": 0
+      },
+      "consulta_en": "earth seen from moon orbit video",
+      "consulta_es": "la Tierra vista desde la órbita lunar vídeo",
+      "alternativas": [
+       {
+        "consulta_en": "moon from space nasa",
+        "consulta_es": "la Luna desde el espacio NASA"
+       }
+      ],
+      "dur_est_s": 2.34
+     },
+     {
+      "orden": 2,
+      "ancla_palabra": {
+       "i": 50,
+       "texto": "ochenta",
+       "norm": "ochenta",
+       "t_est": 19.18,
+       "frase": 4,
+       "palabra": 7
+      },
+      "consulta_en": "moon surface flyover nasa",
+      "consulta_es": "sobrevuelo de la superficie lunar NASA",
+      "dur_est_s": 2.22
+     }
+    ],
+    "min_subplanos": 2
+   },
+   "tema": "Luna",
+   "foto_permitida": false,
+   "texto_pantalla": {
+    "titulo": "LA LUNA",
+    "titulo_tipo": "dato",
+    "cifras": [
+     {
+      "valor_pantalla": "384.000",
+      "etiqueta": "KM"
+     }
+    ],
+    "subtitulo": "la distancia media"
+   },
+   "sfx": [
+    {
+     "archivo": "swoosh_cambio_2.wav",
+     "ancla_palabra": {
+      "i": 43,
+      "texto": "La",
+      "norm": "la",
+      "t_est": 16.84,
+      "frase": 4,
+      "palabra": 0
+     }
+    }
+   ],
+   "golpe_visual": null,
+   "transicion": {
+    "tipo": "destello",
+    "ancla_palabra": {
+     "i": 43,
+     "texto": "La",
+     "norm": "la",
+     "t_est": 16.84,
+     "frase": 4,
+     "palabra": 0
+    },
+    "motivo": "Destello blanco con desenfoque en el cambio de tema (decisión de Grok Bot, 7-dic, como el 10 v2.2 y CuriosoBen). Sin giro rígido."
+   },
+   "visual_hoja": "destello blanco con desenfoque de entrada, sincronizado con el efecto de cambio (transición de cambio de sujeto). Foto real de la Tierra vista desde la Luna (NASA, dominio público). Sin línea entre los dos cuerpos. La cifra aparece en grande: número «384.000» arriba + etiqueta pequeña «KM», con un pop o clic. Sin tictac (no hay contador). Al completar, clic o pop del pack (sin cupo de efecto propio: el swoosh ya ocupa el cambio de sujeto)."
+  },
+  {
+   "id": 5,
+   "sujeto": "Luna",
+   "texto": "Desde allí, en la Nochebuena de mil novecientos sesenta y ocho, un astronauta fotografió la Tierra saliendo por el horizonte lunar.",
+   "palabra_ini": 55,
+   "palabra_fin": 75,
+   "t_est_ini": 21.74,
+   "t_est_fin": 29.02,
+   "dur_est_s": 7.28,
+   "busqueda_video": [
+    "apollo 8 earthrise 16mm film footage",
+    "apollo 8 mission footage nasa",
+    "earth rising over lunar horizon",
+    "lunar horizon earth nasa"
+   ],
+   "busqueda_video_detalle": {
+    "consulta_en": "apollo 8 earthrise 16mm film footage",
+    "consulta_es": "metraje de 16 mm de la salida de la Tierra Apolo 8",
+    "consultas_en": [
+     "apollo 8 earthrise 16mm film footage",
+     "apollo 8 mission footage nasa",
+     "earth rising over lunar horizon",
+     "lunar horizon earth nasa"
+    ],
+    "accion": "Foto Salida de la Tierra (Apollo 8, NASA, dominio público), entrando poco a poco.",
+    "fuentes": [
+     "nasa",
+     "pexels",
+     "pixabay",
+     "commons"
+    ],
+    "evitar": [
+     "foto fija con zoom"
+    ],
+    "subplanos": [
+     {
+      "orden": 1,
+      "ancla_palabra": {
+       "i": 55,
+       "texto": "Desde",
+       "norm": "desde",
+       "t_est": 21.74,
+       "frase": 5,
+       "palabra": 0
+      },
+      "consulta_en": "apollo 8 earthrise 16mm film footage",
+      "consulta_es": "metraje de 16 mm de la salida de la Tierra Apolo 8",
+      "dur_est_s": 1.69
+     },
+     {
+      "orden": 2,
+      "ancla_palabra": {
+       "i": 60,
+       "texto": "de",
+       "norm": "de",
+       "t_est": 23.43,
+       "frase": 5,
+       "palabra": 5
+      },
+      "consulta_en": "apollo 8 mission footage nasa",
+      "consulta_es": "metraje de la misión Apolo 8 NASA",
+      "dur_est_s": 2.02
+     },
+     {
+      "orden": 3,
+      "ancla_palabra": {
+       "i": 66,
+       "texto": "un",
+       "norm": "un",
+       "t_est": 25.45,
+       "frase": 5,
+       "palabra": 11
+      },
+      "consulta_en": "earth rising over lunar horizon",
+      "consulta_es": "la Tierra saliendo por el horizonte lunar",
+      "dur_est_s": 1.86
+     },
+     {
+      "orden": 4,
+      "ancla_palabra": {
+       "i": 71,
+       "texto": "saliendo",
+       "norm": "saliendo",
+       "t_est": 27.31,
+       "frase": 5,
+       "palabra": 16
+      },
+      "consulta_en": "lunar horizon earth nasa",
+      "consulta_es": "horizonte lunar y la Tierra NASA",
+      "dur_est_s": 1.71
+     }
+    ],
+    "min_subplanos": 3
+   },
+   "tema": "Luna",
+   "foto_permitida": false,
+   "texto_pantalla": {
+    "titulo": null,
+    "titulo_tipo": null,
+    "cifras": [],
+    "subtitulo": "la Tierra en el horizonte lunar"
+   },
+   "sfx": [],
+   "golpe_visual": null,
+   "transicion": {
+    "tipo": "corte",
+    "ancla_palabra": {
+     "i": 55,
+     "texto": "Desde",
+     "norm": "desde",
+     "t_est": 21.74,
+     "frase": 5,
+     "palabra": 0
+    },
+    "motivo": "mismo sujeto"
+   },
+   "visual_hoja": "Foto Salida de la Tierra (Apollo 8, NASA, dominio público), entrando poco a poco.",
+   "nota": "La hoja pone la foto «Salida de la Tierra». El Apolo 8 también la filmó en 16 mm: usar ese metraje."
+  },
+  {
+   "id": 6,
+   "sujeto": "Luna",
+   "texto": "Eran los primeros humanos en dar la vuelta a la Luna.",
+   "palabra_ini": 76,
+   "palabra_fin": 86,
+   "t_est_ini": 29.37,
+   "t_est_fin": 32.33,
+   "dur_est_s": 2.96,
+   "busqueda_video": [
+    "apollo 8 crew nasa footage",
+    "apollo spacecraft orbiting moon"
+   ],
+   "busqueda_video_detalle": {
+    "consulta_en": "apollo 8 crew nasa footage",
+    "consulta_es": "tripulación del Apolo 8 metraje NASA",
+    "consultas_en": [
+     "apollo 8 crew nasa footage",
+     "apollo spacecraft orbiting moon"
+    ],
+    "accion": "Tripulación del Apollo 8 y metraje real de la nave orbitando la Luna (NASA, dominio público).",
+    "fuentes": [
+     "nasa",
+     "pexels",
+     "pixabay",
+     "commons"
+    ],
+    "evitar": [],
+    "subplanos": [
+     {
+      "orden": 1,
+      "ancla_palabra": {
+       "i": 76,
+       "texto": "Eran",
+       "norm": "eran",
+       "t_est": 29.37,
+       "frase": 6,
+       "palabra": 0
+      },
+      "consulta_en": "apollo 8 crew nasa footage",
+      "consulta_es": "tripulación del Apolo 8 metraje NASA",
+      "dur_est_s": 1.57
+     },
+     {
+      "orden": 2,
+      "ancla_palabra": {
+       "i": 81,
+       "texto": "dar",
+       "norm": "dar",
+       "t_est": 30.94,
+       "frase": 6,
+       "palabra": 5
+      },
+      "consulta_en": "apollo spacecraft orbiting moon",
+      "consulta_es": "nave Apolo orbitando la Luna",
+      "dur_est_s": 1.39
+     }
+    ],
+    "min_subplanos": 2
+   },
+   "tema": "Luna",
+   "foto_permitida": false,
+   "texto_pantalla": {
+    "titulo": null,
+    "titulo_tipo": null,
+    "cifras": [],
+    "subtitulo": "los primeros en orbitar la Luna"
+   },
+   "sfx": [],
+   "golpe_visual": null,
+   "transicion": {
+    "tipo": "corte",
+    "ancla_palabra": {
+     "i": 76,
+     "texto": "Eran",
+     "norm": "eran",
+     "t_est": 29.37,
+     "frase": 6,
+     "palabra": 0
+    },
+    "motivo": "mismo sujeto"
+   },
+   "visual_hoja": "Tripulación del Apollo 8 y metraje real de la nave orbitando la Luna (NASA, dominio público)."
+  },
+  {
+   "id": 7,
+   "sujeto": "Marte",
+   "texto": "Marte: en dos mil catorce, un robot fotografió la Tierra desde su superficie, a más de ciento cincuenta millones de kilómetros.",
+   "palabra_ini": 87,
+   "palabra_fin": 107,
+   "t_est_ini": 32.67,
+   "t_est_fin": 40.57,
+   "dur_est_s": 7.9,
+   "busqueda_video": [
+    "mars surface rover curiosity driving",
+    "mars sunset sky curiosity",
+    "mars landscape rover camera",
+    "mars horizon rover panorama nasa"
+   ],
+   "busqueda_video_detalle": {
+    "consulta_en": "mars surface rover curiosity driving",
+    "consulta_es": "superficie de Marte rover Curiosity avanzando",
+    "consultas_en": [
+     "mars surface rover curiosity driving",
+     "mars sunset sky curiosity",
+     "mars landscape rover camera",
+     "mars horizon rover panorama nasa"
+    ],
+    "accion": "Cielo de Marte al atardecer con un punto brillante (NASA/JPL, PIA17935).",
+    "fuentes": [
+     "nasa",
+     "pexels",
+     "pixabay",
+     "commons"
+    ],
+    "evitar": [],
+    "subplanos": [
+     {
+      "orden": 1,
+      "ancla_palabra": {
+       "i": 87,
+       "texto": "Marte:",
+       "norm": "marte",
+       "t_est": 32.67,
+       "frase": 7,
+       "palabra": 0
+      },
+      "consulta_en": "mars surface rover curiosity driving",
+      "consulta_es": "superficie de Marte rover Curiosity avanzando",
+      "dur_est_s": 1.9
+     },
+     {
+      "orden": 2,
+      "ancla_palabra": {
+       "i": 92,
+       "texto": "un",
+       "norm": "un",
+       "t_est": 34.57,
+       "frase": 7,
+       "palabra": 5
+      },
+      "consulta_en": "mars sunset sky curiosity",
+      "consulta_es": "cielo de Marte al atardecer Curiosity",
+      "dur_est_s": 1.62
+     },
+     {
+      "orden": 3,
+      "ancla_palabra": {
+       "i": 97,
+       "texto": "desde",
+       "norm": "desde",
+       "t_est": 36.19,
+       "frase": 7,
+       "palabra": 10
+      },
+      "consulta_en": "mars landscape rover camera",
+      "consulta_es": "paisaje marciano cámara del rover",
+      "dur_est_s": 1.78
+     },
+     {
+      "orden": 4,
+      "ancla_palabra": {
+       "i": 103,
+       "texto": "ciento",
+       "norm": "ciento",
+       "t_est": 37.97,
+       "frase": 7,
+       "palabra": 16
+      },
+      "consulta_en": "mars horizon rover panorama nasa",
+      "consulta_es": "horizonte marciano panorámica del rover NASA",
+      "dur_est_s": 2.6
+     }
+    ],
+    "min_subplanos": 4
+   },
+   "tema": "Marte",
+   "foto_permitida": false,
+   "texto_pantalla": {
+    "titulo": "MARTE",
+    "titulo_tipo": "dato",
+    "cifras": [
+     {
+      "valor_pantalla": "+150.000.000",
+      "etiqueta": "KM"
+     }
+    ],
+    "subtitulo": "un robot fotografió la Tierra"
+   },
+   "sfx": [
+    {
+     "archivo": "swoosh_cambio_1.wav",
+     "ancla_palabra": {
+      "i": 87,
+      "texto": "Marte:",
+      "norm": "marte",
+      "t_est": 32.67,
+      "frase": 7,
+      "palabra": 0
+     }
+    }
+   ],
+   "golpe_visual": null,
+   "transicion": {
+    "tipo": "destello",
+    "ancla_palabra": {
+     "i": 87,
+     "texto": "Marte:",
+     "norm": "marte",
+     "t_est": 32.67,
+     "frase": 7,
+     "palabra": 0
+    },
+    "motivo": "Destello blanco con desenfoque en el cambio de tema (decisión de Grok Bot, 7-dic, como el 10 v2.2 y CuriosoBen). Sin giro rígido."
+   },
+   "visual_hoja": "destello blanco con desenfoque de entrada, sincronizado con el efecto de cambio (transición de cambio de sujeto). Cielo de Marte al atardecer con un punto brillante (NASA/JPL, PIA17935). La cifra aparece en grande: número «+150.000.000» arriba + etiqueta pequeña «KM», con un pop o clic, sobre el cielo de Marte. Sin tictac (no hay contador). Al aparecer la cifra, clic o pop del pack (sin cupo de efecto propio: el swoosh ya ocupa el cambio de sujeto)."
+  },
+  {
+   "id": 8,
+   "sujeto": "Marte",
+   "texto": "Desde allí, la Tierra es solo una estrella más del atardecer.",
+   "palabra_ini": 108,
+   "palabra_fin": 118,
+   "t_est_ini": 40.91,
+   "t_est_fin": 44.36,
+   "dur_est_s": 3.45,
+   "busqueda_video": [
+    "mars twilight sky bright point curiosity",
+    "mars rover panorama moving"
+   ],
+   "busqueda_video_detalle": {
+    "consulta_en": "mars twilight sky bright point curiosity",
+    "consulta_es": "cielo crepuscular de Marte con un punto brillante",
+    "consultas_en": [
+     "mars twilight sky bright point curiosity",
+     "mars rover panorama moving"
+    ],
+    "accion": "Cielo de Marte al atardecer con el punto brillante (NASA/JPL, PIA17935).",
+    "fuentes": [
+     "nasa",
+     "pexels",
+     "pixabay",
+     "commons"
+    ],
+    "evitar": [
+     "flecha amarilla (recurso raro de la hoja)"
+    ],
+    "subplanos": [
+     {
+      "orden": 1,
+      "ancla_palabra": {
+       "i": 108,
+       "texto": "Desde",
+       "norm": "desde",
+       "t_est": 40.91,
+       "frase": 8,
+       "palabra": 0
+      },
+      "consulta_en": "mars twilight sky bright point curiosity",
+      "consulta_es": "cielo crepuscular de Marte con un punto brillante",
+      "dur_est_s": 1.51
+     },
+     {
+      "orden": 2,
+      "ancla_palabra": {
+       "i": 113,
+       "texto": "solo",
+       "norm": "solo",
+       "t_est": 42.42,
+       "frase": 8,
+       "palabra": 5
+      },
+      "consulta_en": "mars rover panorama moving",
+      "consulta_es": "panorámica del rover en Marte en movimiento",
+      "dur_est_s": 1.94
+     }
+    ],
+    "min_subplanos": 2
+   },
+   "tema": "Marte",
+   "foto_permitida": false,
+   "texto_pantalla": {
+    "titulo": null,
+    "titulo_tipo": null,
+    "cifras": [],
+    "subtitulo": "una estrella más del atardecer"
+   },
+   "sfx": [],
+   "golpe_visual": {
+    "ancla_palabra": {
+     "i": 108,
+     "texto": "Desde",
+     "norm": "desde",
+     "t_est": 40.91,
+     "frase": 8,
+     "palabra": 0
+    },
+    "tipo": "foto_en_foto",
+    "descripcion": "flecha amarilla señalando el punto: TIERRA (el único recurso raro del vídeo), con foto en foto de la Tierra de cerca."
+   },
+   "transicion": {
+    "tipo": "corte",
+    "ancla_palabra": {
+     "i": 108,
+     "texto": "Desde",
+     "norm": "desde",
+     "t_est": 40.91,
+     "frase": 8,
+     "palabra": 0
+    },
+    "motivo": "mismo sujeto"
+   },
+   "visual_hoja": "Cielo de Marte al atardecer con el punto brillante (NASA/JPL, PIA17935). Golpe visual a 40,91 s: flecha amarilla señalando el punto: TIERRA (el único recurso raro del vídeo), con foto en foto de la Tierra de cerca."
+  },
+  {
+   "id": 9,
+   "sujeto": "Voyager 1",
+   "texto": "La sonda Vóyager uno: en mil novecientos noventa giró su cámara hacia casa desde más de seis mil millones de kilómetros.",
+   "palabra_ini": 119,
+   "palabra_fin": 139,
+   "t_est_ini": 44.71,
+   "t_est_fin": 52.04,
+   "dur_est_s": 7.33,
+   "busqueda_video": [
+    "voyager spacecraft animation nasa",
+    "voyager spacecraft deep space animation",
+    "voyager 1 spacecraft model turning",
+    "deep space stars moving"
+   ],
+   "busqueda_video_detalle": {
+    "consulta_en": "voyager spacecraft animation nasa",
+    "consulta_es": "animación de la sonda Voyager NASA",
+    "consultas_en": [
+     "voyager spacecraft animation nasa",
+     "voyager spacecraft deep space animation",
+     "voyager 1 spacecraft model turning",
+     "deep space stars moving"
+    ],
+    "accion": "Sonda Voyager 1 real (buscar en NASA: Voyager 1 spacecraft) o el archivo de la sonda girando su antena.",
+    "fuentes": [
+     "nasa",
+     "pexels",
+     "pixabay",
+     "commons"
+    ],
+    "evitar": [],
+    "subplanos": [
+     {
+      "orden": 1,
+      "ancla_palabra": {
+       "i": 119,
+       "texto": "La",
+       "norm": "la",
+       "t_est": 44.71,
+       "frase": 9,
+       "palabra": 0
+      },
+      "consulta_en": "voyager spacecraft animation nasa",
+      "consulta_es": "animación de la sonda Voyager NASA",
+      "dur_est_s": 1.5
+     },
+     {
+      "orden": 2,
+      "ancla_palabra": {
+       "i": 123,
+       "texto": "en",
+       "norm": "en",
+       "t_est": 46.21,
+       "frase": 9,
+       "palabra": 4
+      },
+      "consulta_en": "voyager spacecraft deep space animation",
+      "consulta_es": "sonda Voyager en el espacio profundo animación",
+      "dur_est_s": 1.44
+     },
+     {
+      "orden": 3,
+      "ancla_palabra": {
+       "i": 127,
+       "texto": "giró",
+       "norm": "giro",
+       "t_est": 47.65,
+       "frase": 9,
+       "palabra": 8
+      },
+      "consulta_en": "voyager 1 spacecraft model turning",
+      "consulta_es": "modelo de la sonda Voyager 1 girando",
+      "dur_est_s": 1.76
+     },
+     {
+      "orden": 4,
+      "ancla_palabra": {
+       "i": 133,
+       "texto": "más",
+       "norm": "mas",
+       "t_est": 49.41,
+       "frase": 9,
+       "palabra": 14
+      },
+      "consulta_en": "deep space stars moving",
+      "consulta_es": "espacio profundo estrellas moviéndose",
+      "dur_est_s": 2.63
+     }
+    ],
+    "min_subplanos": 3
+   },
+   "tema": "Voyager 1",
+   "foto_permitida": false,
+   "texto_pantalla": {
+    "titulo": "VOYAGER 1",
+    "titulo_tipo": "dato",
+    "cifras": [
+     {
+      "valor_pantalla": "+6.000.000.000",
+      "etiqueta": "KM"
+     }
+    ],
+    "subtitulo": "giró su cámara hacia casa"
+   },
+   "sfx": [
+    {
+     "archivo": "swoosh_cambio_2.wav",
+     "ancla_palabra": {
+      "i": 119,
+      "texto": "La",
+      "norm": "la",
+      "t_est": 44.71,
+      "frase": 9,
+      "palabra": 0
+     }
+    },
+    {
+     "archivo": "pop_seco.wav",
+     "ancla_palabra": {
+      "i": 135,
+      "texto": "seis",
+      "norm": "seis",
+      "t_est": 49.82,
+      "frase": 9,
+      "palabra": 16
+     }
+    }
+   ],
+   "golpe_visual": null,
+   "transicion": {
+    "tipo": "destello",
+    "ancla_palabra": {
+     "i": 119,
+     "texto": "La",
+     "norm": "la",
+     "t_est": 44.71,
+     "frase": 9,
+     "palabra": 0
+    },
+    "motivo": "Destello blanco con desenfoque en el cambio de tema (decisión de Grok Bot, 7-dic, como el 10 v2.2 y CuriosoBen). Sin giro rígido."
+   },
+   "visual_hoja": "destello blanco con desenfoque de entrada, sincronizado con el efecto de cambio (transición de cambio de sujeto). Sonda Voyager 1 real (buscar en NASA: Voyager 1 spacecraft) o el archivo de la sonda girando su antena. La cifra aparece en grande: número «+6.000.000.000» arriba + etiqueta pequeña «KM», con un pop o clic. Sin tictac (no hay contador). Al aparecer la cifra, `pop_seco.wav`."
+  },
+  {
+   "id": 10,
+   "sujeto": "Voyager 1",
+   "texto": "En esa foto, la Tierra es un punto azul que ni siquiera llena un píxel.",
+   "palabra_ini": 140,
+   "palabra_fin": 154,
+   "t_est_ini": 52.39,
+   "t_est_fin": 56.48,
+   "dur_est_s": 4.09,
+   "busqueda_video": [
+    "voyager 1 spacecraft turning camera toward earth animation nasa",
+    "Pale Blue Dot original photo Voyager 1 1990 NASA PIA00452",
+    "deep space stars slow drift"
+   ],
+   "busqueda_video_detalle": {
+    "consulta_en": "voyager 1 spacecraft turning camera toward earth animation nasa",
+    "consulta_es": "animación NASA de la Voyager 1 y foto real del pálido punto azul",
+    "consultas_en": [
+     "voyager 1 spacecraft turning camera toward earth animation nasa",
+     "Pale Blue Dot original photo Voyager 1 1990 NASA PIA00452",
+     "deep space stars slow drift"
+    ],
+    "accion": "Vídeo de la Voyager girando la cámara, foto real del pálido punto azul 2 s como máximo, y vuelta a vídeo de estrellas.",
+    "fuentes": [
+     "nasa",
+     "pexels",
+     "pixabay",
+     "commons"
+    ],
+    "evitar": [],
+    "subplanos": [
+     {
+      "orden": 1,
+      "ancla_palabra": {
+       "i": 140,
+       "texto": "En",
+       "norm": "en",
+       "t_est": 52.39,
+       "frase": 10,
+       "palabra": 0
+      },
+      "tipo": "video",
+      "consulta_en": "voyager 1 spacecraft turning camera toward earth animation nasa",
+      "consulta_es": "animación NASA de la Voyager 1 girando la cámara hacia la Tierra",
+      "alternativas": [
+       {
+        "consulta_en": "voyager spacecraft deep space animation",
+        "consulta_es": "Voyager en el espacio profundo"
+       }
+      ],
+      "dur_est_s": 1.59
+     },
+     {
+      "orden": 2,
+      "ancla_palabra": {
+       "i": 146,
+       "texto": "un",
+       "norm": "un",
+       "t_est": 53.98,
+       "frase": 10,
+       "palabra": 6
+      },
+      "tipo": "foto",
+      "consulta_en": "Pale Blue Dot original photo Voyager 1 1990 NASA PIA00452",
+      "consulta_es": "foto original del pálido punto azul (NASA, dominio público)",
+      "dur_max_s": 2.0,
+      "dur_est_s": 1.99,
+      "nota": "Única foto permitida: imagen real, no existe vídeo. Máximo 2 s, con vídeo justo antes y justo después."
+     },
+     {
+      "orden": 3,
+      "ancla_palabra": {
+       "i": 153,
+       "texto": "un",
+       "norm": "un",
+       "t_est": 55.97,
+       "frase": 10,
+       "palabra": 13
+      },
+      "tipo": "video",
+      "consulta_en": "deep space stars slow drift",
+      "consulta_es": "estrellas del espacio profundo",
+      "otro_tramo": "mismo clip que abre la frase 11",
+      "dur_est_s": 0.51
+     }
+    ],
+    "min_subplanos": 3
+   },
+   "tema": "Voyager 1",
+   "foto_permitida": true,
+   "texto_pantalla": {
+    "titulo": null,
+    "titulo_tipo": null,
+    "cifras": [],
+    "subtitulo": "un punto azul de un píxel"
+   },
+   "sfx": [],
+   "golpe_visual": null,
+   "transicion": {
+    "tipo": "corte",
+    "ancla_palabra": {
+     "i": 140,
+     "texto": "En",
+     "norm": "en",
+     "t_est": 52.39,
+     "frase": 10,
+     "palabra": 0
+    },
+    "motivo": "mismo sujeto"
+   },
+   "visual_hoja": "Foto El pálido punto azul (NASA, dominio público); zoom lento al punto rodeado con un círculo amarillo.",
+   "nota_foto": "La voz dice «En esa foto»: el Pálido punto azul es una fotografía histórica de la Voyager 1 (1990) y no existe vídeo de ese instante. NASA SVS tiene animaciones en movimiento sobre ella; si tampoco, foto como mucho 2 s.",
+   "alternativa_video": "animación de NASA SVS del Pálido punto azul (svs.gsfc.nasa.gov) o metraje de la sonda Voyager",
+   "foto_max_s": 2.0
+  },
+  {
+   "id": 11,
+   "sujeto": "Voyager 1",
+   "texto": "Todo lo que conoces, y todas las personas que han existido, caben en ese puntito.",
+   "palabra_ini": 155,
+   "palabra_fin": 169,
+   "t_est_ini": 56.82,
+   "t_est_fin": 61.5,
+   "dur_est_s": 4.68,
+   "busqueda_video": [
+    "deep space stars voyager",
+    "pale blue dot fade to black animation"
+   ],
+   "busqueda_video_detalle": {
+    "consulta_en": "deep space stars voyager",
+    "consulta_es": "espacio profundo estrellas Voyager",
+    "consultas_en": [
+     "deep space stars voyager",
+     "pale blue dot fade to black animation"
+    ],
+    "accion": "El pálido punto azul (NASA) sobre fondo negro.",
+    "fuentes": [
+     "nasa",
+     "pexels",
+     "pixabay",
+     "commons"
+    ],
+    "evitar": [
+     "foto seguida de otra foto"
+    ],
+    "subplanos": [
+     {
+      "orden": 1,
+      "ancla_palabra": {
+       "i": 155,
+       "texto": "Todo",
+       "norm": "todo",
+       "t_est": 56.82,
+       "frase": 11,
+       "palabra": 0
+      },
+      "consulta_en": "deep space stars voyager",
+      "consulta_es": "espacio profundo estrellas Voyager",
+      "alternativas": [
+       {
+        "consulta_en": "stars deep space moving",
+        "consulta_es": "estrellas en el espacio profundo moviéndose"
+       }
+      ],
+      "dur_est_s": 2.44
+     },
+     {
+      "orden": 2,
+      "ancla_palabra": {
+       "i": 163,
+       "texto": "que",
+       "norm": "que",
+       "t_est": 59.26,
+       "frase": 11,
+       "palabra": 8
+      },
+      "consulta_en": "pale blue dot fade to black animation",
+      "consulta_es": "el pálido punto azul fundiéndose a negro animación",
+      "dur_est_s": 2.24
+     }
+    ],
+    "min_subplanos": 2
+   },
+   "tema": "Voyager 1",
+   "foto_permitida": false,
+   "texto_pantalla": {
+    "titulo": null,
+    "titulo_tipo": null,
+    "cifras": [],
+    "subtitulo": "todo cabe en ese puntito"
+   },
+   "sfx": [],
+   "golpe_visual": {
+    "ancla_palabra": {
+     "i": 155,
+     "texto": "Todo",
+     "norm": "todo",
+     "t_est": 56.82,
+     "frase": 11,
+     "palabra": 0
+    },
+    "tipo": "remate",
+    "descripcion": "remate: el punto se queda solo en negro y parpadea."
+   },
+   "transicion": {
+    "tipo": "corte",
+    "ancla_palabra": {
+     "i": 155,
+     "texto": "Todo",
+     "norm": "todo",
+     "t_est": 56.82,
+     "frase": 11,
+     "palabra": 0
+    },
+    "motivo": "mismo sujeto"
+   },
+   "visual_hoja": "El pálido punto azul (NASA) sobre fondo negro. Golpe visual a 56,82 s: remate: el punto se queda solo en negro y parpadea.",
+   "nota": "Frase siguiente a la foto permitida: tiene que ser vídeo (animación) para no encadenar dos fotos."
+  },
+  {
+   "id": 12,
+   "sujeto": "cierre",
+   "texto": "Suscríbete para más curiosidades.",
+   "palabra_ini": 170,
+   "palabra_fin": 173,
+   "t_est_ini": 62.65,
+   "t_est_fin": 64.37,
+   "dur_est_s": 1.72,
+   "busqueda_video": [
+    "deep space stars moving"
+   ],
+   "busqueda_video_detalle": {
+    "consulta_en": "deep space stars moving",
+    "consulta_es": "espacio profundo estrellas moviéndose",
+    "consultas_en": [
+     "deep space stars moving"
+    ],
+    "accion": "Pausa de 0,8 s; botón de suscribirse animado breve, una sola vez (cierre único, sin gato con likes).",
+    "fuentes": [
+     "pexels",
+     "pixabay",
+     "commons"
+    ],
+    "evitar": [],
+    "subplanos": [
+     {
+      "orden": 1,
+      "ancla_palabra": {
+       "i": 170,
+       "texto": "Suscríbete",
+       "norm": "suscribete",
+       "t_est": 62.65,
+       "frase": 12,
+       "palabra": 0
+      },
+      "consulta_en": "deep space stars moving",
+      "consulta_es": "espacio profundo estrellas moviéndose",
+      "dur_est_s": 1.72
+     }
+    ],
+    "min_subplanos": 1
+   },
+   "tema": "cierre",
+   "foto_permitida": false,
+   "texto_pantalla": {
+    "titulo": null,
+    "titulo_tipo": null,
+    "cifras": [],
+    "subtitulo": "suscríbete para más curiosidades",
+    "boton_suscribirse": true
+   },
+   "sfx": [],
+   "golpe_visual": null,
+   "transicion": {
+    "tipo": "corte",
+    "ancla_palabra": {
+     "i": 170,
+     "texto": "Suscríbete",
+     "norm": "suscribete",
+     "t_est": 62.65,
+     "frase": 12,
+     "palabra": 0
+    },
+    "motivo": "cierre"
+   },
+   "visual_hoja": "Pausa de 0,8 s; botón de suscribirse animado breve, una sola vez (cierre único, sin gato con likes).",
+   "nota": "Botón de suscribirse animado encima, una sola vez."
+  }
+ ],
+ "anclas": {
+  "titulo": [
+   {
+    "texto_pantalla": "LA TIERRA VISTA DESDE MÁS LEJOS",
+    "lineas": [
+     "LA TIERRA",
+     "VISTA DESDE",
+     "MÁS LEJOS"
+    ],
+    "tipo": "gancho",
+    "ancla_palabra": {
+     "i": 0,
+     "texto": "La",
+     "norm": "la",
+     "t_est": 0.0,
+     "frase": 0,
+     "palabra": 0
+    },
+    "ancla": {
+     "frase": 0,
+     "palabra": 0
+    },
+    "dur_s": 2.0,
+    "dur": 2.0
+   },
+   {
+    "texto_pantalla": "ESTACIÓN ESPACIAL",
+    "lineas": [
+     "ESTACIÓN",
+     "ESPACIAL"
+    ],
+    "tipo": "dato",
+    "ancla_palabra": {
+     "i": 6,
+     "texto": "La",
+     "norm": "la",
+     "t_est": 2.1,
+     "frase": 1,
+     "palabra": 0
+    },
+    "ancla": {
+     "frase": 1,
+     "palabra": 0
+    },
+    "dur_s": 2.0,
+    "dur": 2.0
+   },
+   {
+    "texto_pantalla": "LA LUNA",
+    "lineas": [
+     "LA LUNA"
+    ],
+    "tipo": "dato",
+    "ancla_palabra": {
+     "i": 43,
+     "texto": "La",
+     "norm": "la",
+     "t_est": 16.84,
+     "frase": 4,
+     "palabra": 0
+    },
+    "ancla": {
+     "frase": 4,
+     "palabra": 0
+    },
+    "dur_s": 2.0,
+    "dur": 2.0
+   },
+   {
+    "texto_pantalla": "MARTE",
+    "lineas": [
+     "MARTE"
+    ],
+    "tipo": "dato",
+    "ancla_palabra": {
+     "i": 87,
+     "texto": "Marte:",
+     "norm": "marte",
+     "t_est": 32.67,
+     "frase": 7,
+     "palabra": 0
+    },
+    "ancla": {
+     "frase": 7,
+     "palabra": 0
+    },
+    "dur_s": 2.0,
+    "dur": 2.0
+   },
+   {
+    "texto_pantalla": "VOYAGER 1",
+    "lineas": [
+     "VOYAGER",
+     "1"
+    ],
+    "tipo": "dato",
+    "ancla_palabra": {
+     "i": 119,
+     "texto": "La",
+     "norm": "la",
+     "t_est": 44.71,
+     "frase": 9,
+     "palabra": 0
+    },
+    "ancla": {
+     "frase": 9,
+     "palabra": 0
+    },
+    "dur_s": 2.0,
+    "dur": 2.0
+   }
+  ],
+  "titulos": [
+   {
+    "texto_pantalla": "LA TIERRA VISTA DESDE MÁS LEJOS",
+    "lineas": [
+     "LA TIERRA",
+     "VISTA DESDE",
+     "MÁS LEJOS"
+    ],
+    "tipo": "gancho",
+    "ancla_palabra": {
+     "i": 0,
+     "texto": "La",
+     "norm": "la",
+     "t_est": 0.0,
+     "frase": 0,
+     "palabra": 0
+    },
+    "ancla": {
+     "frase": 0,
+     "palabra": 0
+    },
+    "dur_s": 2.0,
+    "dur": 2.0
+   },
+   {
+    "texto_pantalla": "ESTACIÓN ESPACIAL",
+    "lineas": [
+     "ESTACIÓN",
+     "ESPACIAL"
+    ],
+    "tipo": "dato",
+    "ancla_palabra": {
+     "i": 6,
+     "texto": "La",
+     "norm": "la",
+     "t_est": 2.1,
+     "frase": 1,
+     "palabra": 0
+    },
+    "ancla": {
+     "frase": 1,
+     "palabra": 0
+    },
+    "dur_s": 2.0,
+    "dur": 2.0
+   },
+   {
+    "texto_pantalla": "LA LUNA",
+    "lineas": [
+     "LA LUNA"
+    ],
+    "tipo": "dato",
+    "ancla_palabra": {
+     "i": 43,
+     "texto": "La",
+     "norm": "la",
+     "t_est": 16.84,
+     "frase": 4,
+     "palabra": 0
+    },
+    "ancla": {
+     "frase": 4,
+     "palabra": 0
+    },
+    "dur_s": 2.0,
+    "dur": 2.0
+   },
+   {
+    "texto_pantalla": "MARTE",
+    "lineas": [
+     "MARTE"
+    ],
+    "tipo": "dato",
+    "ancla_palabra": {
+     "i": 87,
+     "texto": "Marte:",
+     "norm": "marte",
+     "t_est": 32.67,
+     "frase": 7,
+     "palabra": 0
+    },
+    "ancla": {
+     "frase": 7,
+     "palabra": 0
+    },
+    "dur_s": 2.0,
+    "dur": 2.0
+   },
+   {
+    "texto_pantalla": "VOYAGER 1",
+    "lineas": [
+     "VOYAGER",
+     "1"
+    ],
+    "tipo": "dato",
+    "ancla_palabra": {
+     "i": 119,
+     "texto": "La",
+     "norm": "la",
+     "t_est": 44.71,
+     "frase": 9,
+     "palabra": 0
+    },
+    "ancla": {
+     "frase": 9,
+     "palabra": 0
+    },
+    "dur_s": 2.0,
+    "dur": 2.0
+   }
+  ],
+  "cifras": [
+   {
+    "valor_pantalla": "400",
+    "etiqueta": "KM",
+    "txt": "400",
+    "lab": "KM",
+    "ancla_palabra": {
+     "i": 12,
+     "texto": "cuatrocientos",
+     "norm": "cuatrocientos",
+     "t_est": 4.63,
+     "frase": 1,
+     "palabra": 6
+    },
+    "sfx": null,
+    "sfx_si_no_hay_propio": "pop_seco.wav o clic_cifra.wav",
+    "es_dinero": false,
+    "animacion": "pop o clic",
+    "dur_s": 2.1,
+    "dur": 2.1,
+    "ancla": {
+     "frase": 1,
+     "palabra": 6
+    }
+   },
+   {
+    "valor_pantalla": "16",
+    "etiqueta": "AMANECERES",
+    "txt": "16",
+    "lab": "AMANECERES",
+    "ancla_palabra": {
+     "i": 29,
+     "texto": "dieciséis",
+     "norm": "dieciseis",
+     "t_est": 11.49,
+     "frase": 2,
+     "palabra": 13
+    },
+    "sfx": null,
+    "sfx_si_no_hay_propio": "pop_seco.wav o clic_cifra.wav",
+    "es_dinero": false,
+    "animacion": "pop o clic",
+    "dur_s": 2.1,
+    "dur": 2.1,
+    "ancla": {
+     "frase": 2,
+     "palabra": 13
+    }
+   },
+   {
+    "valor_pantalla": "384.000",
+    "etiqueta": "KM",
+    "txt": "384.000",
+    "lab": "KM",
+    "ancla_palabra": {
+     "i": 49,
+     "texto": "trescientos",
+     "norm": "trescientos",
+     "t_est": 18.57,
+     "frase": 4,
+     "palabra": 6
+    },
+    "sfx": null,
+    "sfx_si_no_hay_propio": "ninguno (el swoosh ya ocupa el cambio de sujeto)",
+    "es_dinero": false,
+    "animacion": "pop o clic",
+    "dur_s": 2.1,
+    "dur": 2.1,
+    "ancla": {
+     "frase": 4,
+     "palabra": 6
+    }
+   },
+   {
+    "valor_pantalla": "+150.000.000",
+    "etiqueta": "KM",
+    "txt": "+150.000.000",
+    "lab": "KM",
+    "ancla_palabra": {
+     "i": 103,
+     "texto": "ciento",
+     "norm": "ciento",
+     "t_est": 37.97,
+     "frase": 7,
+     "palabra": 16
+    },
+    "sfx": null,
+    "sfx_si_no_hay_propio": "ninguno (el swoosh ya ocupa el cambio de sujeto)",
+    "es_dinero": false,
+    "animacion": "pop o clic",
+    "dur_s": 2.1,
+    "dur": 2.1,
+    "ancla": {
+     "frase": 7,
+     "palabra": 16
+    }
+   },
+   {
+    "valor_pantalla": "+6.000.000.000",
+    "etiqueta": "KM",
+    "txt": "+6.000.000.000",
+    "lab": "KM",
+    "ancla_palabra": {
+     "i": 135,
+     "texto": "seis",
+     "norm": "seis",
+     "t_est": 49.82,
+     "frase": 9,
+     "palabra": 16
+    },
+    "sfx": "pop_seco.wav",
+    "es_dinero": false,
+    "animacion": "pop o clic",
+    "dur_s": 2.1,
+    "dur": 2.1,
+    "ancla": {
+     "frase": 9,
+     "palabra": 16
+    }
+   }
+  ],
+  "destellos": [
+   {
+    "frase": 4,
+    "palabra": 0,
+    "ancla_palabra": {
+     "i": 43,
+     "texto": "La",
+     "norm": "la",
+     "t_est": 16.84,
+     "frase": 4,
+     "palabra": 0
+    },
+    "motivo": "cambio de sujeto"
+   },
+   {
+    "frase": 7,
+    "palabra": 0,
+    "ancla_palabra": {
+     "i": 87,
+     "texto": "Marte:",
+     "norm": "marte",
+     "t_est": 32.67,
+     "frase": 7,
+     "palabra": 0
+    },
+    "motivo": "cambio de sujeto"
+   },
+   {
+    "frase": 9,
+    "palabra": 0,
+    "ancla_palabra": {
+     "i": 119,
+     "texto": "La",
+     "norm": "la",
+     "t_est": 44.71,
+     "frase": 9,
+     "palabra": 0
+    },
+    "motivo": "cambio de sujeto"
+   }
+  ],
+  "cierre": {
+   "frase": 12,
+   "palabra": 0,
+   "ancla_palabra": {
+    "i": 170,
+    "texto": "Suscríbete",
+    "norm": "suscribete",
+    "t_est": 62.65,
+    "frase": 12,
+    "palabra": 0
+   },
+   "pausa_antes_s": 0.8,
+   "boton_suscribirse": true
+  }
+ },
+ "efectos": [
+  {
+   "efecto": "swoosh_cambio_1",
+   "archivo": "swoosh_cambio_1.wav",
+   "ancla_palabra": {
+    "i": 0,
+    "texto": "La",
+    "norm": "la",
+    "t_est": 0.0,
+    "frase": 0,
+    "palabra": 0
+   },
+   "ancla": {
+    "frase": 0,
+    "texto": "la"
+   }
+  },
+  {
+   "efecto": "swoosh_cambio_2",
+   "archivo": "swoosh_cambio_2.wav",
+   "ancla_palabra": {
+    "i": 43,
+    "texto": "La",
+    "norm": "la",
+    "t_est": 16.84,
+    "frase": 4,
+    "palabra": 0
+   },
+   "ancla": {
+    "frase": 4,
+    "texto": "la"
+   }
+  },
+  {
+   "efecto": "swoosh_cambio_1",
+   "archivo": "swoosh_cambio_1.wav",
+   "ancla_palabra": {
+    "i": 87,
+    "texto": "Marte:",
+    "norm": "marte",
+    "t_est": 32.67,
+    "frase": 7,
+    "palabra": 0
+   },
+   "ancla": {
+    "frase": 7,
+    "texto": "marte"
+   }
+  },
+  {
+   "efecto": "swoosh_cambio_2",
+   "archivo": "swoosh_cambio_2.wav",
+   "ancla_palabra": {
+    "i": 119,
+    "texto": "La",
+    "norm": "la",
+    "t_est": 44.71,
+    "frase": 9,
+    "palabra": 0
+   },
+   "ancla": {
+    "frase": 9,
+    "texto": "la"
+   }
+  },
+  {
+   "efecto": "pop_seco",
+   "archivo": "pop_seco.wav",
+   "ancla_palabra": {
+    "i": 135,
+    "texto": "seis",
+    "norm": "seis",
+    "t_est": 49.82,
+    "frase": 9,
+    "palabra": 16
+   },
+   "ancla": {
+    "frase": 9,
+    "texto": "seis"
+   }
+  }
+ ],
+ "fuentes": [
+  {
+   "dato": "Estación espacial, 400 km, 90 min, 16 amaneceres, habitada desde noviembre de 2000",
+   "urls": [
+    "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/",
+    "https://www.asc-csa.gc.ca/eng/iss/information-kit/faq.asp"
+   ]
+  },
+  {
+   "dato": "Luna, 384.000 km de media",
+   "urls": [
+    "https://science.nasa.gov/moon/facts/",
+    "https://www.britannica.com/place/Moon"
+   ]
+  },
+  {
+   "dato": "Salida de la Tierra, Apollo 8, 24 de diciembre de 1968; primeros humanos en orbitar la Luna",
+   "urls": [
+    "https://www.nasa.gov/image-article/earthrise-by-nasa-astronaut-bill-anders/",
+    "https://science.nasa.gov/resource/the-story-behind-apollo-8s-famous-earthrise-photo/",
+    "https://en.wikipedia.org/wiki/Earthrise"
+   ]
+  },
+  {
+   "dato": "Tierra desde Marte, 31 de enero de 2014, unos 160 millones de km",
+   "urls": [
+    "https://www.nasa.gov/solar-system/nasa-mars-rover-curiosity-sees-evening-star-earth/",
+    "https://www.jpl.nasa.gov/images/pia17935-curiosity-mars-rovers-first-image-of-earth-and-earths-moon/"
+   ]
+  },
+  {
+   "dato": "Pálido punto azul, 14 de febrero de 1990, unos 6.000 millones de km, 0,12 píxeles",
+   "urls": [
+    "https://science.nasa.gov/mission/voyager/voyager-1s-pale-blue-dot/",
+    "https://svs.gsfc.nasa.gov/13544",
+    "https://www.planetary.org/space-images/the-pale-blue-dot-of-earth"
+   ]
+  }
+ ],
+ "reglas": {
+  "metraje": [
+   "NUEVA REGLA OBLIGATORIA (7-12-2026): cada frase lleva vídeo real en movimiento de lo que dice la voz, de Pexels, Pixabay, NASA, NOAA, USGS, NPS o Commons con licencia libre. Nada de fotos fijas con zoom.",
+   "Solo se usa foto si de verdad no existe vídeo de eso (foto_permitida true, con nota y alternativa de vídeo), nunca dos frases seguidas con foto y nunca más de 2 s de imagen fija.",
+   "Si no hay vídeo de un dato, se cambia el plano o el dato, no se rellena.",
+   "Cada frase de más de 2,5 s lleva 2 o más subplanos (busqueda_video.subplanos), cada uno anclado a una palabra; planos de 1,5 a 2,5 s.",
+   "Las búsquedas en inglés son las principales (las bibliotecas indexan en inglés); las de español son de apoyo.",
+   "Nada de imagen generada por IA (Wan 2.2) como sustituto de metraje real."
+  ],
+  "sincronia": [
+   "Los tiempos t_est son estimados a 170 palabras por minuto con pausas de 0,50 s tras cada cifra fuerte y 0,80 s antes del «Suscríbete». Las marcas reales salen de Whisper sobre la voz real: usar siempre ancla_palabra (índice i global y palabra normalizada), nunca los segundos.",
+   "Cada corte de plano, título, cifra, efecto y golpe visual entra en su palabra ancla.",
+   "Índices: i = índice global 0 desde la primera palabra de la locución (tokens separados por espacios, con su puntuación), igual que palabra_inicio de planos.json. {frase, palabra} = índice de frase y posición dentro de la frase, formato de hoja.py."
+  ],
+  "texto_pantalla": [
+   "Título grande blanco en mayúsculas en el gancho y al entrar cada dato, solo unos 2 s; después desaparece.",
+   "Cifra en grande: número arriba y etiqueta pequeña debajo, con pop o clic, sobre un plano real que enseñe la acción.",
+   "Sin barras, sin cifras dibujadas, sin cuadrículas ni siluetas comparadas, sin tictac.",
+   "Subtítulo pequeño blanco abajo, en bloques de 3 a 6 palabras.",
+   "En pantalla solo lo que nombra la voz.",
+   "Tildes de pronunciación (Súrtsey, Ártemis, Baikál, Uyúni, Sválbard, Kilauéa...) solo en la voz; el texto de pantalla va sin ellas, como en las hojas."
+  ],
+  "transiciones": [
+   "Transición solo en cambio de sujeto: destello blanco con desenfoque (unos 0,2 s) con el swoosh que ya suena ahí, según las hojas v4_5 («sin destellos»). Ninguna al entrar al primer dato.",
+   "El pipeline actual (montaje/render.py) aplica un destello blanco en los cambios de tema: anclas.destellos marca esos mismos cambios de sujeto. Qué efecto visual usar (destello blanco con desenfoque o destello) lo decide el estilo aprobado.",
+   "Dentro de un mismo sujeto, cortes secos."
+  ],
+  "audio": [
+   "Efectos de /workspace/referencias_curiosidades/sfx/normalizados/, de 15 a 20 LU por debajo de la voz, cada uno en su palabra.",
+   "Monedas (moneda_metalica.wav) solo con dinero. Nunca caja_registradora.wav. Sin tictac.",
+   "Música Hip Hop 02 continua, de 18 a 20 LU bajo la voz, sin cortes.",
+   "Nunca cambiar tono ni velocidad de la voz."
+  ],
+  "cierre": [
+   "Último dato completo, pausa de 0,80 s y «Suscríbete para más curiosidades» con botón animado una sola vez. El cierre no lleva efecto propio."
+  ],
+  "publicacion": [
+   "No se publica nada sin aprobación de Santiago."
+  ]
+ }
+}

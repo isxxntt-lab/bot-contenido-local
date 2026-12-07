@@ -1,0 +1,563 @@
+{
+ "planos": [
+  {
+   "ancla_palabra": {
+    "i": 0
+   },
+   "clip": "nasa/tierra_alejandose.mp4",
+   "in": 3.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "z0": 1.0,
+   "z1": 1.08,
+   "licencia": {
+    "fuente": "NASA",
+    "descripcion": "La Tierra entera alejándose (Apollo 8), del vídeo «Earthrise - A Conversation with Apollo 8 Astronaut Bill Anders» (desde 36 s del original)",
+    "autor": "NASA",
+    "licencia": "NASA (dominio público)",
+    "url": "https://images.nasa.gov/details/Earthrise%20-%20A%20Conversation%20with%20Apollo%208%20Astronaut%20Bill%20Anders%20%28Official%20NASA%20Video%29"
+   }
+  },
+  {
+   "ancla_palabra": {
+    "i": 6
+   },
+   "clip": "nasa/iss_exterior.mp4",
+   "in": 2.0,
+   "cx": 0.34,
+   "cy": 0.5,
+   "z0": 1.0,
+   "z1": 1.06,
+   "licencia": {
+    "fuente": "NASA",
+    "descripcion": "Exterior de la Estación Espacial con la Tierra detrás (Axiom Mission 1 Docking) (desde 440 s del original)",
+    "autor": "NASA",
+    "licencia": "NASA (dominio público)",
+    "url": "https://images.nasa.gov/details/jsc2022m000099_Axiom_Mission-1_Docking_220409"
+   }
+  },
+  {
+   "ancla_palabra": {
+    "i": 11
+   },
+   "clip": "nasa/iss_earthviews_1800.mp4",
+   "in": 0.5,
+   "cx": 0.5,
+   "cy": 0.5,
+   "z0": 1.0,
+   "z1": 1.06,
+   "licencia": {
+    "fuente": "NASA",
+    "descripcion": "La Tierra desde la Estación Espacial («Earth Views», NASA)",
+    "autor": "NASA",
+    "licencia": "NASA (dominio público)",
+    "url": "https://images.nasa.gov/details/NHQ_2020_1221_Earth%20Views"
+   }
+  },
+  {
+   "ancla_palabra": {
+    "i": 16
+   },
+   "clip": "nasa/iss_earthviews_20.mp4",
+   "in": 0.5,
+   "cx": 0.5,
+   "cy": 0.5,
+   "z0": 1.0,
+   "z1": 1.06,
+   "licencia": {
+    "fuente": "NASA",
+    "descripcion": "La Tierra desde la Estación Espacial («Earth Views», NASA)",
+    "autor": "NASA",
+    "licencia": "NASA (dominio público)",
+    "url": "https://images.nasa.gov/details/NHQ_2020_1221_Earth%20Views"
+   }
+  },
+  {
+   "ancla_palabra": {
+    "i": 23
+   },
+   "clip": "nasa/iss_earthviews_2200.mp4",
+   "in": 0.5,
+   "cx": 0.5,
+   "cy": 0.5,
+   "z0": 1.0,
+   "z1": 1.06,
+   "licencia": {
+    "fuente": "NASA",
+    "descripcion": "La Tierra desde la Estación Espacial («Earth Views», NASA)",
+    "autor": "NASA",
+    "licencia": "NASA (dominio público)",
+    "url": "https://images.nasa.gov/details/NHQ_2020_1221_Earth%20Views"
+   }
+  },
+  {
+   "ancla_palabra": {
+    "i": 29
+   },
+   "clip": "nasa/iss_amanecer.mp4",
+   "in": 4.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "z0": 1.0,
+   "z1": 1.06,
+   "licencia": {
+    "fuente": "NASA",
+    "descripcion": "Amanecer orbital sobre el limbo terrestre desde la Estación Espacial («Earth Views») (desde 0 s del original)",
+    "autor": "NASA",
+    "licencia": "NASA (dominio público)",
+    "url": "https://images.nasa.gov/details/NHQ_2020_1221_Earth%20Views"
+   }
+  },
+  {
+   "ancla_palabra": {
+    "i": 33
+   },
+   "clip": "nasa/stg_expedicion1.mp4",
+   "in": 4.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "z0": 1.0,
+   "z1": 1.05,
+   "licencia": {
+    "fuente": "NASA",
+    "descripcion": "Tripulación de la Expedición 1 flotando en la Estación (2000), «Space to Ground 344» (desde 40 s del original)",
+    "autor": "NASA",
+    "licencia": "NASA (dominio público)",
+    "url": "https://images.nasa.gov/details/jsc2020m000045_Space%20to%20Ground_344_201030"
+   }
+  },
+  {
+   "ancla_palabra": {
+    "i": 43
+   },
+   "clip": "nasa/luna_aproximacion.mp4",
+   "in": 0.5,
+   "cx": 0.5,
+   "cy": 0.5,
+   "z0": 1.0,
+   "z1": 1.06,
+   "licencia": {
+    "fuente": "NASA",
+    "descripcion": "La Luna en un sobrevuelo (NASA SVS, «lunarflyby») (desde 0 s del original)",
+    "autor": "NASA",
+    "licencia": "NASA (dominio público)",
+    "url": "https://images.nasa.gov/details/lunarflyby_1min_2160p30"
+   }
+  },
+  {
+   "ancla_palabra": {
+    "i": 50
+   },
+   "clip": "nasa/luna_aproximacion.mp4",
+   "in": 24.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "z0": 1.0,
+   "z1": 1.06,
+   "licencia": {
+    "fuente": "NASA",
+    "descripcion": "La Luna en un sobrevuelo (NASA SVS, «lunarflyby») (desde 0 s del original)",
+    "autor": "NASA",
+    "licencia": "NASA (dominio público)",
+    "url": "https://images.nasa.gov/details/lunarflyby_1min_2160p30"
+   }
+  },
+  {
+   "ancla_palabra": {
+    "i": 55
+   },
+   "clip": "nasa/earthrise_anim.mp4",
+   "in": 0.3,
+   "cx": 0.5,
+   "cy": 0.5,
+   "z0": 1.0,
+   "z1": 1.06,
+   "licencia": {
+    "fuente": "NASA",
+    "descripcion": "Superficie lunar desde la órbita y salida de la Tierra (recreación de Apollo 8, NASA) (desde 156 s del original)",
+    "autor": "NASA",
+    "licencia": "NASA (dominio público)",
+    "url": "https://images.nasa.gov/details/Earthrise%20-%20A%20Conversation%20with%20Apollo%208%20Astronaut%20Bill%20Anders%20%28Official%20NASA%20Video%29"
+   }
+  },
+  {
+   "ancla_palabra": {
+    "i": 60
+   },
+   "clip": "nasa/tierra_alejandose.mp4",
+   "in": 12.5,
+   "cx": 0.5,
+   "cy": 0.5,
+   "z0": 1.0,
+   "z1": 1.06,
+   "licencia": {
+    "fuente": "NASA",
+    "descripcion": "La Tierra entera alejándose (Apollo 8), del vídeo «Earthrise - A Conversation with Apollo 8 Astronaut Bill Anders» (desde 36 s del original)",
+    "autor": "NASA",
+    "licencia": "NASA (dominio público)",
+    "url": "https://images.nasa.gov/details/Earthrise%20-%20A%20Conversation%20with%20Apollo%208%20Astronaut%20Bill%20Anders%20%28Official%20NASA%20Video%29"
+   }
+  },
+  {
+   "ancla_palabra": {
+    "i": 66
+   },
+   "clip": "nasa/earthrise_anim.mp4",
+   "in": 10.4,
+   "cx": 0.58,
+   "cy": 0.5,
+   "z0": 1.0,
+   "z1": 1.06,
+   "licencia": {
+    "fuente": "NASA",
+    "descripcion": "Superficie lunar desde la órbita y salida de la Tierra (recreación de Apollo 8, NASA) (desde 156 s del original)",
+    "autor": "NASA",
+    "licencia": "NASA (dominio público)",
+    "url": "https://images.nasa.gov/details/Earthrise%20-%20A%20Conversation%20with%20Apollo%208%20Astronaut%20Bill%20Anders%20%28Official%20NASA%20Video%29"
+   }
+  },
+  {
+   "ancla_palabra": {
+    "i": 71
+   },
+   "clip": "nasa/luna_horizonte.mp4",
+   "in": 5.5,
+   "cx": 0.45,
+   "cy": 0.5,
+   "z0": 1.0,
+   "z1": 1.06,
+   "licencia": {
+    "fuente": "NASA",
+    "descripcion": "La Tierra sobre el horizonte lunar (recreación de Apollo 8, NASA) (desde 244 s del original)",
+    "autor": "NASA",
+    "licencia": "NASA (dominio público)",
+    "url": "https://images.nasa.gov/details/Earthrise%20-%20A%20Conversation%20with%20Apollo%208%20Astronaut%20Bill%20Anders%20%28Official%20NASA%20Video%29"
+   }
+  },
+  {
+   "ancla_palabra": {
+    "i": 76
+   },
+   "clip": "nasa/earthrise_anim.mp4",
+   "in": 26.6,
+   "cx": 0.5,
+   "cy": 0.5,
+   "z0": 1.0,
+   "z1": 1.05,
+   "licencia": {
+    "fuente": "NASA",
+    "descripcion": "Superficie lunar desde la órbita y salida de la Tierra (recreación de Apollo 8, NASA) (desde 156 s del original)",
+    "autor": "NASA",
+    "licencia": "NASA (dominio público)",
+    "url": "https://images.nasa.gov/details/Earthrise%20-%20A%20Conversation%20with%20Apollo%208%20Astronaut%20Bill%20Anders%20%28Official%20NASA%20Video%29"
+   }
+  },
+  {
+   "ancla_palabra": {
+    "i": 81
+   },
+   "clip": "nasa/earthrise_anim.mp4",
+   "in": 4.5,
+   "cx": 0.5,
+   "cy": 0.5,
+   "z0": 1.0,
+   "z1": 1.06,
+   "licencia": {
+    "fuente": "NASA",
+    "descripcion": "Superficie lunar desde la órbita y salida de la Tierra (recreación de Apollo 8, NASA) (desde 156 s del original)",
+    "autor": "NASA",
+    "licencia": "NASA (dominio público)",
+    "url": "https://images.nasa.gov/details/Earthrise%20-%20A%20Conversation%20with%20Apollo%208%20Astronaut%20Bill%20Anders%20%28Official%20NASA%20Video%29"
+   }
+  },
+  {
+   "ancla_palabra": {
+    "i": 87
+   },
+   "clip": "nasa/marte_terreno.mp4",
+   "in": 34.0,
+   "cx": 0.62,
+   "cy": 0.5,
+   "z0": 1.0,
+   "z1": 1.06,
+   "licencia": {
+    "fuente": "NASA",
+    "descripcion": "Paisajes de Marte del rover Curiosity («Curiosity Mars Rover Finds a Changing Landscape», JPL) (desde 0 s del original)",
+    "autor": "NASA",
+    "licencia": "NASA (dominio público)",
+    "url": "https://images.nasa.gov/details/JPL-20210816-MSLf-0001-2160"
+   }
+  },
+  {
+   "ancla_palabra": {
+    "i": 92
+   },
+   "clip": "nasa/marte_rover.mp4",
+   "in": 5.5,
+   "cx": 0.5,
+   "cy": 0.6,
+   "z0": 1.0,
+   "z1": 1.06,
+   "licencia": {
+    "fuente": "NASA",
+    "descripcion": "Animación del rover Curiosity en Marte («Mars Report: Communicating with Curiosity», JPL) (desde 48 s del original)",
+    "autor": "NASA",
+    "licencia": "NASA (dominio público)",
+    "url": "https://images.nasa.gov/details/JPL-20240912_MSLf-0001-Mars%20Report%20Communicating%20with%20Curiosity"
+   }
+  },
+  {
+   "ancla_palabra": {
+    "i": 97
+   },
+   "clip": "nasa/marte_terreno.mp4",
+   "in": 20.0,
+   "cx": 0.4,
+   "cy": 0.55,
+   "z0": 1.0,
+   "z1": 1.06,
+   "licencia": {
+    "fuente": "NASA",
+    "descripcion": "Paisajes de Marte del rover Curiosity («Curiosity Mars Rover Finds a Changing Landscape», JPL) (desde 0 s del original)",
+    "autor": "NASA",
+    "licencia": "NASA (dominio público)",
+    "url": "https://images.nasa.gov/details/JPL-20210816-MSLf-0001-2160"
+   }
+  },
+  {
+   "ancla_palabra": {
+    "i": 103
+   },
+   "clip": "nasa/marte_terreno.mp4",
+   "in": 60.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "z0": 1.0,
+   "z1": 1.06,
+   "licencia": {
+    "fuente": "NASA",
+    "descripcion": "Paisajes de Marte del rover Curiosity («Curiosity Mars Rover Finds a Changing Landscape», JPL) (desde 0 s del original)",
+    "autor": "NASA",
+    "licencia": "NASA (dominio público)",
+    "url": "https://images.nasa.gov/details/JPL-20210816-MSLf-0001-2160"
+   }
+  },
+  {
+   "ancla_palabra": {
+    "i": 108
+   },
+   "clip": "nasa/marte_rover.mp4",
+   "in": 10.3,
+   "cx": 0.5,
+   "cy": 0.6,
+   "z0": 1.0,
+   "z1": 1.06,
+   "licencia": {
+    "fuente": "NASA",
+    "descripcion": "Animación del rover Curiosity en Marte («Mars Report: Communicating with Curiosity», JPL) (desde 48 s del original)",
+    "autor": "NASA",
+    "licencia": "NASA (dominio público)",
+    "url": "https://images.nasa.gov/details/JPL-20240912_MSLf-0001-Mars%20Report%20Communicating%20with%20Curiosity"
+   }
+  },
+  {
+   "ancla_palabra": {
+    "i": 113
+   },
+   "clip": "nasa/marte_terreno.mp4",
+   "in": 117.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "z0": 1.0,
+   "z1": 1.06,
+   "licencia": {
+    "fuente": "NASA",
+    "descripcion": "Paisajes de Marte del rover Curiosity («Curiosity Mars Rover Finds a Changing Landscape», JPL) (desde 0 s del original)",
+    "autor": "NASA",
+    "licencia": "NASA (dominio público)",
+    "url": "https://images.nasa.gov/details/JPL-20210816-MSLf-0001-2160"
+   }
+  },
+  {
+   "ancla_palabra": {
+    "i": 119
+   },
+   "clip": "nasa/voyager_anim.mp4",
+   "in": 9.5,
+   "cx": 0.55,
+   "cy": 0.5,
+   "z0": 1.0,
+   "z1": 1.08,
+   "licencia": {
+    "fuente": "NASA",
+    "descripcion": "Animación de la sonda Voyager 1 y su trayectoria («A Message for Voyager 1», NASA) (desde 40 s del original)",
+    "autor": "NASA",
+    "licencia": "NASA (dominio público)",
+    "url": "https://images.nasa.gov/details/jsc2026m000957_From_the_International_Space_Station_to_Interstellar_Space_A_Message_for_Voyager_1_261119"
+   }
+  },
+  {
+   "ancla_palabra": {
+    "i": 123
+   },
+   "clip": "nasa/voyager_anim.mp4",
+   "in": 24.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "z0": 1.0,
+   "z1": 1.06,
+   "licencia": {
+    "fuente": "NASA",
+    "descripcion": "Animación de la sonda Voyager 1 y su trayectoria («A Message for Voyager 1», NASA) (desde 40 s del original)",
+    "autor": "NASA",
+    "licencia": "NASA (dominio público)",
+    "url": "https://images.nasa.gov/details/jsc2026m000957_From_the_International_Space_Station_to_Interstellar_Space_A_Message_for_Voyager_1_261119"
+   }
+  },
+  {
+   "ancla_palabra": {
+    "i": 127
+   },
+   "clip": "nasa/voyager_anim.mp4",
+   "in": 12.5,
+   "cx": 0.5,
+   "cy": 0.5,
+   "z0": 1.0,
+   "z1": 1.08,
+   "licencia": {
+    "fuente": "NASA",
+    "descripcion": "Animación de la sonda Voyager 1 y su trayectoria («A Message for Voyager 1», NASA) (desde 40 s del original)",
+    "autor": "NASA",
+    "licencia": "NASA (dominio público)",
+    "url": "https://images.nasa.gov/details/jsc2026m000957_From_the_International_Space_Station_to_Interstellar_Space_A_Message_for_Voyager_1_261119"
+   }
+  },
+  {
+   "ancla_palabra": {
+    "i": 133
+   },
+   "clip": "nasa/voyager_anim.mp4",
+   "in": 27.6,
+   "cx": 0.5,
+   "cy": 0.5,
+   "z0": 1.0,
+   "z1": 1.06,
+   "licencia": {
+    "fuente": "NASA",
+    "descripcion": "Animación de la sonda Voyager 1 y su trayectoria («A Message for Voyager 1», NASA) (desde 40 s del original)",
+    "autor": "NASA",
+    "licencia": "NASA (dominio público)",
+    "url": "https://images.nasa.gov/details/jsc2026m000957_From_the_International_Space_Station_to_Interstellar_Space_A_Message_for_Voyager_1_261119"
+   }
+  },
+  {
+   "ancla_palabra": {
+    "i": 140
+   },
+   "clip": "nasa/voyager_anim.mp4",
+   "in": 19.4,
+   "cx": 0.5,
+   "cy": 0.5,
+   "z0": 1.0,
+   "z1": 1.06,
+   "licencia": {
+    "fuente": "NASA",
+    "descripcion": "Animación de la sonda Voyager 1 y su trayectoria («A Message for Voyager 1», NASA) (desde 40 s del original)",
+    "autor": "NASA",
+    "licencia": "NASA (dominio público)",
+    "url": "https://images.nasa.gov/details/jsc2026m000957_From_the_International_Space_Station_to_Interstellar_Space_A_Message_for_Voyager_1_261119"
+   }
+  },
+  {
+   "ancla_palabra": {
+    "i": 146
+   },
+   "clip": "nasa/PIA23645.jpg",
+   "in": 0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "z0": 1.0,
+   "z1": 1.12,
+   "licencia": {
+    "fuente": "NASA",
+    "descripcion": "«Pale Blue Dot Revisited» (2020): la Tierra como un punto azul fotografiada por la Voyager 1 el 14-2-1990",
+    "autor": "NASA/JPL-Caltech",
+    "licencia": "NASA (dominio público)",
+    "url": "https://images.nasa.gov/details/PIA23645"
+   },
+   "sin_video": "Foto histórica de la Voyager 1 (1990): no existe vídeo de ella. Única excepción: ≤2 s, entre dos vídeos."
+  },
+  {
+   "ancla_palabra": {
+    "i": 153
+   },
+   "clip": "nasa/tierra_punto_orion.mp4",
+   "in": 20.0,
+   "cx": 0.6,
+   "cy": 0.5,
+   "z0": 1.0,
+   "z1": 1.05,
+   "licencia": {
+    "fuente": "NASA",
+    "descripcion": "La Tierra como un punto junto a un panel solar de Orion (Artemis I) (desde 0 s del original)",
+    "autor": "NASA",
+    "licencia": "NASA (dominio público)",
+    "url": "https://images.nasa.gov/details/ART-SAW4_2022_325_1305_SHARED_art001m1203251305"
+   }
+  },
+  {
+   "ancla_palabra": {
+    "i": 155
+   },
+   "clip": "nasa/tierra_punto_orion.mp4",
+   "in": 30.0,
+   "cx": 0.6,
+   "cy": 0.5,
+   "z0": 1.0,
+   "z1": 1.05,
+   "licencia": {
+    "fuente": "NASA",
+    "descripcion": "La Tierra como un punto junto a un panel solar de Orion (Artemis I) (desde 0 s del original)",
+    "autor": "NASA",
+    "licencia": "NASA (dominio público)",
+    "url": "https://images.nasa.gov/details/ART-SAW4_2022_325_1305_SHARED_art001m1203251305"
+   }
+  },
+  {
+   "ancla_palabra": {
+    "i": 163
+   },
+   "clip": "nasa/tierra_alejandose.mp4",
+   "in": 17.0,
+   "cx": 0.55,
+   "cy": 0.5,
+   "z0": 1.0,
+   "z1": 1.1,
+   "licencia": {
+    "fuente": "NASA",
+    "descripcion": "La Tierra entera alejándose (Apollo 8), del vídeo «Earthrise - A Conversation with Apollo 8 Astronaut Bill Anders» (desde 36 s del original)",
+    "autor": "NASA",
+    "licencia": "NASA (dominio público)",
+    "url": "https://images.nasa.gov/details/Earthrise%20-%20A%20Conversation%20with%20Apollo%208%20Astronaut%20Bill%20Anders%20%28Official%20NASA%20Video%29"
+   }
+  },
+  {
+   "ancla_palabra": {
+    "i": 170
+   },
+   "clip": "nasa/tierra_creciente_orion.mp4",
+   "in": 30.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "z0": 1.0,
+   "z1": 1.06,
+   "licencia": {
+    "fuente": "NASA",
+    "descripcion": "Tierra creciente desde la nave Orion (Artemis I, «FD 20 3») (desde 20 s del original)",
+    "autor": "NASA",
+    "licencia": "NASA (dominio público)",
+    "url": "https://images.nasa.gov/details/FD%2020%203"
+   }
+  }
+ ]
+}
