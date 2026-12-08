@@ -109,7 +109,8 @@ def main(argv=None):
         return
     # 4) mezcla
     cortes = [(R.start_t(k), s.get("swoosh")) for k, s in enumerate(p.planos) if s.get("destello")]
-    mz = mezcla.mezclar(wav, vp, cortes, p.efectos, p.musica, p.swoosh_gancho, tr / "mix", tr / "mix" / "mezcla.wav")
+    mz = mezcla.mezclar(wav, vp, cortes, p.efectos, p.musica, p.swoosh_gancho, tr / "mix", tr / "mix" / "mezcla.wav",
+                        hasta=R.DUR if R.DUR > vp["duracion_s"] + 1e-3 else None)
     log("mezcla:", mz["LUFS"], "LUFS; música", mz["musica_bajo_voz_LU"], "LU bajo la voz")
     # 5) MP4
     mp4 = sal / "video.mp4"

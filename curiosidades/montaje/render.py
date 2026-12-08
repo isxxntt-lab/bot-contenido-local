@@ -51,6 +51,14 @@ def pop_scale(j):
     return 1.0
 
 
+def duracion_final(vp: dict, cola: float | None = None) -> float:
+    """Duración del vídeo: fin de la última palabra («curiosidades.») + cola (0,5 s), o la de la voz si es mayor.
+    En la cola siguen la imagen del último plano y la música (con su fundido final)."""
+    cola = C.COLA_TRAS_CIERRE if cola is None else cola
+    fin = max((w["t1"] for w in vp["palabras"]), default=0.0)
+    return round(max(vp["duracion_s"], fin + cola), 3)
+
+
 def shadowed(lay, blur=16, dy=6, k=0.8):
     sh = lay.getchannel("A").filter(ImageFilter.GaussianBlur(blur)).point(lambda v: int(v * k))
     out = Image.new("RGBA", lay.size, (0, 0, 0, 0))
@@ -65,7 +73,8 @@ class Render:
     def __init__(self, p: Proyecto, vp: dict):
         self.p = p
         self.WORDS = vp["palabras"]
-        self.DUR = vp["duracion_s"]
+        self.DUR_VOZ = vp["duracion_s"]
+        self.DUR = duracion_final(vp)
         self.NW = len(self.WORDS)
         self.TOTAL_F = int(round(self.DUR * FPS))
         self.SHOTS = p.planos

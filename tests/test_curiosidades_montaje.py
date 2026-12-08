@@ -217,3 +217,13 @@ def test_estilo_de_titulos_por_defecto_es_grueso_con_sombra():
     assert C.ESTILO_TITULOS["contorno"] >= 10 and C.ESTILO_TITULOS["sombra_k"] >= 0.9
     s10 = json.loads((PROY / "s10_aguas" / "proyecto.json").read_text(encoding="utf-8"))
     assert s10["estilo_titulos"] == {k: v for k, v in C.ESTILO_TITULOS_V22.items()}
+
+
+# --- cola tras «Suscríbete» y pop uniforme de los títulos (8-12-2026) ---
+
+def test_cola_de_medio_segundo_tras_el_cierre():
+    from curiosidades.montaje import config as C, render
+    assert C.COLA_TRAS_CIERRE == 0.5
+    pal = [dict(tok="Suscríbete", t0=53.13, t1=53.74), dict(tok="curiosidades.", t0=54.23, t1=54.77)]
+    assert render.duracion_final(dict(duracion_s=54.881, palabras=pal)) == 55.27
+    assert render.duracion_final(dict(duracion_s=60.0, palabras=pal)) == 60.0   # nunca se acorta

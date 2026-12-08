@@ -17,6 +17,7 @@ VOZ_D = dict(exaggeration=0.90, cfg_weight=0.30, temperature=0.8, semillas=[42, 
              referencia=r"C:\TTS_tests\clipazos_bloques\chatterbox_multilingual_v3_normal.mp3")
 PAUSA_FRASES = 0.30          # silencio fijo entre frases (solo se recorta silencio)
 CIERRE = "Suscríbete para más curiosidades."
+COLA_TRAS_CIERRE = 0.5        # cola tras la última palabra del cierre («Suscríbete para más curiosidades.»): imagen y música siguen
 
 # Whisper para tiempos por palabra y elección de tomas
 WHISPER_MODELO = "medium"
