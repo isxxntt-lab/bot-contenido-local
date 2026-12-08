@@ -227,3 +227,20 @@ def test_cola_de_medio_segundo_tras_el_cierre():
     pal = [dict(tok="Suscríbete", t0=53.13, t1=53.74), dict(tok="curiosidades.", t0=54.23, t1=54.77)]
     assert render.duracion_final(dict(duracion_s=54.881, palabras=pal)) == 55.27
     assert render.duracion_final(dict(duracion_s=60.0, palabras=pal)) == 60.0   # nunca se acorta
+
+
+def test_pop_de_titulos_igual_al_de_la_cifra_y_sin_tracking():
+    import inspect
+    from curiosidades.montaje import render
+    src = inspect.getsource(render.Render.draw_titles)
+    codigo = "\n".join(l for l in src.splitlines() if not l.strip().startswith("#"))
+    assert "pop_scale(" in codigo and "zoom" not in codigo
+    # pop_scale: 0 -> 125 % en 0,12 s, vuelta a 100 % en 0,10 s
+    fps = render.FPS
+    assert render.pop_scale(0) == 0.0
+    vals = [render.pop_scale(j) for j in range(0, 12)]
+    assert abs(max(vals) - 1.25) < 0.05 and vals.index(max(vals)) in (3, 4)   # pico 125 % hacia 0,12 s
+    assert all(abs(v - 1.0) < 1e-6 for v in vals[7:])                          # 100 % desde 0,22 s
+    lay = inspect.getsource(render.Render.title_layer)
+    assert "track" in lay   # el tracking sigue en title_layer, pero draw_titles lo llama con prog=1 (track 0)
+    assert "self.title_layer(lines, 1.0" in src

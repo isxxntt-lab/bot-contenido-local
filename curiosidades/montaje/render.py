@@ -178,14 +178,18 @@ class Render:
         return out
 
     def draw_titles(self, fr, f):
+        # Entrada de los títulos: exactamente el mismo pop que la cifra del s10 v2.2 (pop_scale):
+        # escala uniforme 0 -> 125 % en 0,12 s y vuelta a 100 % en 0,10 s, igual en X e Y.
+        # Antes había un zoom 0,93 -> 1 y un tracking que juntaba las letras en 0,4 s; eso estiraba
+        # «ESTACIÓN ESPACIAL» en vertical/horizontal de forma rara y se quitó (8-12-2026).
         for lines, f0, f1, fuerte in self.TW:
             if f0 <= f < f1:
-                t = (f - f0) / FPS
-                prog = t / 0.4 if fuerte else 0.5 + t / 0.4
-                alpha = min(1.0, (f1 - f) / FPS / 0.2) * (min(1.0, 0.25 + prog / 0.3) if fuerte else min(1.0, 0.35 + t / 0.15))
-                zoom = 0.93 + 0.07 * ease(prog)
-                lay = self.title_layer(lines, prog, alpha, fuerte)
-                lw, lh = int(W * zoom), int(H * zoom)
+                sc = pop_scale(f - f0)
+                if sc < 0.02:
+                    continue
+                alpha = min(1.0, (f1 - f) / FPS / 0.2)
+                lay = self.title_layer(lines, 1.0, alpha, fuerte)
+                lw, lh = max(1, int(W * sc)), max(1, int(H * sc))
                 lay = lay.resize((lw, lh), Image.BICUBIC)
                 tmp = Image.new("RGBA", (W, H), (0, 0, 0, 0))
                 tmp.alpha_composite(lay, ((W - lw) // 2, (H - lh) // 2))
