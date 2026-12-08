@@ -244,3 +244,50 @@ def test_pop_de_titulos_igual_al_de_la_cifra_y_sin_tracking():
     lay = inspect.getsource(render.Render.title_layer)
     assert "track" in lay   # el tracking sigue en title_layer, pero draw_titles lo llama con prog=1 (track 0)
     assert "self.title_layer(lines, 1.0" in src
+
+
+# --- comprobación OCR de texto en el metraje (8-12-2026) ---
+
+S09V1 = Path("/home/box/pruebas_curiosidades/s09_tierra_lejos/_medios/nasa")
+S09V2 = Path("/home/box/pruebas_curiosidades/s09_tierra_lejos_v2/_medios/nasa")
+
+
+def _ocr_ok():
+    import shutil
+    pytest.importorskip("pytesseract")
+    if shutil.which("tesseract") is None:
+        pytest.skip("falta tesseract")
+
+
+@pytest.mark.skipif(not (S09V1 / "earthrise_anim.mp4").exists(), reason="sin el Earthrise del s09 v1")
+def test_texto_rechaza_earthrise_s09v1_con_subtitulos():
+    _ocr_ok()
+    from curiosidades.montaje import texto
+    r = texto.medir(S09V1 / "earthrise_anim.mp4", 26.6, 1.3)   # plano 13 del s09 v1 (25,9-27,2 s)
+    assert r["texto"], r
+    assert any("Anders" in l for d in r["detecciones"] for l in d["lineas"]), r
+    assert texto.fallos([dict(r, plano=13, clip="nasa/earthrise_anim.mp4", dur=1.3)])
+
+
+@pytest.mark.parametrize("clip,t_in,dur", [
+    ("cupula.mp4", 12.0, 2.0),
+    ("tierra65_b.mp4", 8.0, 2.0),
+    ("amanecer_65b.mp4", 10.0, 2.0),
+])
+def test_texto_deja_pasar_clips_nasa_limpios(clip, t_in, dur):
+    if not (S09V2 / clip).exists():
+        pytest.skip(f"sin {clip}")
+    _ocr_ok()
+    from curiosidades.montaje import texto
+    r = texto.medir(S09V2 / clip, t_in, dur)
+    assert not r["texto"], r
+    assert texto.fallos([dict(r, plano=0, clip=clip, dur=dur)]) == []
+
+
+def test_texto_integrado_en_render_con_opcion_y_salida_3():
+    import inspect
+    from curiosidades.montaje import __main__ as m
+    src = inspect.getsource(m.main)
+    assert '"--texto"' in src and '"fallar", "avisar", "no"' in src
+    assert "texto.comprobar_planos(" in src and 'rep["texto"]' in src
+    assert "sys.exit(3)" in src

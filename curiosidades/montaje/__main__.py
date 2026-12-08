@@ -37,6 +37,8 @@ def main(argv=None):
     ap.add_argument("--conservar-intermedios", action="store_true")
     ap.add_argument("--movimiento", choices=["fallar", "avisar", "no"], default=None,
                     help="comprobación de movimiento real (por defecto la de proyecto.json, y si no 'fallar')")
+    ap.add_argument("--texto", choices=["fallar", "avisar", "no"], default=None,
+                    help="comprobación OCR de texto en el metraje (subtítulos, rótulos, logos); por defecto la de proyecto.json, y si no 'fallar'")
     a = ap.parse_args(argv)
 
     p = proyecto.cargar(a.proyecto, medios=a.medios, tomas=a.tomas)
@@ -100,6 +102,30 @@ def main(argv=None):
         for m in medidas:
             log("movimiento plano", m["plano"], m["clip"], m["veredicto"], "cambio", m["cambio_local"], "celdas", m["celdas_movimiento"])
         reglas.aplicar(f_mov, modo_mov)
+    # texto en el metraje (OCR): subtítulos, rótulos, logos con texto, marcas de agua
+    modo_txt = a.texto or p.extra.get("texto", "fallar")
+    if modo_txt != "no":
+        from curiosidades.montaje import texto
+        try:
+            medidas_t = texto.comprobar_planos(p.planos, R.BOUNDS, p.medios, C.FPS)
+            f_txt = texto.fallos(medidas_t)
+            rep["texto"] = dict(modo=modo_txt, umbrales=dict(fps=texto.TXT_FPS, conf=texto.TXT_CONF,
+                                linea_palabras=texto.TXT_LINEA_PALABRAS, fraccion_min=texto.TXT_FRAC_MIN),
+                                medidas=medidas_t, incumplimientos=f_txt)
+        except texto.OCRNoDisponible as e:
+            f_txt = [dict(regla=f"comprobación de texto no disponible: {e}")]
+            rep["texto"] = dict(modo=modo_txt, error=str(e), incumplimientos=f_txt)
+        json.dump(rep, open(tr / "planos_informe.json", "w"), ensure_ascii=False, indent=1)
+        for m in rep["texto"].get("medidas", []):
+            log("texto plano", m["plano"], m["clip"], "TEXTO" if m["texto"] else "limpio", f"{m['con_texto']}/{m['fotogramas']}")
+        try:
+            reglas.aplicar(f_txt, modo_txt)
+        except reglas.MetrajeInvalido as e:
+            # se deja constancia en informe.json de la entrega y se sale con 3
+            informe = dict(proyecto=p.slug, titulo=p.titulo, video=None, planos=rep, rechazado=str(e), publicado=False)
+            json.dump(informe, open(sal / "informe.json", "w"), ensure_ascii=False, indent=1, default=float)
+            log("RECHAZADO:", e)
+            sys.exit(3)
     R.encode(tr / "video_sin_audio.mp4")
     render.destello(tr / "video_sin_audio.mp4", tr / "video_destello.mp4", rep["cambios"])
     if not a.conservar_intermedios:

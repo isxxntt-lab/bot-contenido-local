@@ -176,3 +176,23 @@ Límites conocidos (por eso el Short 10 v2.2 se re-renderiza con `"movimiento": 
   sin nubes que cambien, la ISS acoplada sin moverse o la cámara de Orion girando con la Tierra tras la Luna.
   Hay que elegir otro tramo u otro clip.
 - No distingue animaciones, renders 3D o presentadores: eso lo cubre `origen` y la revisión de un fotograma por plano.
+
+## Comprobación de texto (`texto.py`)
+
+Busca subtítulos, rótulos, logos con texto y marcas de agua en el **clip de origen**, en el tramo que usa cada plano
+(`in` + duración), antes de montar: nuestras capas (títulos, cifras, botón) no existen ahí.
+
+1. Fotogramas a 2 por segundo, a 1280 px de ancho.
+2. OCR con Tesseract (`eng+spa`, `--psm 11`), sobre la imagen normal y su negativo.
+3. Palabra válida: confianza >= 70, >= 3 letras, alguna vocal, altura y proporción de palabra.
+4. Un fotograma tiene texto si alguna **línea** de Tesseract tiene >= 2 palabras válidas. Las texturas (hielo, vapor)
+   dan palabras sueltas, cada una en su propia línea, y no cuentan.
+5. El plano se rechaza si >= 25 % de los fotogramas muestreados tienen texto.
+
+Por defecto el render **falla** (código de salida 3) y deja el resultado en `informe.json` -> `planos.texto`.
+`--texto avisar` solo avisa; `--texto no` la desactiva (igual con `"texto"` en proyecto.json).
+Si falta Tesseract o `pytesseract`, cuenta como incumplimiento (falla en modo `fallar`).
+
+Calibración (8-12-2026): el Earthrise del s09 v1 (plano 13, 25,9-27,2 s, subtítulos «Anders: Hand me a roll of color…»)
+se rechaza (1/3 fotogramas); los 12 planos de Pexels del 10 y los 30 de la NASA del s09 v2 pasan.
+Límite: una sola palabra suelta (logo de una palabra, marca de agua de una palabra) no se detecta.
