@@ -291,3 +291,58 @@ def test_texto_integrado_en_render_con_opcion_y_salida_3():
     assert '"--texto"' in src and '"fallar", "avisar", "no"' in src
     assert "texto.comprobar_planos(" in src and 'rep["texto"]' in src
     assert "sys.exit(3)" in src
+
+
+# --- imagen dentro de un recuadro (Luna y Marte del s09 v2, 8-12-2026) ---
+
+def _con_objetos():
+    import numpy as np
+    cv2 = pytest.importorskip("cv2")
+    fondo = _ken_burns(_textura(), zoom=0.002, dx=1.0).astype(np.float32)
+    pieza = _textura(60, 60, semilla=7)
+    vid = []
+    for i, f in enumerate(fondo):
+        f = f.copy()
+        for (x, y) in [(20 + 6 * i, 30), (200 - 5 * i, 90), (120, 10 + 4 * i), (60 + 3 * i, 110 - 3 * i)]:
+            p = cv2.resize(pieza, (40, 40))
+            f[y:y + 40, x:x + 40] = p[: f[y:y + 40, x:x + 40].shape[0], : f[y:y + 40, x:x + 40].shape[1]]
+        vid.append(f)
+    return np.clip(np.array(vid), 0, 255).astype(np.uint8)
+
+
+def test_movimiento_rechaza_imagen_dentro_de_un_recuadro():
+    from curiosidades.montaje import movimiento
+    vid = _con_objetos()
+    assert movimiento.medir_fotogramas(vid)["veredicto"] == "real"          # sin recuadro pasa
+    enm = vid.copy()
+    enm[:, :, :40] = 0            # banda negra izquierda exacta (12,5 %)
+    enm[:, :, -40:] = 0           # y derecha
+    r = movimiento.medir_fotogramas(enm)
+    assert r["marco"] >= movimiento.MOV_MARCO and r["veredicto"] == "ken_burns", r
+    assert "recuadro" in r["motivo"] and movimiento.fallos([dict(r, plano=7, clip="luna.mp4", dur=2.5)])
+
+
+def test_movimiento_marco_no_confunde_cielo_negro_con_ruido():
+    import numpy as np
+    from curiosidades.montaje import movimiento
+    vid = _con_objetos().copy()
+    rng = np.random.default_rng(3)
+    vid[:, :, :80] = rng.integers(0, 6, vid[:, :, :80].shape).astype(np.uint8)   # espacio negro con ruido de sensor
+    assert movimiento.marco(vid) < movimiento.MOV_MARCO
+
+
+LUNA_MARTE = Path("/home/box/pruebas_curiosidades/s09_tierra_lejos_v2/_medios/nasa")
+
+
+@pytest.mark.skipif(not (LUNA_MARTE / "a2w_luna_tierra.mp4").exists(), reason="sin los clips del s09 v2")
+@pytest.mark.parametrize("clip,t_in,dur,debe", [
+    ("a2w_luna_tierra.mp4", 4.0, 2.567, "ken_burns"),     # Luna 14,77-17,33 s
+    ("marte_descenso.mp4", 60.0, 2.167, "ken_burns"),     # Marte 28,53-30,7 s
+    ("tierra_iss_65a.mp4", 14.0, 2.1, "real"),
+    ("ciudades_noche_b.mp4", 9.0, 1.7, "real"),           # noche negra pero sin bandas digitales
+    ("cupula.mp4", 12.0, 2.067, "real"),
+])
+def test_movimiento_luna_y_marte_del_s09v2(clip, t_in, dur, debe):
+    pytest.importorskip("cv2")
+    from curiosidades.montaje import movimiento
+    assert movimiento.medir(LUNA_MARTE / clip, t_in, dur)["veredicto"] == debe

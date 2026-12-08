@@ -16,7 +16,9 @@ Método, por plano y solo en el tramo que se usa ("in" + duración del plano):
    - celdas_movimiento: segundo flujo de Farneback entre el fotograma compensado y el siguiente, con comprobación
      ida y vuelta (< 0,5 px) para quitar ruido; fracción de celdas de 24 px donde más de la mitad de los puntos
      con textura se mueven > 0,5 px por su cuenta.
-4. Mediana de todos los pares del plano. Veredicto:
+4. Recuadro: fracción del fotograma ocupada por bandas estáticas y planas pegadas al borde (pillarbox/letterbox
+   digital, iconos): una imagen dentro de un recuadro no es el fotograma de una cámara -> "ken_burns" (MOV_MARCO).
+5. Mediana de todos los pares del plano. Veredicto:
    - "real" si celdas_movimiento >= MOV_CELDAS o cambio_local >= MOV_CAMBIO_LOCAL;
    - si no, "fija" (casi sin movimiento global) o "ken_burns" (solo paneo/zoom/traslación de una imagen fija).
 
@@ -42,6 +44,9 @@ MOV_UMBRAL_DIF = 2.0        # diferencia de intensidad con signo (0-255, media 1
 MOV_CAMBIO_LOCAL = 0.035    # fracción de imagen con cambio tras compensar el movimiento global
 MOV_CELDAS = 0.012          # fracción de celdas de 24 px con movimiento propio coherente
 MOV_FIJA_GLOBAL_PX = 0.10   # por debajo de esto, sin movimiento global: imagen fija
+MOV_MARCO = 0.20            # fracción del fotograma ocupada por bandas estáticas pegadas al borde: imagen dentro de un recuadro
+MOV_MARCO_RANGO = 2.0       # una columna/fila cuenta como banda si ningún píxel varía más de esto (0-255) en todo el plano
+MOV_MARCO_PLANO = 9.0       # ... y su valor es casi uniforme (desviación típica a lo largo de la banda <= esto)
 
 
 def _fotogramas(clip: Path, t_in: float, dur: float, fps: int = MOV_FPS, ancho: int = MOV_ANCHO) -> np.ndarray:
@@ -118,7 +123,37 @@ def _par(a8: np.ndarray, b8: np.ndarray) -> tuple[float, float, float]:
     return glob, cambio, float(np.mean(frac > 0.5))
 
 
-def veredicto(global_px: float, cambio_local: float, celdas: float) -> tuple[str, str]:
+def marco(fr: np.ndarray) -> float:
+    """Fracción del fotograma ocupada por bandas estáticas y planas pegadas a los bordes (pillarbox/letterbox).
+
+    Una cámara real sobre el espacio o la noche siempre tiene algo de ruido o de movimiento en alguna parte de cada
+    columna: solo una banda digital (negro puro, iconos, pantalla dentro de pantalla) es idéntica en todo el plano.
+    Si el contenido está enmarcado así, lo que se ve es un recuadro con una imagen o un vídeo reencuadrado, no el
+    fotograma de una cámara, y su zoom o giro suave es el de una imagen dentro del recuadro.
+    """
+    if len(fr) < 3:
+        return 0.0
+    f = fr.astype(np.float32)
+    H, W = f.shape[1:]
+    est = (f.max(0) - f.min(0)) <= MOV_MARCO_RANGO
+    med = np.median(f, 0)
+    col = est.all(0) & (med.std(0) <= MOV_MARCO_PLANO)
+    fil = est.all(1) & (med.std(1) <= MOV_MARCO_PLANO)
+
+    def tramo(v):
+        k = 0
+        for x in v:
+            if not x:
+                break
+            k += 1
+        return k
+    L, R, T, B = tramo(col), tramo(col[::-1]), tramo(fil), tramo(fil[::-1])
+    return float(1 - (max(W - L - R, 0) * max(H - T - B, 0)) / (W * H))
+
+
+def veredicto(global_px: float, cambio_local: float, celdas: float, marco_frac: float = 0.0) -> tuple[str, str]:
+    if marco_frac >= MOV_MARCO:
+        return "ken_burns", "imagen dentro de un recuadro (bandas estáticas pegadas al borde): pantalla dentro de pantalla"
     if celdas >= MOV_CELDAS or cambio_local >= MOV_CAMBIO_LOCAL:
         return "real", "movimiento o cambio propio tras compensar la cámara"
     if global_px < MOV_FIJA_GLOBAL_PX:
@@ -128,11 +163,13 @@ def veredicto(global_px: float, cambio_local: float, celdas: float) -> tuple[str
 
 def medir_fotogramas(fr: np.ndarray, salto: int = MOV_SALTO) -> dict:
     if len(fr) <= salto:
-        return dict(veredicto="fija", motivo="demasiado corto para medir", pares=0, global_px=0.0, cambio_local=0.0, celdas_movimiento=0.0)
+        return dict(veredicto="fija", motivo="demasiado corto para medir", pares=0, global_px=0.0, cambio_local=0.0, celdas_movimiento=0.0, marco=0.0)
     r = np.array([_par(fr[i], fr[i + salto]) for i in range(len(fr) - salto)])
     g, c, ce = (float(np.median(r[:, j])) for j in range(3))
-    v, mot = veredicto(g, c, ce)
-    return dict(veredicto=v, motivo=mot, pares=len(r), global_px=round(g, 3), cambio_local=round(c, 3), celdas_movimiento=round(ce, 3))
+    mc = marco(fr)
+    v, mot = veredicto(g, c, ce, mc)
+    return dict(veredicto=v, motivo=mot, pares=len(r), global_px=round(g, 3), cambio_local=round(c, 3), celdas_movimiento=round(ce, 3),
+                marco=round(mc, 3))
 
 
 def medir(clip: str | Path, t_in: float, dur: float) -> dict:
@@ -155,6 +192,7 @@ def comprobar_planos(planos: list[dict], bounds: list[tuple[int, int]], medios: 
 
 def fallos(medidas: list[dict]) -> list[dict]:
     return [dict(plano=m["plano"], regla=f"sin movimiento real ({m['veredicto']}: {m['motivo']}; cambio local {m['cambio_local']} "
-                 f"< {MOV_CAMBIO_LOCAL}, celdas con movimiento {m['celdas_movimiento']} < {MOV_CELDAS}, global {m['global_px']} px)",
+                 f"< {MOV_CAMBIO_LOCAL}, celdas con movimiento {m['celdas_movimiento']} < {MOV_CELDAS}, global {m['global_px']} px, "
+                 f"marco {m.get('marco', 0.0)}{' >= ' + str(MOV_MARCO) if m.get('marco', 0.0) >= MOV_MARCO else ''})",
                  clip=m["clip"], dur=m["dur"])
             for m in medidas if m["veredicto"] != "real"]

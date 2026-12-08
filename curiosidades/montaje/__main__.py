@@ -96,7 +96,7 @@ def main(argv=None):
         from curiosidades.montaje import movimiento
         medidas = movimiento.comprobar_planos(p.planos, R.BOUNDS, p.medios, C.FPS)
         f_mov = movimiento.fallos(medidas)
-        rep["movimiento"] = dict(modo=modo_mov, umbrales=dict(cambio_local=movimiento.MOV_CAMBIO_LOCAL, celdas=movimiento.MOV_CELDAS,
+        rep["movimiento"] = dict(modo=modo_mov, umbrales=dict(cambio_local=movimiento.MOV_CAMBIO_LOCAL, celdas=movimiento.MOV_CELDAS, marco=movimiento.MOV_MARCO,
                                  fija_global_px=movimiento.MOV_FIJA_GLOBAL_PX), medidas=medidas, incumplimientos=f_mov)
         json.dump(rep, open(tr / "planos_informe.json", "w"), ensure_ascii=False, indent=1)
         for m in medidas:

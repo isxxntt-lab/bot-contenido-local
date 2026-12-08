@@ -169,6 +169,15 @@ Calibración (7-12-2026), con los planos del 09 v1 que Grok marcó como fotos co
 | Cámara real con movimiento propio (Soyuz y Expedición 1 en 2000, 10 de los 12 planos de Pexels medidos del 10 v2.2) | pasan |
 | Fotos de la Tierra de Artemis II con zoom en los vídeos resumen de la NASA | fallan (`cambio_local` 0) |
 
+**Recuadro (8-12-2026).** Antes del veredicto se mide la fracción del fotograma ocupada por bandas estáticas y planas
+pegadas al borde (columnas/filas donde ningún píxel varía más de 2/255 en todo el plano y el valor es uniforme).
+Si es >= 0,20 (`MOV_MARCO`), el contenido es una imagen dentro de un recuadro (pantalla dentro de pantalla, pillarbox
+digital con iconos) y el plano es `ken_burns`, tenga el movimiento propio que tenga. Una cámara real sobre el espacio
+o la noche no activa la regla: siempre hay ruido o movimiento en alguna parte de cada columna.
+Medido: Luna s09 v2 (a2w_luna_tierra@4) 0,26; Marte (marte_descenso, todos los tramos) 0,27; todos los demás planos de
+Pexels y NASA medidos: 0,00-0,13. Efecto colateral: cualquier tramo de `marte_descenso.mp4` se rechaza, y el Earthrise
+animado del s09 v1 (ya prohibido por origen).
+
 Límites conocidos (por eso el Short 10 v2.2 se re-renderiza con `"movimiento": "avisar"`):
 
 - Una cámara real sobre una escena lejana o casi plana y quieta es geométricamente igual que un paneo sobre una foto y no pasa.
